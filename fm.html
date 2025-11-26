@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modulación de pulsos codificados (PCM) </title>
+<style>
+   /* Fondo cálido con textura sutil */
+body {
+    background: linear-gradient(135deg, #f7e9d7, #d9c9b1);
+    font-family: 'Georgia', serif;
+    color: #5b4636;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    line-height: 1.7;
+}
+
+/* Título principal con serif, color marrón oscuro y sombra suave */
+h1 {
+    font-size: 3rem;
+    margin: 2rem 0 1rem;
+    font-weight: 700;
+    color: #4b3b2b;
+    text-shadow: 1px 1px 2px #c9b89e;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    font-style: italic;
+}
+
+/* Línea decorativa gruesa con color marrón */
+hr {
+    width: 70%;
+    height: 5px;
+    background-color: #7a644a;
+    border: none;
+    margin: 1rem auto 3rem;
+    border-radius: 5px;
+}
+
+/* Contenedor con fondo beige claro, borde redondeado y sombra cálida */
+.container {
+    background: #f3e8d9;
+    max-width: 900px;
+    margin: 20px auto 40px;
+    padding: 2.5rem 3rem;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(122, 100, 74, 0.3);
+    text-align: left;
+    transition: box-shadow 0.4s ease;
+    border: 1px solid #d6c4a1;
+}
+
+.container:hover {
+    box-shadow: 0 15px 40px rgba(122, 100, 74, 0.5);
+}
+
+/* Subtítulos con color marrón oscuro y serif elegante */
+h2 {
+    color: #6b563f;
+    font-size: 2.2rem;
+    margin-bottom: 1rem;
+    font-weight: 600;
+    font-family: 'Palatino Linotype', 'Book Antiqua', Palatino, serif;
+}
+
+/* Párrafos y listas con buena legibilidad, color cálido */
+p, li {
+    font-size: 1.15rem;
+    margin-bottom: 1rem;
+    color: #5b4636;
+}
+
+/* Listas sin estilo y con iconos personalizados */
+ul {
+    list-style: none;
+    padding-left: 1.3rem;
+}
+
+ul li::before {
+    content: "•";
+    color: #7a644a;
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+/* Imágenes con borde redondeado, sombra cálida y flotado a la derecha */
+img {
+    float: right;
+    margin-left: 20px;
+    margin-bottom: 15px;
+    border-radius: 12px;
+    max-width: 40%;
+    box-shadow: 0 10px 25px rgba(122, 100, 74, 0.3);
+    transition: transform 0.3s ease;
+}
+
+img:hover {
+    transform: scale(1.07);
+}
+
+/* Responsive: contenedor al 95%, imagen centrada y sin float */
+@media (max-width: 768px) {
+    .container {
+        width: 95%;
+        padding: 1.5rem 2rem;
+        text-align: center;
+    }
+    img {
+        float: none;
+        max-width: 80%;
+        margin: 0 auto 1.5rem;
+        display: block;
+    }
+    ul li::before {
+        display: none;
+    }
+}
+
+    </style>
+</head>
+<body>
+
+<h1>Frecuencia Modulada(FM) </h1>
+	<hr>
+	<div class="container">
+	<nav><b>¿Que es la Frecuencia Modulada(FM)?</b><br>
+	  La modulación en frecuencia consiste en variar la frecuencia de una onda portadora en función de la señal de audio (o mensaje) que se quiere transmitir. A diferencia de la AM (amplitud modulada), donde se modifica la amplitud, en FM la frecuencia cambia, pero la amplitud permanece constante.
+<br>
+<b>Caracteristicas de la FM:</b><br><img src="fmo.jpg" alt="Fm" width="280" height="190" style="float: right;margin-right: 10px;">
+<br>
+Mejor calidad de sonido: Tiene mayor fidelidad que la AM, lo que la hace ideal para música y voces.<br>
+
+Menos interferencias: Es menos sensible a ruidos eléctricos o atmosféricos.<br>
+
+Ancho de banda mayor: Ocupa más espacio en el espectro de radiofrecuencia (aproximadamente 200 kHz por canal).<br>
+
+Rango de transmisión: Generalmente más corto que AM, pero con mejor calidad dentro de su cobertura.<br>
+
+<b>Principio Básico de la FM:</b><br>
+En la FM, la señal de información (como un audio o una voz) modula la frecuencia de una portadora de onda de radio. Esto significa que, en lugar de variar la amplitud de la onda portadora (como en la AM), se cambia la frecuencia. <br>
+<b>El proceso básico incluye:</b><br>
+ <b>Onda portadora:</b> Es una señal de frecuencia constante que se utilizará para transportar la señal de información.<br>
+<b>Modulación:</b> La señal de audio que se quiere transmitir varía la frecuencia de la onda portadora. Si la señal de audio es fuerte, la frecuencia de la onda portadora aumenta; si la señal de audio es débil, la frecuencia disminuye.<br>
+La FM es una forma de modulación de frecuencia angular, lo que significa que no solo se modula la frecuencia, sino también la fase de la onda. Esto da como resultado una señal mucho más resistente al ruido que las señales de amplitud modulada (AM), lo que la hace más adecuada para audio de alta calidad.
+	<section></div>
+	<ul><div class="container">
+	<img src="modu.png" alt="modulada" width="250" height="100" style="float: right;margin-right: 10px;"><b>Espectro de Frecuencias de FM:</b><br>La FM se utiliza principalmente en la banda VHF (Very High Frequency), con una gama de frecuencias de 88 MHz a 108 MHz en la mayoría de los países. En esta banda, cada estación de radio tiene asignado un canal de 200 kHz.
+
+FM Estéreo: Las emisoras de radio FM estereofónicas utilizan dos señales (una para el canal izquierdo y otra para el derecho) que se combinan en una sola señal, permitiendo la reproducción en estéreo (como se escucha en los radios estéreo modernos).
+</li></div>
+	  
+</ul>
+		<div class="container">
+<b>Ventajas y desventajas de la FM</b><br> 
+<ul>
+	<b>Ventajas de la FM:</b><br>
+<li><b>Mayor calidad de sonido:</b> La FM tiene una mayor calidad de sonido que la AM, especialmente para música y sonido en general. Esto se debe a su menor susceptibilidad a interferencias y su mayor ancho de banda.</li>
+<li><b>Menor interferencia:</b> En FM, los ruidos (por ejemplo, interferencias por electricidad o condiciones atmosféricas) afectan mucho menos la señal que en AM, lo que permite una recepción más limpia.</li>
+<li><b>Estabilidad de la señal:</b> La FM es más robusta en cuanto a fluctuaciones de la señal y puede mantener la calidad durante largas distancias, dentro de los límites de cobertura de la estación.</li>
+	<b>Desventajas de la FM:</b><br>
+<li><b>Mayor ancho de banda:</b> La FM ocupa más espacio en el espectro de frecuencias que la AM, lo que significa que hay menos canales disponibles para transmisión en la misma gama de frecuencias.</li>
+<li><b>Rango de cobertura limitado:</b> Aunque la calidad es superior, el rango de cobertura de una señal FM es generalmente más corto que el de una señal AM, especialmente en áreas rurales o montañosas.</li>
+<li><b>Necesidad de receptores más sofisticados:</b> Los radios FM necesitan circuitos más complejos para demodular la señal correctamente.</li></ul>		
+	<center><img src="vfm.jpg" width="500" height="300"></center>
+</ul></div>
+</div>	
+</body>
+</html>
+

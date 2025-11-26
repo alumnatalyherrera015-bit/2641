@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Compresión con Pérdida (Lossy)</title>
+    <style>
+     body {
+    background-image: url('fondocon.jpg');
+    background-size: cover;
+    background-position: center;
+    font-family: 'Cambria', serif;
+    margin: 0;
+    padding: 0;
+    color: #f2f2f2;
+    text-align: center;
+    backdrop-filter: blur(2px);
+}
+
+h1 {
+    font-size: 3em;
+    color: #00aaff;
+    margin-top: 40px;
+    text-transform: uppercase;
+    text-shadow: 1px 1px 5px #000;
+    letter-spacing: 2px;
+}
+
+hr {
+    height: 4px;
+    width: 70%;
+    background: linear-gradient(to right, #00aaff, #0066ff);
+    border: none;
+    margin: 20px auto;
+    border-radius: 10px;
+}
+
+.container {
+    width: 85%;
+    margin: 30px auto;
+    background: rgba(20, 20, 30, 0.85);
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+    text-align: left;
+}
+
+h2 {
+    color: #ffcc00;
+    font-size: 2em;
+    margin-bottom: 10px;
+    text-shadow: 1px 1px 4px #000;
+}
+
+p, li {
+    font-size: 1.15em;
+    line-height: 1.8;
+    color: #dddddd;
+}
+
+ul {
+    list-style: none;
+    padding-left: 20px;
+}
+
+ul li {
+    position: relative;
+    padding-left: 25px;
+    margin: 12px 0;
+}
+
+ul li::before {
+    content: '▶';
+    position: absolute;
+    left: 0;
+    color: #00aaff;
+    font-size: 1em;
+}
+
+img {
+    border-radius: 10px;
+    margin: 20px auto;
+    box-shadow: 0 0 10px rgba(0, 170, 255, 0.4);
+    display: block;
+}
+
+@media (max-width: 768px) {
+    .container {
+        width: 95%;
+        padding: 20px;
+    }
+    h1 {
+        font-size: 2.2em;
+    }
+}
+
+    </style>
+</head>
+<body>
+    <h1>Compresión con Pérdida (Lossy)</h1>
+    <hr>
+    <div class="container">
+        <h2>¿Qué es la Compresión con Pérdida?</h2>
+        <p>Los algoritmos de compresión con pérdida (lossy) son técnicas que analizan el contenido de un archivo y eliminan datos que tienen un impacto mínimo en la calidad percibida por el usuario. Existen dos esquemas básicos de compresión con pérdida: codecs de transformación, que dividen las muestras de imagen o sonido en segmentos y las transforman, y codecs predictivos, que utilizan datos anteriores para predecir la muestra actual. Estos algoritmos son comúnmente utilizados en formatos de audio y video, como MP3 y JPEG, donde se prioriza la reducción del tamaño del archivo sobre la calidad total.</p>
+		<center><img src="l.png" width="400" height="200"></center>
+        <ul>
+            <li><strong>Codecs de transformación:</strong> Dividen las muestras de imagen o sonido en segmentos y las transforman.</li>
+            <li><strong>Codecs predictivos:</strong> Utilizan datos anteriores para predecir la muestra actual.</li>
+        </ul>
+        <p>Estos algoritmos se utilizan comúnmente en formatos de audio y video, como MP3 y JPEG, donde se prioriza la reducción del tamaño del archivo sobre la calidad total.</p>
+    </div>
+<div class="container">
+	
+	<h2>la historia del origen de la compresión con pérdida (Lossy)</h2>
+	<p>a compresión con pérdida (Lossy) tiene sus orígenes en la segunda mitad del siglo XX, cuando la necesidad de reducir el tamaño de archivos digitales se volvió crucial para la transmisión y almacenamiento eficiente de datos.
+<br><br>
+Uno de los avances más importantes ocurrió en 1974, cuando Abraham Lempel y Jacob Ziv desarrollaron los algoritmos de compresión LZ77 y LZ78, que sentaron las bases para muchos métodos de compresión posteriores. Sin embargo, la verdadera revolución en la compresión con pérdida llegó con el desarrollo de estándares específicos para audio e imágenes.
+<br><br>
+En 1988, el Joint Photographic Experts Group (JPEG) introdujo el estándar de compresión para imágenes JPEG, permitiendo la reducción de tamaño con una mínima pérdida de calidad perceptual. En el campo del audio, en la década de los 80, Karlheinz Brandenburg, un ingeniero alemán, fue clave en el desarrollo del formato MP3, basado en técnicas de compresión psicoacústica que eliminan datos no perceptibles para el oído humano.
+<br><br>
+Estos avances permitieron la distribución masiva de contenido multimedia en la era digital, facilitando la transmisión de música, videos e imágenes en plataformas de internet.</p>
+	<center><img src="lossy.jpeg" width="400" height="300"></center>
+	
+	
+	</div>
+    <div class="container">
+        <h2>Características</h2>
+        <ul>
+<p>
+<li>Pérdida Irreversible: No se puede recuperar la información eliminada después de la compresión.</li>
+<li>Uso en Multimedia: Se aplica en imágenes, audio y video donde la percepción humana puede tolerar ciertas pérdidas de calidad.</li>
+	<li>Algoritmos Psicoacústicos y Perceptuales: Se basa en cómo los humanos perciben el sonido y la imagen, eliminando datos menos perceptibles.</li>
+
+<li>Mayor Compresión, Mayor Pérdida: A medida que se incrementa la compresión, se pierde más calidad.</li><br>
+Ejemplo de Algoritmos:<br>
+-JPEG (Imágenes)<br>
+-MP3 (Audio)<br>
+-AAC (Audio)<br>
+-MPEG (Video)</p>
+			<center><img src="o.jpg" width="400" height="200"></center>
+        </ul>
+    </div>
+
+   
+        </ul>
+    </div>
+</body>
+</html>

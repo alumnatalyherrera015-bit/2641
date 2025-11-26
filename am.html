@@ -1,0 +1,211 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Am</title>
+</head>
+   <style>
+     body {
+    background: linear-gradient(135deg, #ff9a9e 0%, #fad0c4 99%, #fad0c4 100%);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #4a2c3a;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h1, h2 {
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    text-shadow: 1px 1px 4px rgba(0,0,0,0.15);
+    margin-bottom: 0.5em;
+    color: #7d1e4a;
+}
+
+h1 {
+    font-size: 2.8rem;
+    margin-top: 2rem;
+}
+
+h2 {
+    font-size: 2.2rem;
+    margin-top: 1.5rem;
+}
+
+hr {
+    width: 80%;
+    height: 6px;
+    background: linear-gradient(90deg, #b61757 0%, #f35f92 100%);
+    border: none;
+    border-radius: 4px;
+    margin: 1rem auto 2rem;
+    box-shadow: 0 3px 8px rgba(255, 105, 147, 0.6);
+    transition: all 0.3s ease;
+}
+
+hr:hover {
+    height: 8px;
+    box-shadow: 0 5px 12px rgba(255, 105, 147, 0.8);
+}
+
+.container {
+    background: rgba(255, 255, 255, 0.95);
+    width: 85%;
+    max-width: 900px;
+    padding: 2rem 3rem;
+    margin-bottom: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(125, 30, 74, 0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.container:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(125, 30, 74, 0.35);
+}
+
+p, li {
+    font-size: 1.2rem;
+    line-height: 1.7;
+    color: #5a3e4a;
+    text-align: justify;
+    margin-bottom: 1rem;
+}
+
+ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+ul li::before {
+    content: '\2022';
+    color: #b61757;
+    font-weight: 900;
+    display: inline-block;
+    width: 1em;
+    margin-left: -1em;
+    font-size: 1.4rem;
+    vertical-align: middle;
+}
+
+img {
+    margin-top: 1rem;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(181, 44, 90, 0.3);
+    transition: transform 0.3s ease;
+    max-width: 100%;
+    height: auto;
+}
+
+img:hover {
+    transform: scale(1.05);
+}
+
+@media (max-width: 600px) {
+    .container {
+        padding: 1.2rem 1.5rem;
+        width: 95%;
+    }
+    h1 {
+        font-size: 2rem;
+    }
+    h2 {
+        font-size: 1.6rem;
+    }
+    p, li {
+        font-size: 1rem;
+    }
+}
+
+    </style>
+<body>
+	<h1 style="font-size: 2.5em; color: #FFEDED; text-align: center; text-transform: uppercase; letter-spacing: 2px; margin-top: 20px;">Amplitud Modulada (AM)</h1>
+<hr color="#9f0a0a" size="20px" widht="20px">
+	<div class="container">
+	<h1>¿Que es Amplitud Modulada?</h1>
+	<p>La Amplitud Modulada (AM) es una técnica de transmisión de señales en la cual una onda electromagnética sinusoidal portadora de frecuencia fc, encargada de transmitir un mensaje de frecuencia fs << fc, varía su amplitud de acuerdo a la amplitud de la señal.<br><br> Es utilizada en la comunicación electrónica-magnética y fue la primera técnica usada para hacer radio. La modulación de amplitud es necesaria para la transmisión de información a larga distancia</p>
+		<center><img src="qesam.jpeg" width="400" height="300"></center>
+	</div><div class="container">
+	<h1>¿Cómo funciona la amplitud modulada?</h1>
+	<p>Para transmitir el mensaje junto a la señal portadora no basta con sumar simplemente ambas señales.<br><br> 
+
+Se trata de un proceso no lineal, en el cual la transmisión de la forma antes descrita se logra al multiplicar la señal del mensaje por la señal portadora, ambas cosenoidales. Y al resultado de esto sumar la señal portadora.
+<br><br> 
+La forma matemática que resulta de este procedimiento es una señal variable en el tiempo E(t), cuya forma es:
+<br><br> 
+E(t) = Ec (1 + m.cos 2πfs.t). cos 2πfc.t
+<br><br> 
+Donde la amplitud Ec es la amplitud de la portadora y m es el índice de modulación, dado por:
+	
+	m = Amplitud del mensaje / Amplitud de la portadora = Es / Ec
+<br><br> 
+De este modo: Es = m.Ec
+
+La amplitud del mensaje es pequeña en comparación con la amplitud de la portadora, por lo tanto:
+<br><br> 
+m <1
+<br><br> 
+De lo contrario la envolvente de la señal AM no tendría la forma precisa del mensaje a transmitir. La ecuación para m se puede expresar como porcentaje de modulación:
+<br><br> 
+m% = (Es / Ec) x 100%
+<br><br> 
+Sabemos que las señales senoidales y cosenoidales se caracterizan por tener cierta frecuencia y longitud de onda.<br><br> 
+
+Cuando una señal se modula, se traslada su distribución de frecuencia (espectro), la cual pasa a ocupar una cierta región alrededor de la frecuencia de la señal portadora fc (que no se altera en absoluto durante el proceso de modulación), llamada ancho de banda.
+<br><br> 
+Al tratarse de ondas electromagnéticas, su velocidad en el vacío es la de la luz, que se relaciona con la longitud de onda y la frecuencia mediante:
+<br><br> 
+c = λ.f
+<br><br> 
+De esta manera, la información a transmitir proveniente digamos, de una estación de radio, viaja muy rápidamente hasta los receptores.</p><h2>Las transmisiones de radio</h2>
+	<p>La estación de radio debe transformar las palabras y la música, todas ellas señales de sonido, en una señal eléctrica de la misma frecuencia, por ejemplo mediante micrófonos.<br><br>
+
+Esta señal eléctrica se llama señal de frecuencia auditiva FA, porque se encuentra en el rango de 20 a 20.000 Hz, que es el espectro audible (las frecuencias que los humanos oyen).</p>
+	<center><img src="transmisionderadio.jpg" width="400" height="300"></center>
+	<p>Dicha señal debe amplificarse electrónicamente. En los primeros tiempos de la radio se hacía con tubos de vacío, que posteriormente fueron sustituidos por los transistores, mucho más eficientes.
+<br><br>
+Después la señal amplificada se combina con la señal de frecuencia radial FR mediante circuitos moduladores de AM, de manera que resulte en una frecuencia específica para cada estación de radio. Esta es la frecuencia portadora fc mencionada más arriba.<br><br> Las frecuencias portadoras de las estaciones de radio AM se encuentran entre 530 Hz y 1600 Hz, pero las estaciones que usan frecuencia modulada o FM, tienen portadoras de mayor frecuencia: 88-108 MHz.
+
+El paso siguiente es amplificar nuevamente la señal combinada y enviarla a la antena para poder ser emitida como una onda de radio. De esta manera se puede propagar por el espacio hasta llegar a los receptores.</p>
+	<H2>La recepción de señales</H2><P>Un receptor de radio tiene una antena para captar las ondas electromagnéticas provenientes de la estación.
+
+Una antena consta de un material conductor que a su vez posee electrones libres. El campo electromagnético ejerce fuerza sobre estos electrones, que de inmediato vibran a la misma frecuencia de las ondas, produciendo una corriente eléctrica.
+<br><br>
+Otra opción es que la antena receptora contenga una bobina de alambre y el campo electromagnético de las ondas de radio induzca en ella una corriente eléctrica. En cualquiera de los casos, esta corriente contiene la información que llega de todas las estaciones de radio que captadas.
+
+Lo que sigue ahora es que el receptor de radio sea capaz de distinguir a cada estación de radio, es decir, sintonizar la que se prefiera.</P>
+	<center><img src="transmisionam.png" width="400" height="300"></center>
+	</div>
+	
+	<div class="container"> <h2>¿Dónde se utiliza la AM?</h2><p>La AM (modulación de amplitud) se utiliza en una variedad de aplicaciones electrónicas, incluyendo:<br>
+-Radio de difusión<br>
+-Radios de dos vías<br>
+-Televisión<br>
+-Telemetría<br>
+-Sistemas de buscapersonas<br>
+-Radio marítima<br>
+-Radio aeronáutica<br>
+-Radio de banda ciudadana<br>
+-Micrófonos inalámbricos</p><br>
+
+<h2>¿Por qué se sigue utilizando la radio AM?</h2>
+ <p>La radio AM se sigue utilizando porque es una forma muy eficiente de transmitir información. Las ondas de radio AM son capaces de viajar largas distancias y pueden penetrar a través de las paredes y otros obstáculos, lo que las hace ideales para la radiodifusión. Además, las señales de radio AM son menos propensas a las interferencias que otros tipos de señales, lo que las hace ideales para la comunicación en zonas rurales o remotas.</p><div class="container"><h2>¿Cuál es la diferencia entre la modulación FM y AM?</h2><p>La principal diferencia entre la modulación FM y AM es que en la modulación FM, la frecuencia de la señal portadora varía en función de la amplitud de la señal moduladora, mientras que en la modulación AM, la amplitud de la señal portadora varía en función de la amplitud de la señal moduladora.
+<br><br>
+La modulación FM es más resistente al ruido que la modulación AM, porque la frecuencia de la señal portadora no se ve afectada por el ruido.
+La modulación FM también puede transmitir más información que la modulación AM, ya que la frecuencia de la señal portadora puede variar en mayor medida. ¿Dónde se utiliza la AM? La AM se utiliza en diversos dispositivos electrónicos, como radios, televisores y teléfonos móviles. Las ondas de radio que utilizan AM se emplean para la comunicación con los aviones, mientras que los receptores AM pueden utilizarse en ciertos tipos de equipos médicos.</p>	<center><img src="fmyam.jpg" width="500" height="300"></center>
+</div></div>
+	
+	<div class="container">
+	
+	<h1>Características de AM</h1><p>
+		<li>
+Rango de cobertura: AM puede transmitir en largas distancias, especialmente durante la noche cuando las ondas se reflejan en la ionosfera.</li><li>Calidad de sonido: Tiende a ser más susceptible a la interferencia, lo que puede afectar la claridad del sonido.</li>
+<li>Uso común: Principalmente utilizada para estaciones de noticias, talk shows, y deportes</li>
+.</p></div>
+</body>
+</html>

@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>creacion directa en programas de graficos </title>
+<style>
+    body {
+    background-image: url("fondo5.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    font-family: Cambria, "Hoefler Text", "Liberation Serif", Times, "Times New Roman", serif;
+    color: #2E2E2E;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+h1 {
+    font-size: 3em;
+    color: #1E4D2B; /* Verde oscuro */
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    margin-top: 30px;
+    text-shadow: 1px 1px 3px #9FD5A3;
+}
+
+hr {
+    border: none;
+    height: 6px;
+    background: linear-gradient(90deg, #a1d99b, #31a354, #a1d99b);
+    width: 70%;
+    margin: 25px auto 40px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #31a354;
+}
+
+.container {
+    width: 80%;
+    max-width: 900px;
+    background: rgba(255, 255, 255, 0.95);
+    margin: 20px auto 40px;
+    padding: 25px 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(50, 115, 54, 0.25);
+    text-align: left;
+    transition: box-shadow 0.3s ease;
+}
+
+.container:hover {
+    box-shadow: 0 12px 30px rgba(50, 115, 54, 0.5);
+}
+
+h2 {
+    color: #2E7D32; /* Verde fuerte */
+    font-size: 2.2em;
+    margin-bottom: 20px;
+    border-bottom: 3px solid #81C784;
+    padding-bottom: 5px;
+}
+
+b {
+    color: #27632a;
+}
+
+p, li {
+    font-size: 1.2em;
+    line-height: 1.7;
+    color: #3b3b3b;
+}
+
+ul {
+    list-style: none;
+    padding-left: 1.2em;
+    margin-top: 15px;
+}
+
+ul li::before {
+    content: "•";
+    color: #4CAF50;
+    font-weight: bold;
+    display: inline-block;
+    width: 1em;
+    margin-left: -1em;
+    font-size: 1.3em;
+}
+
+img {
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    max-width: 100%;
+    height: auto;
+    transition: transform 0.3s ease;
+}
+
+img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+}
+
+/* Ajustes para imágenes flotantes */
+img[style*="float: left"] {
+    margin: 0 20px 15px 0;
+    max-width: 280px;
+    float: left;
+    border-radius: 12px;
+    box-shadow: 0 5px 12px rgba(46, 125, 50, 0.3);
+}
+
+img[style*="float: right"] {
+    margin: 0 0 15px 20px;
+    max-width: 280px;
+    float: right;
+    border-radius: 12px;
+    box-shadow: 0 5px 12px rgba(46, 125, 50, 0.3);
+}
+
+/* Para limpiar floats después de los párrafos */
+.container::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+/* Centrado para títulos dentro de containers cuando se usa <center> */
+.container p center,
+.container center {
+    display: block;
+    margin: 20px auto;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .container {
+        width: 90%;
+        padding: 20px;
+        text-align: justify;
+    }
+    h1 {
+        font-size: 2em;
+    }
+    h2 {
+        font-size: 1.8em;
+    }
+    img[style*="float: left"],
+    img[style*="float: right"] {
+        float: none !important;
+        display: block;
+        margin: 20px auto;
+        max-width: 80%;
+    }
+}
+
+    </style>
+</head>
+<body>
+
+<h1> Creacion directa en programas de graficos  </h1>
+	<hr>
+	<div class="container">
+	<img src="cre.jpg" alt="crea" width="300" height="150" style="float: left;margin-left: : 10px;"><nav><b>¿Que es?</b><br>La creación directa es el proceso de generar imágenes o diseños desde cero, utilizando exclusivamente herramientas digitales dentro de un programa gráfico. A diferencia del escaneo de dibujos hechos a mano o del uso de plantillas, esta técnica comienza y termina en el entorno digital.
+	 
+<br>
+<b>Etapas comunes en la creación directa:</b><br>
+<br>
+<b>1.Boceto digital (opcional):</b> usando una tableta o directamente con herramientas de dibujo.<br>
+
+<b>2.Trazado limpio:</b> líneas definidas, vectores o formas geométricas.<br>
+
+<b>3.Coloración:</b> aplicación de color, sombras, degradados o texturas.<br>
+
+<b>4.Detalles y efectos:</b> reflejos, desenfoques, sombras proyectadas, brillos, etc.<br>
+
+<b>5. Exportación:</b><br> guardar la obra para impresión o publicación en medios digitales.
+
+	<section></div>
+	<ul><div class="container">
+	
+	<b><p>Tipos de programas gráficos según el tipo de creación</b><br></p>
+<li><b> Gráficos vectoriales (basados en líneas y curvas matemáticas):</b><br>
+Adobe Illustrator<br>
+CorelDRAW<br>
+Inkscape (gratuito)<br>
+Usos comunes: logotipos, infografías, ilustraciones escalables, tipografía personalizada.
+		</li>
+<li><b>Gráficos rasterizados (basados en píxeles):</b><br><img src="progra.jpeg" alt="programas" width="280" height="180" style="float: right;margin-right: 10px;">
+Adobe Photoshop<br>
+GIMP (gratuito)<br>
+Krita (enfocado a ilustración)<br>
+Usos comunes: pintura digital, retoque fotográfico, collages, efectos visuales</li>
+<li><b>Ilustración y pintura digital:</b><br>Procreate (iPad)<br>
+Clip Studio Paint<br>
+Krita<br>
+Permiten usar pinceles personalizados, efectos de textura, presión del lápiz digital, etc.</li>	
+<li><b>Modelado y diseño 3D:</b><br>
+Blender (gratuito y potente)<br>
+Autodesk Maya<br>
+Cinema 4D<br>
+Se usa para esculturas digitales, videojuegos, animación 3D, diseño de personajes.		</li>	
+		</div>
+		<div class="container">
+<p><b><center>Ventajas</center></b></p>
+<ul>
+<li><b>Precisión y limpieza:</b>El entorno digital permite modificar, deshacer, ampliar o mover elementos sin dañar el diseño.</li>
+<li><b>Capas y organización:</b>Se pueden separar los elementos (líneas, colores, sombras) en capas independientes.
+</li>
+<li><b>Acceso a herramientas avanzadas:</b>  Pinceles personalizables, efectos de iluminación, transformaciones, simetría, etc.</li>
+<li><b>Facilidad para exportar en múltiples formatos:</b>   PNG, SVG, PDF, PSD, JPG, etc.</li>
+<center><img src="dg.jpg" width="500" height="300"></center>
+</ul></div>
+</div>	
+</body>
+</html>
+

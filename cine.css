@@ -1,0 +1,195 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Open+Sans:wght@400;600&display=swap');
+
+/* Fondo estilo cine con degradado animado */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Open Sans', sans-serif;
+    background: linear-gradient(270deg, #0a0a0a, #1c1c1c, #0a0a0a);
+    color: #fff8e7;
+    overflow-x: hidden;
+    text-align: center;
+}
+
+/* Fondo animado tipo luces de cine */
+body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background: radial-gradient(circle at 20% 30%, rgba(255, 215, 0, 0.1), transparent 40%),
+                radial-gradient(circle at 80% 70%, rgba(255, 0, 0, 0.1), transparent 40%);
+    animation: lightsMove 12s ease-in-out infinite alternate;
+    z-index: -1;
+}
+
+@keyframes lightsMove {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.15) rotate(1deg); }
+    100% { transform: scale(1); }
+}
+
+/* Título principal estilo cine */
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 3.5rem;
+    color: #FFD700; /* dorado cinematográfico */
+    text-transform: uppercase;
+    letter-spacing: 5px;
+    margin: 40px 0 20px;
+    text-shadow: 0 0 15px #FFD700, 0 0 30px #FF4500;
+    animation: glowTitle 3s ease-in-out infinite alternate;
+}
+
+@keyframes glowTitle {
+    0% { text-shadow: 0 0 10px #FFD700, 0 0 20px #FF8C00; }
+    100% { text-shadow: 0 0 25px #FFD700, 0 0 45px #FF4500; }
+}
+
+/* Línea decorativa estilo cine */
+hr {
+    border: none;
+    height: 5px;
+    width: 70%;
+    background: linear-gradient(to right, #FFD700, #FF4500);
+    margin: 0 auto 40px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px #FFD700, 0 0 30px #FF4500;
+}
+
+/* Contenedor tipo cartel de cine */
+.container {
+    width: 85%;
+    max-width: 950px;
+    margin: 30px auto 60px;
+    background: rgba(20, 20, 20, 0.85);
+    border-radius: 20px;
+    padding: 35px 45px;
+    box-shadow: 0 0 25px rgba(255, 215, 0, 0.6), inset 0 0 15px rgba(255, 69, 0, 0.3);
+    backdrop-filter: blur(6px);
+    text-align: left;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.container:hover {
+    transform: translateY(-6px) scale(1.02);
+    box-shadow: 0 0 40px rgba(255, 215, 0, 0.8), inset 0 0 20px rgba(255, 69, 0, 0.5);
+}
+
+/* Subtítulos estilo cine */
+h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.2rem;
+    margin-bottom: 15px;
+    color: #FF4500; /* rojo intenso */
+    border-bottom: 2px solid #FFD700;
+    padding-bottom: 5px;
+    text-shadow: 0 0 5px #FFA500;
+}
+
+h3, h4 {
+    color: #FFD700; /* dorado */
+    margin-top: 20px;
+    font-weight: 600;
+}
+
+/* Texto y listas */
+p, li {
+    font-size: 1.15rem;
+    line-height: 1.7;
+    color: #fff8e7;
+}
+
+ul {
+    padding-left: 25px;
+}
+
+ul li {
+    margin-bottom: 10px;
+    position: relative;
+    padding-left: 28px;
+}
+
+ul li::before {
+    content: '🎬';
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: #FFD700;
+    font-size: 1.2rem;
+}
+
+/* Imágenes estilo cartel de cine */
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 20px auto 30px;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(255, 215, 0, 0.5), 0 0 25px rgba(255, 69, 0, 0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+img:hover {
+    transform: scale(1.08) rotate(-1deg);
+    box-shadow: 0 0 35px rgba(255, 215, 0, 0.7), 0 0 40px rgba(255, 69, 0, 0.5);
+}
+
+/* Tablas estilo cine */
+table {
+    width: 100%;
+    border-spacing: 25px;
+    margin-bottom: 60px;
+}
+
+td {
+    vertical-align: top;
+}
+
+/* Botones estilo cine */
+a {
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 15px;
+    padding: 14px 32px;
+    background: linear-gradient(90deg, #FFD700, #FF4500);
+    color: #1c1c1c;
+    font-weight: 700;
+    border-radius: 30px;
+    box-shadow: 0 6px 15px rgba(255, 215, 0, 0.5);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+a:hover {
+    transform: scale(1.1) rotate(-2deg);
+    box-shadow: 0 12px 25px rgba(255, 215, 0, 0.7);
+}
+
+/* Footer estilo cine */
+.footer {
+    text-align: center;
+    margin-top: 60px;
+    font-size: 1.3em;
+    color: #FFD700;
+    font-weight: 700;
+    text-shadow: 0 0 10px rgba(255, 215, 0, 0.7), 0 0 20px rgba(255, 69, 0, 0.5);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .container {
+        width: 95%;
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 2.5rem;
+    }
+
+    h2 {
+        font-size: 1.8rem;
+    }
+
+    p, li {
+        font-size: 1rem;
+    }
+}

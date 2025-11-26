@@ -1,0 +1,320 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>ipdi</title>
+<style> 
+        /* Reset básico */
+    * {
+        box-sizing: border-box;
+    }
+
+    body {
+        background-image: url('ip.jpg');
+        background-size: cover;
+        background-position: center;
+        background-attachment: fixed;
+        font-family: Cambria, "Hoefler Text", "Liberation Serif", Times, "Times New Roman", serif;
+        color: #333;
+        margin: 0;
+        padding: 0;
+        text-align: center;
+    }
+
+    h1 {
+        font-size: 2.8em;
+        color: #1402FF;
+        text-transform: uppercase;
+        letter-spacing: 3px;
+        margin-top: 30px;
+        text-shadow: 1px 1px 6px rgba(20, 2, 255, 0.6);
+    }
+
+    hr {
+        border: none;
+        height: 6px;
+        background: linear-gradient(90deg, #2200FF, #1402FF, #2200FF);
+        width: 80%;
+        margin: 25px auto 40px;
+        border-radius: 8px;
+        box-shadow: 0 0 15px rgba(20, 2, 255, 0.7);
+    }
+
+    .container {
+        width: 85%;
+        max-width: 1000px;
+        margin: 20px auto 40px;
+        background: rgba(255, 255, 255, 0.95);
+        padding: 30px 40px;
+        border-radius: 15px;
+        box-shadow: 0 10px 30px rgba(20, 2, 255, 0.15);
+        text-align: left;
+    }
+
+    /* Estilo para tablas si quieres usar */
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-bottom: 30px;
+    }
+
+    /* Imagen principal con texto al lado */
+    img.left-img {
+        float: left;
+        margin-right: 25px;
+        margin-bottom: 20px;
+        width: 450px;
+        height: auto;
+        border-radius: 15px;
+        box-shadow: 0 10px 30px rgba(20, 2, 255, 0.25);
+        transition: transform 0.3s ease;
+    }
+
+    img.left-img:hover {
+        transform: scale(1.05);
+        box-shadow: 0 15px 40px rgba(20, 2, 255, 0.4);
+    }
+
+    h2 {
+        color: #B21E63;
+        font-size: 2.2em;
+        margin-bottom: 20px;
+        border-bottom: 3px solid #B21E63;
+        padding-bottom: 8px;
+    }
+
+    h4 {
+        color: #5a1f43;
+        font-size: 1.6em;
+        margin-top: 30px;
+        margin-bottom: 15px;
+        font-weight: 600;
+    }
+
+    p {
+        font-size: 1.15em;
+        line-height: 1.7;
+        margin-bottom: 20px;
+        color: #3a3a3a;
+        text-align: justify;
+    }
+
+    ul {
+        list-style: none;
+        padding-left: 1.4em;
+        margin-bottom: 25px;
+    }
+
+    ul li::before {
+        content: "•";
+        color: #B21E63;
+        font-weight: bold;
+        display: inline-block;
+        width: 1em;
+        margin-left: -1em;
+        font-size: 1.4em;
+        line-height: 1;
+        vertical-align: middle;
+    }
+
+    ul li {
+        font-size: 1.15em;
+        line-height: 1.6;
+        margin-bottom: 15px;
+        color: #4b4b4b;
+    }
+
+    /* Imagenes centradas */
+    .container img {
+        display: block;
+        margin: 25px auto;
+        max-width: 100%;
+        height: auto;
+        border-radius: 12px;
+        box-shadow: 0 6px 20px rgba(178, 30, 99, 0.25);
+        transition: transform 0.3s ease;
+    }
+
+    .container img:hover {
+        transform: scale(1.05);
+        box-shadow: 0 12px 35px rgba(178, 30, 99, 0.45);
+    }
+
+    /* Imagen pequeña flotante */
+    img.float-right {
+        float: right;
+        margin-left: 20px;
+        margin-bottom: 15px;
+        width: 300px;
+        height: auto;
+        border-radius: 12px;
+        box-shadow: 0 8px 22px rgba(178, 30, 99, 0.3);
+        transition: transform 0.3s ease;
+    }
+
+    img.float-right:hover {
+        transform: scale(1.07);
+        box-shadow: 0 15px 40px rgba(178, 30, 99, 0.5);
+    }
+
+    /* Limpiar floats */
+    .container::after {
+        content: "";
+        display: block;
+        clear: both;
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+        .container {
+            width: 95%;
+            padding: 20px;
+            text-align: justify;
+        }
+        img.left-img, img.float-right {
+            float: none;
+            display: block;
+            margin: 20px auto 30px;
+            width: 90%;
+            max-width: 450px;
+        }
+        h1 {
+            font-size: 2em;
+        }
+        h2 {
+            font-size: 1.8em;
+        }
+        h4 {
+            font-size: 1.4em;
+        }
+    }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Introduccion al Procesamiento Digital de Imagenes </h1>
+        <hr color=#0A00FF size="20px" widht="20px">
+        <table>
+            <tr>
+                <td colspan="2">
+                    <img src="prod.jpg" alt="Imagenes digitales" width="450" height="180" class="left-img">
+                    <p> El procesamiento de imágenes digitales es una disciplina que se encarga de la manipulación y análisis de imágenes a través de computadoras. Su objetivo es mejorar la calidad de las imágenes, extraer información relevante o transformarlas para diversos fines, como la visión artificial, la compresión o el reconocimiento de patrones.</p>
+					<h2>¿Que es la Imagen Digital?</h2>
+					<p>Una imagen digital o gráfico digital es una representación bidimensional de una imagen a partir de una matriz numérica, frecuentemente en binario (unos y ceros). Dependiendo de si la resolución de la imagen es estática o dinámica, puede tratarse de
+una imagen matriarcal (o mapa de bits) o de un gráfico vectorial. El mapa de bits es
+el formato más utilizado en informática.</p>
+                </td>
+            </tr>
+            <tr></table>	
+				
+                <td colspan="2">
+					<div class="container">
+                   <h2>Origen</h2>
+						<p>El procesamiento de imágenes digitales tiene sus raíces en diversas disciplinas como la fotografía, la óptica y la computación. Su desarrollo ha sido impulsado por avances en matemáticas, electrónica y tecnología computacional.
+<ul><li><b>1. Primeros Avances (Siglo XIX - Mediados del Siglo XX)</b>
+
+En el siglo XIX, se desarrollaron las primeras técnicas de fotografía y óptica que sentaron las bases para el análisis de imágenes.
+
+A principios del siglo XX, científicos comenzaron a experimentar con métodos manuales y mecánicos para mejorar imágenes, como el ajuste de contraste y la reducción de ruido en fotografías.</li>
+
+
+<li><b>2. Aparición de la Computación (1950-1960)</b>
+
+Con la llegada de las primeras computadoras en los años 50, se iniciaron experimentos para procesar imágenes digitalmente.
+
+Uno de los primeros usos del procesamiento de imágenes digitales fue en la NASA, donde se mejoraban imágenes espaciales capturadas por satélites.</li>
+
+
+<li><b>3. Avance Tecnológico y Algoritmos (1970-1980)</b>
+
+Se desarrollaron algoritmos matemáticos para la mejora de imágenes, filtrado, detección de bordes y compresión.
+
+Surgieron aplicaciones médicas, como la tomografía computarizada (CT) y la resonancia magnética (MRI).
+
+En la industria, comenzó a utilizarse en control de calidad mediante visión artificial.</li>
+
+
+<li><b>4. Expansión y Aplicaciones Modernas (1990-Presente)</b>
+
+La mejora en hardware (procesadores más rápidos, GPUs, sensores avanzados) permitió el desarrollo de aplicaciones en tiempo real.
+
+Se popularizaron técnicas de visión por computadora, reconocimiento facial, inteligencia artificial y realidad aumentada.
+
+Hoy en día, el procesamiento de imágenes digitales es una herramienta clave en medicina, seguridad, astronomía, entretenimiento y muchas otras áreas.</li></ul>
+</p>
+ <h2>Conceptos Fundamentales</h2>
+<center><img src="imagen.png" alt="Conceptos" width="500" height="250" ></center>	
+ <h4>Representacion de Imagenes</h4>
+                    <p style:text:>Las imágenes digitales están formadas por una matriz de píxeles. Cada píxel tiene un valor numérico que representa la intensidad de luz (en imágenes en escala de grises) o una combinación de colores (en imágenes en color).</p>
+<ul>
+<li><b>Imágenes en escala de grises:</b> Cada píxel tiene un valor de intensidad entre 0 (negro) y 255 (blanco).</li>
+
+<li><b>Imágenes en color:</b> Se representan mediante modelos como RGB (Rojo, Verde, Azul) o CMYK (Cian, Magenta, Amarillo, Negro).</li>
+
+<li><b>Imágenes binarias: </b>Solo contienen dos valores (0 y 1), usadas en segmentación y procesamiento de formas.</li></ul>
+			
+                    <h4>Tipos</h4>
+                    <p>El procesamiento de imágenes se puede dividir en tres niveles:</p>
+<ul>
+	<li><b>Bajo nivel:</b> Operaciones básicas como filtrado de ruido, ajuste de brillo y contraste.</li>
+
+	<li><b>Medio nivel:</b> Detección de bordes, segmentación y extracción de características.</li>
+
+	<li><b>Alto nivel:</b> Reconocimiento de patrones, visión por computadora e inteligencia artificial.</li></ul>
+     
+                    <h4>Tecnicas</h4>
+                    <ul>
+<li><b>1. Mejora y Restauración</b>
+
+Corrección de brillo y contraste: Ajusta la intensidad de la imagen.
+
+Filtros de suavizado: Eliminan ruido y suavizan la imagen.
+
+Filtros de realce: Resaltan detalles y bordes importantes.</li>
+
+
+<li><b>2. Transformaciones Geométricas</b>
+
+Rotación, escalado y traslación: Cambian la orientación y el tamaño de la imagen.
+
+Corrección de perspectiva: Ajusta deformaciones en imágenes inclinadas.</li>
+
+
+<li><b>3. Segmentación de Imágenes</b>
+
+Separa objetos o regiones dentro de una imagen.
+
+Métodos comunes: Umbralización, detección de contornos, segmentación basada en regiones.</li>
+
+
+<li><b>4. Compresión de Imágenes</b>
+
+Reduce el tamaño de archivos sin perder demasiada calidad.
+
+Formatos comunes: JPEG (con pérdida), PNG (sin pérdida).</li>
+
+
+<li><b>5. Visión por Computadora e Inteligencia Artificial</b>
+
+Reconocimiento facial.
+
+Detección de objetos en imágenes y videos.
+
+Diagnóstico médico automatizado.</li></ul>
+  <h4>Aplicaciones</h4>
+ <p>El procesamiento de imágenes se usa en diversas áreas:</p>
+<ul>
+<li><b>Medicina:</b> Diagnóstico por imágenes, radiografías y resonancias.</li>
+
+<li><b>Seguridad:</b> Reconocimiento facial, huellas dactilares, videovigilancia.</li>
+
+<li><b>Industria:</b> Control de calidad en líneas de producción.</li>
+
+<li><b>Astronomía:</b> Análisis de imágenes satelitales y telescópicas.</li>
+
+<li><b>Entretenimiento:</b> Edición de imágenes, efectos visuales en cine y videojuegos.</li></ul><img src="m.jpg" alt="Conceptos" width="300" height="200" >
+				
+</div>
+</body>
+</html>

@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>imagenes digitales</title>
+    <style>
+        body {
+    background-image: url('dig.jpg');
+    background-size: cover;
+    background-position: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #f4f4f4;
+    text-align: center;
+    backdrop-filter: blur(2px);
+}
+
+h1 {
+    font-size: 3em;
+    color: #00ffe7;
+    margin-top: 30px;
+    text-transform: uppercase;
+    text-shadow: 2px 2px 6px #000;
+    letter-spacing: 3px;
+}
+
+hr {
+    border: none;
+    height: 4px;
+    width: 75%;
+    background: linear-gradient(to right, #ff00cc, #3333ff);
+    border-radius: 10px;
+    margin: 20px auto;
+}
+
+.container {
+    width: 85%;
+    margin: 40px auto;
+    background: rgba(25, 25, 25, 0.85);
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 0 25px rgba(0, 255, 255, 0.25);
+    text-align: justify;
+    transition: transform 0.3s ease-in-out;
+}
+.container:hover {
+    transform: scale(1.01);
+}
+
+nav, section, aside {
+    font-size: 1.15em;
+    line-height: 1.8;
+    color: #eeeeee;
+}
+
+img {
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.1);
+    margin: 15px 0;
+}
+
+ul {
+    list-style: none;
+    padding-left: 20px;
+}
+
+ul li {
+    position: relative;
+    padding-left: 25px;
+    margin-bottom: 12px;
+    color: #ffffff;
+}
+
+ul li::before {
+    content: "✦";
+    position: absolute;
+    left: 0;
+    color: #ff66cc;
+    font-size: 1em;
+    top: 0;
+}
+
+b {
+    color: #ffcc00;
+}
+
+@media (max-width: 768px) {
+    .container {
+        width: 95%;
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 2.2em;
+    }
+
+    img {
+        width: 100%;
+        height: auto;
+        float: none !important;
+        margin: 20px 0;
+    }
+}
+
+    </style>
+</head>
+<body>
+<div id="contenedor">
+<h1>Imagenes Digitales</h1>
+	<hr>
+	<div class="container">
+		<nav><b><center>¿Que son?</center></b><br>
+	  <img src="img.jpg" alt="Redes computadora" width="250" height="170" style="float: left;margin-right: 10px;">La imagen digital se refiere a la representación visual de información en formato digital, es decir, en forma de bits y bytes que pueden ser procesados por computadoras y otros dispositivos electrónicos. A través de la digitalización, las imágenes se convierten en datos que pueden ser almacenados, manipulados, transmitidos y visualizados de forma eficiente y versátil.<br>
+	¿como se crearon las imagenes digitales?<br>Las imágenes digitales se crean utilizando una técnica llamada muestreo y cuantificación. En primer lugar, la imagen se divide en pequeños puntos llamados píxeles. Cada píxel tiene un valor numérico que representa su color y brillo. Los píxeles se agrupan en una matriz, y cada uno se almacena como un valor numérico en una tabla.Luego, se utiliza un proceso llamado cuantificación para reducir la cantidad de colores que se utilizan en la imagen. Por ejemplo, una imagen en escala de grises puede tener 256 tonos diferentes. La cuantificación reduce esta cantidad a un número menor, por ejemplo, 128 tonos. Esto reduce el tamaño del archivo de imagen y hace que sea más fácil de almacenar y procesar</nav></div>
+		<div class="container"><section>
+	<b>Tipos de Imagenes digitales</b><br>
+	Hay varios tipos diferentes de imágenes digitales, y cada uno se utiliza para fines diferentes. Algunos de los tipos más comunes incluyen:
+<ul>
+<li><b>Imágenes JPEG:</b>Este es un formato comúnmente utilizado para fotografías digitales. Las imágenes JPEG utilizan compresión con pérdida, lo que significa que la calidad de la imagen se reduce con el fin de reducir el tamaño del archivo</li>
+<li><b>Imágenes PNG:</b><img src="tp.jpg" alt="Tipos" width="230" height="160" style="float: right; 10px;"> Este formato es popular para imágenes que requieren transparencia, como logotipos y gráficos. Las imágenes PNG utilizan compresión sin pérdida, lo que significa que la calidad de la imagen no se ve comprometida.</li>
+<li><b>Imágenes GIF:</b> Este formato se utiliza para imágenes animadas y gráficos simples. Las imágenes GIF son limitadas en cuanto a la cantidad de colores que se pueden utilizar, lo que las hace ideales para gráficos simples en línea.</li>
+<li><b>Imágenes RAW:</b> Este es un formato de imagen sin procesar que se utiliza en fotografía digital. Las imágenes RAW no se comprimen y contienen toda la información capturada por la cámara. Esto permite a los fotógrafos editar la imagen con mayor flexibilidad y detalle.</li></ul></section>
+</div><div class="container">clas<aside>
+<b>Estas compresiones se llevan a cabo con la finalidad de minimizar el espacio que ocupan ciertas imágenes y existen dos tipos:</b>
+<br>
+<b>Lossless:</b>a través de este proceso se logra comprimir la imagen sin que esta pierda ningún elemento por pequeño que sea, con la ventaja que posteriormente se puede recuperar la imagen original sin problemas
+<br>
+<b>Lossy:</b> la idea de utilizar este proceso de compresión es ocupar el menor espacio posible, hacer la imagen lo menos pesada, pero ello lamentablemente hace que se pierdan partes de esta, aunque en ocasiones esto sea imperceptible.
+
+Mencionaremos a continuación algunos de los tipos de formatos de imágenes digitales rasterizadas
+ <ul><br><br>
+<img src="tci.jpg" alt="compresion" width="500" height="200" style="float: right;">
+<li><b>Formato JPG/JPEG</b></li>
+<li><b>Formato extensión de imagen Gif</b></li>
+<li><b>Formato de imagen PNG</b></li>
+<li><b>Formato extensión de imagen .tiff / .tif</b></li>
+<li><b>Formato de imagen RAW</b></li>
+<li><b>Formato de imagen BMP</b></li>
+<li><b>Formato extensión de archivo de imagen .psd</b></li></ul>
+<br><br>
+Algunos de estos formatos permiten comprimir imágenes con o sin perdidas y también funcionan para imágenes Rasters y vectoriales.
+	</aside></div>
+</div>	
+</body>
+</html>

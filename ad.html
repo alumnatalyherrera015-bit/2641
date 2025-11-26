@@ -1,0 +1,222 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Ad</title>
+</head>
+<style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Playfair+Display&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #240046, #5a189a);
+  color: #eee;
+  text-align: center;
+  min-height: 100vh;
+  overflow-x: hidden;
+  position: relative;
+}
+
+/* Fondo animado con ondas sutiles */
+body::before {
+  content: '';
+  position: fixed;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle at center, rgba(255, 182, 193, 0.15), transparent 70%);
+  animation: wavePulse 10s ease-in-out infinite;
+  z-index: -1;
+}
+
+@keyframes wavePulse {
+  0%, 100% { transform: scale(1); opacity: 0.3; }
+  50% { transform: scale(1.1); opacity: 0.15; }
+}
+
+h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 3.8rem;
+  color: #ff52a0;
+  margin-top: 40px;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+  text-shadow: 0 4px 10px #c1006b;
+  animation: glow 2.5s ease-in-out infinite alternate;
+}
+
+@keyframes glow {
+  from {
+    text-shadow: 0 0 10px #ff52a0, 0 0 30px #ff52a0, 0 0 40px #ff52a0;
+  }
+  to {
+    text-shadow: 0 0 20px #e1007a, 0 0 50px #e1007a, 0 0 70px #e1007a;
+  }
+}
+
+hr {
+  border: none;
+  height: 6px;
+  background: linear-gradient(90deg, #ff52a0, #8429ff, #00bfff);
+  width: 60%;
+  margin: 20px auto 50px;
+  border-radius: 10px;
+  box-shadow: 0 0 15px #ff52a0;
+}
+
+/* Contenedores principales */
+.container {
+  background: rgba(30, 12, 55, 0.85);
+  max-width: 900px;
+  margin: 20px auto 60px;
+  padding: 35px 40px;
+  border-radius: 25px;
+  box-shadow: 0 8px 40px rgba(255, 82, 160, 0.5);
+  color: #f1e6f9;
+  text-align: left;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  position: relative;
+}
+
+.container:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 50px rgba(255, 82, 160, 0.8);
+}
+
+h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.6rem;
+  color: #ff52a0;
+  margin-bottom: 15px;
+  border-bottom: 3px solid #8429ff;
+  padding-bottom: 10px;
+}
+
+/* Párrafos y listas */
+p, li {
+  font-size: 1.25rem;
+  line-height: 1.7;
+  margin-bottom: 18px;
+  color: #dcd6f7;
+}
+
+ul {
+  list-style: none;
+  padding-left: 25px;
+}
+
+ul li {
+  position: relative;
+  padding-left: 35px;
+  margin-bottom: 15px;
+  font-weight: 600;
+  color: #f7defc;
+}
+
+ul li::before {
+  content: '🎧';
+  position: absolute;
+  left: 0;
+  top: 0;
+  font-size: 1.4rem;
+  filter: drop-shadow(1px 1px 1px #551a8b);
+}
+
+/* Imágenes */
+img {
+  display: block;
+  max-width: 100%;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(255, 82, 160, 0.6);
+  margin: 30px auto;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  cursor: pointer;
+}
+
+img:hover {
+  transform: scale(1.05) rotate(2deg);
+  box-shadow: 0 15px 35px rgba(255, 82, 160, 0.9);
+}
+
+/* Texto en negrita destacado */
+strong {
+  color: #ff99cc;
+  font-weight: 700;
+  font-size: 1.3rem;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Tabla para centrar el contenido */
+table {
+  margin: 0 auto;
+  border-collapse: collapse;
+  width: 90%;
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+  h1 {
+    font-size: 2.8rem;
+  }
+  h2 {
+    font-size: 2rem;
+  }
+  .container {
+    padding: 25px 20px;
+  }
+  p, li {
+    font-size: 1.1rem;
+  }
+  img {
+    width: 90%;
+  }
+}
+
+    </style>
+<body>
+	
+	<h1 style="font-size: 2.5em; color:#E000FF; text-align: center; text-transform: uppercase; letter-spacing: 2px; margin-top: 20px;">Audio Digital</h1>
+	<hr color="##D4FAFF" size="20px" widht="20px">
+	<table>
+        <tr>
+            <td><div class="container">
+				<h2>¿Que es Audio Digital</h2><p><strong>El audio digital se refiere al proceso de convertir ondas sonoras analógicas en información digital, que puede ser almacenada, procesada y transmitida de manera eficiente. En lugar de utilizar señales eléctricas continuas, como en el audio analógico, el audio digital se basa en la representación de la información de sonido en forma de números binarios, es decir, ceros y unos.</strong></p>
+				 <center><img src="queesad.jpg" width="400" height="300"></center>
+				<h2>¿Cómo funciona el audio digital?</h2> <p>Para que el audio analógico se convierta en digital, se realiza un proceso de muestreo y cuantificación. El muestreo consiste en tomar mediciones del sonido a intervalos regulares de tiempo, creando una secuencia de muestras discretas que representan la señal original. La cuantificación asigna un valor numérico a cada muestra, determinando la precisión con la que se reproduce el sonido.
+<br><br> <center><img src="cfunciona.jpg" width="400" height="300"></center>
+Una vez que el sonido ha sido muestreado y cuantificado, se codifica en formato digital utilizando algoritmos de compresión de datos. Esta compresión reduce el tamaño del archivo de audio sin comprometer significativamente la calidad del sonido, lo que permite almacenar y transmitir grandes cantidades de archivos de audio de manera eficiente.</p>
+				
+				<h2>Aplicaciones del Audio Digital</h2><p>El audio digital tiene una amplia gama de aplicaciones en la actualidad, desde la grabación y reproducción de música hasta la creación de efectos de sonido en películas y videojuegos. Algunos de los usos más comunes del audio digital incluyen:
+
+Producción musical: la mayoría de los estudios de grabación utilizan tecnología digital para grabar, editar y mezclar música.
+Transmisión de música en línea: plataformas como Spotify y Apple Music utilizan archivos de audio digital para ofrecer música a sus usuarios.
+Telecomunicaciones: las señales de voz se digitalizan para su transmisión a través de redes telefónicas.
+Cine y televisión: los efectos de sonido y la música en las películas y programas de televisión se crean y editan digitalmente.
+En resumen, el audio digital ha revolucionado la forma en que interactuamos con el sonido, permitiendo una mayor calidad de audio, una mayor flexibilidad en la manipulación del sonido y una mayor eficiencia en el almacenamiento y transmisión de archivos de sonido. Su impacto en la industria de la música y la tecnología es innegable, y su importancia seguirá creciendo a medida que avance la tecnología.</p>  <center><img src="aplic.jpg" width="400" height="300"></center>
+				<h2>Evolución del audio digital</h2><p>A medida que la tecnología ha avanzado, también lo ha hecho el audio digital. En la actualidad, contamos con una serie de formatos de audio digital que ofrecen diferentes niveles de calidad y compresión. Algunos de los formatos más populares incluyen:<div class="container">
+<li>WAV: Un formato sin compresión que ofrece la mejor calidad de sonido, pero ocupa mucho espacio.</li>
+<li>MP3: Un formato comprimido que reduce el tamaño del archivo, sacrificando algo de calidad para facilitar el almacenamiento y la transmisión</li>
+<li>FLAC: Un formato de compresión sin pérdida que mantiene la calidad del audio original, ideal para audiófilos.</li>
+<li>AAC: Un formato que ofrece mejor calidad que MP3 a tasas de bits similares, utilizado por plataformas como Apple Music.</li>
+				</p></div> <h2>Las principales características del audio digital </h2>
+				<p>incluyen:<div class="container">
+<li>Calidad de Sonido: El audio digital puede reproducir sonidos con una calidad excepcional, lo que lo hace ideal para la música, el cine y otros medios.</li>
+<li>Facilidad de Edición: Los archivos de audio digital se pueden editar fácilmente con software especializado, permitiendo modificaciones y mejoras sin pérdida significativa de calidad.</li>
+<li>Compatibilidad: Los formatos digitales son compatibles con múltiples dispositivos, desde computadoras hasta teléfonos móviles y reproductores de música.</li>
+<li>Almacenamiento: El audio digital ocupa menos espacio que el audio analógico, lo que facilita su almacenamiento y transferencia.</li>
+<li>Transmisión y Streaming: Gracias a su formato digital, las transmisiones de audio son más eficientes, permitiendo servicios de streaming de música y radio en tiempo real.
+				</li><center><img src="carad.jpg" width="400" height="300"></center></div>Exploraremos a fondo qué es el audio digital, sus diferentes formatos, como WAV, MP3 y FLAC, y cómo su calidad y características impactan en la experiencia auditiva. También analizaremos cómo la evolución del audio digital ha transformado la industria musical y las plataformas de streaming, permitiendo a los usuarios acceder a una vasta biblioteca de sonidos de manera instantánea. Acompáñanos en este recorrido para entender mejor el fascinante mundo del audio digital y su relevancia en nuestra vida cotidiana.
+
+</p>
+				</div>
+				
+				
+</body>
+</html>

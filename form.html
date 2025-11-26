@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formatos de Imagen </title>
+<style>
+     body {
+    background-image: url("fondo6.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    font-family: Cambria, "Hoefler Text", "Liberation Serif", Times, "Times New Roman", serif;
+    color: #2E2E2E;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+h1 {
+    font-size: 3em;
+    color: #184d47; /* Verde oscuro */
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    margin-top: 30px;
+    text-shadow: 1px 1px 4px #a3c9c4;
+}
+
+hr {
+    border: none;
+    height: 6px;
+    background: linear-gradient(90deg, #75b09c, #184d47, #75b09c);
+    width: 70%;
+    margin: 30px auto 40px;
+    border-radius: 10px;
+    box-shadow: 0 0 12px #184d47;
+}
+
+.container {
+    width: 80%;
+    max-width: 900px;
+    background: rgba(255, 255, 255, 0.95);
+    margin: 20px auto 40px;
+    padding: 30px 35px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(24, 77, 71, 0.25);
+    text-align: left;
+    transition: box-shadow 0.3s ease;
+}
+
+.container:hover {
+    box-shadow: 0 14px 40px rgba(24, 77, 71, 0.5);
+}
+
+h2 {
+    color: #31745a;
+    font-size: 2.2em;
+    margin-bottom: 20px;
+    border-bottom: 3px solid #75b09c;
+    padding-bottom: 7px;
+}
+
+b {
+    color: #2c594b;
+}
+
+p, li {
+    font-size: 1.2em;
+    line-height: 1.7;
+    color: #3b3b3b;
+}
+
+ul {
+    list-style: none;
+    padding-left: 1.2em;
+    margin-top: 15px;
+}
+
+ul li::before {
+    content: "•";
+    color: #b22263;
+    font-weight: bold;
+    display: inline-block;
+    width: 1em;
+    margin-left: -1em;
+    font-size: 1.3em;
+}
+
+img {
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+    max-width: 100%;
+    height: auto;
+    transition: transform 0.3s ease;
+    margin: 20px 0;
+}
+
+img:hover {
+    transform: scale(1.06);
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.25);
+}
+
+/* Imágenes flotantes */
+img[style*="float: right"] {
+    float: right;
+    margin: 0 0 15px 20px;
+    max-width: 280px;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(24, 77, 71, 0.2);
+}
+
+img[style*="float: left"] {
+    float: left;
+    margin: 0 20px 15px 0;
+    max-width: 280px;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(24, 77, 71, 0.2);
+}
+
+/* Limpiar floats */
+.container::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+/* Centrado para contenido en <center> */
+.container p center,
+.container center {
+    display: block;
+    margin: 25px auto;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .container {
+        width: 90%;
+        padding: 20px;
+        text-align: justify;
+    }
+    h1 {
+        font-size: 2em;
+    }
+    h2 {
+        font-size: 1.8em;
+    }
+    img[style*="float: right"],
+    img[style*="float: left"] {
+        float: none !important;
+        display: block;
+        margin: 20px auto;
+        max-width: 80%;
+    }
+}
+
+    </style>
+</head>
+<body>
+
+<h1>Formatos de imagen</h1>
+	<hr>
+	<div class="container">
+	<nav><p><b>¿Que son los formatos de imagen?</b><br>
+	Los formatos de imagen son tipos de archivos digitales que almacenan imágenes. Cada formato tiene una manera específica de guardar información como:<br>
+<center>Colores y píxeles<br>
+Tamaño del archivo<br>
+Transparencia<br>
+Capas o efectos<br>
+Animación (en algunos casos)</center>
+<br>
+<b>Existen dos grandes tipos de formatos:</b>
+<ul><li><b>Formatos rasterizados (o bitmap):</b><br>
+  La imagen se compone de miles o millones de píxeles.<br>
+  Ejemplos: JPEG, PNG, GIF, BMP, TIFF, PSD<br>
+  Ideales para: fotos, pinturas digitales, escaneos.<br>
+  Mejor calidad de sonido: Tiene mayor fidelidad que la AM, lo que la hace ideal para música y voces.</li>
+<li><b>Formatos vectoriales:</b><br>
+La imagen se construye con fórmulas matemáticas (líneas, curvas y formas).<br>
+Ejemplo: SVG<br>
+Ideales para: logotipos, ilustraciones, gráficos que deben escalarse sin perder calidad.<br></li></ul>
+<center><img src="forimg.jpg" width="500" height="300"></center></div>
+	<section></div>
+	<ul><div class="container">
+	<img src="ig.jpg" alt="modulada" width="280" height="130" style="float: right;margin-right: 10px;"><b>¿Por que es importante saber esto?</b><br>Elegir el formato adecuado depende de lo que quieras hacer con la imagen:<br>
+Si es para web, usa JPEG o PNG.<br>
+Si necesitas transparencia, usa PNG o SVG.<br>
+Si vas a imprimir, mejor TIFF o PDF.
+</li></div>  
+</ul>
+		<div class="container">
+<b>Formatos mas comunes:</b><br> 
+<ul>
+<li>JPEG / JPG (Joint Photographic Experts Group)Rasterizado (basado en píxeles),con pérdida (reduce calidad para disminuir tamaño)<br>
+Ventajas: Ligero, ideal para fotos y web
+Desventajas: Pérdida de calidad cada vez que se guarda<br>
+Uso común: Fotografías, redes sociales, páginas web</li>
+<li>PNG (Portable Network Graphics)Rasterizado, Sin pérdida<br>
+Ventajas: Soporta transparencias, buena calidad<br>
+Desventajas: Archivos más pesados que JPG<br>
+Uso común: Logos, imágenes con fondo transparente, diseño web</li>
+<li>GIF (Graphics Interchange Format)Rasterizado Sin pérdida (limitado a 256 colores)<br>
+Ventajas: Soporta animación y transparencias simples<br>
+Desventajas: Calidad baja, paleta de colores limitada<br>
+Uso común: Memes animados, iconos simples</li>
+<li>BMP (Bitmap Image File)
+Rasterizado usualmente sin compresión
+Ventajas: Calidad alta<br>
+Desventajas: Archivos muy pesados<br>
+Uso común: Imágenes sin compresión, edición detallada (aunque poco usado hoy)</li>
+<li>TIFF / TIF (Tagged Image File Format) Rasterizado puede ser sin pérdida
+Ventajas: Calidad profesional, conserva todos los datos<br>
+Desventajas: Tamaño grande, no siempre compatible con navegadores<br>
+Uso común: Fotografía profesional, impresión, escaneo</li>
+<li>SVG (Scalable Vector Graphics)Vectorial No aplica (es texto basado en XML)
+Ventajas: Escalable sin perder calidad, editable con código o software vectorial
+Desventajas: No adecuado para fotos realistas
+Uso común: Logotipos, íconos, gráficos web</li>
+<li>PSD (Photoshop Document) Rasterizado (con capas) Sin pérdida (formato de trabajo)<br>
+Ventajas: Conserva capas, efectos, editable<br>
+Desventajas: Solo compatible con Photoshop u otros editores avanzados<br>
+Uso común: Archivos fuente de diseño gráfico</li>
+<li>PDF (Portable Document Format) Puede contener imágenes rasterizadas y vectoriales<br>
+Ventajas: Conserva diseño para impresión o visualización<br>
+Desventajas: No siempre editable como imagen<br>
+Uso común: Diseño editorial, documentos, impresiones gráficas</li>
+	<center><img src="jp.png" width="500" height="300"></center>
+</ul></div>
+</div>	
+</body>
+</html>
+
+

@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Mac</title>
+<style>
+    :root {
+        --bg-dark: #0a0f1c;
+        --bg-light: #1a1333;
+        --text: #fff4fb;
+        --muted: #ffcce7;
+        --pink: #ff7ce0;
+        --blue: #80eaff;
+        --purple: #c79bff;
+        --mint: #a3ffd6;
+        --yellow: #ffe680;
+    }
+
+    /* Fondo animado con partículas kawaii */
+    body {
+        margin: 0;
+        font-family: 'Comic Neue', 'Segoe UI', sans-serif;
+        color: var(--text);
+        background: linear-gradient(135deg, var(--bg-dark), var(--bg-light));
+        background-attachment: fixed;
+        overflow-x: hidden;
+        position: relative;
+    }
+
+        body::before {
+            content: "";
+            position: fixed;
+            inset: 0;
+            pointer-events: none;
+            background-image: radial-gradient(circle at 20% 30%, rgba(255,124,224,0.15) 0, transparent 60%), radial-gradient(circle at 80% 70%, rgba(128,234,255,0.15) 0, transparent 55%), radial-gradient(circle at 50% 10%, rgba(199,155,255,0.15) 0, transparent 55%);
+            animation: glowmove 10s infinite alternate ease-in-out;
+            z-index: -1;
+        }
+
+    @keyframes glowmove {
+        0% {
+            transform: translateY(0);
+        }
+
+        100% {
+            transform: translateY(-25px);
+        }
+    }
+
+    /* título principal */
+    h1 {
+        text-align: center;
+        font-size: 3.4rem;
+        margin: 30px 0 40px;
+        letter-spacing: 2px;
+        background: linear-gradient(90deg,var(--pink),var(--mint),var(--blue));
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        text-shadow: 0 0 22px rgba(255,124,224,.8);
+        animation: wavy 4s infinite ease-in-out;
+    }
+
+    @keyframes wavy {
+        0%,100% {
+            transform: skewX(0deg);
+        }
+
+        50% {
+            transform: skewX(3deg);
+        }
+    }
+
+    /* subtítulos */
+    h2 {
+        font-size: 1.7rem;
+        margin-bottom: 10px;
+        color: var(--yellow);
+        text-shadow: 0 0 15px rgba(255,230,128,.9);
+        animation: glowpop 3s infinite ease-in-out;
+    }
+
+    @keyframes glowpop {
+        0%,100% {
+            transform: scale(1);
+        }
+
+        50% {
+            transform: scale(1.04);
+        }
+    }
+
+    /* párrafos */
+    p {
+        line-height: 1.8;
+        font-size: 1.1rem;
+        text-align: justify;
+        color: var(--muted);
+        opacity: .95;
+    }
+
+    /* contenedor */
+    .container {
+        max-width: 900px;
+        margin: 0 auto;
+        padding: 0 20px;
+        display: flex;
+        flex-direction: column;
+        gap: 28px;
+    }
+
+    /* tarjetas brillantes pastel */
+    .section-card {
+        position: relative;
+        background: rgba(255,255,255,0.07);
+        border: 2px solid rgba(255,255,255,.2);
+        border-radius: 25px;
+        padding: 26px;
+        backdrop-filter: blur(12px);
+        box-shadow: 0 0 30px rgba(255,124,224,.25);
+        transition: .35s;
+        overflow: hidden;
+    }
+
+        /* destellos dentro de las tarjetas */
+        .section-card::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(120deg, transparent, rgba(255,124,224,.15), transparent);
+            opacity: 0;
+            transition: .5s;
+        }
+
+        .section-card:hover::before {
+            opacity: 1;
+            transform: translateX(20px);
+        }
+
+        .section-card:hover {
+            transform: translateY(-6px) scale(1.025);
+            box-shadow: 0 0 45px rgba(124,221,255,.4);
+        }
+
+    /* chips */
+    .tag {
+        display: inline-block;
+        padding: 6px 14px;
+        margin: 6px 6px 0 0;
+        font-size: .8rem;
+        font-weight: 700;
+        border-radius: 999px;
+        background: linear-gradient(90deg,var(--pink),var(--purple));
+        color: #fff;
+        box-shadow: 0 0 14px rgba(255,124,224,.6);
+        animation: floaty 4s infinite ease-in-out;
+    }
+
+    @keyframes floaty {
+        0%,100% {
+            transform: translateY(0);
+        }
+
+        50% {
+            transform: translateY(-6px);
+        }
+    }
+
+    /* imágenes kawaii */
+    img {
+        border-radius: 22px;
+        box-shadow: 0 0 25px rgba(255,124,224,.45);
+        transition: .35s;
+    }
+
+        img:hover {
+            transform: scale(1.05) rotate(1deg);
+            box-shadow: 0 0 40px rgba(128,234,255,.55);
+        }
+
+    /* footer */
+    footer {
+        text-align: center;
+        padding: 20px;
+        margin-top: 50px;
+        color: var(--yellow);
+        font-size: .95rem;
+        letter-spacing: 1px;
+        border-top: 2px dashed rgba(255,255,255,.25);
+        animation: floaty 6s infinite ease-in-out;
+    }
+
+</style>
+</head>
+<body>
+  <h1>Maquinas Virtuales</h1>
+
+  <div class="container">
+    <div class="section-card">
+      <h2>¿Qué es?</h2>
+      <p>
+        Una vez nos ha quedado claro que una máquina virtual no es realmente ninguna máquina llena de engranajes con un casco de realidad virtual, sino un software, entremos más en detalle sobre qué son las máquinas virtuales.<br><br>
+        Lo primero que debes saber es que hay dos tipos de máquinas virtuales diferenciadas por su funcionalidad: las de sistema y las de proceso, si bien la gran mayoría de las veces que oigas hablar de una máquina virtual casi seguro que se estarán refiriendo a las de sistema.
+      </p>
+    
+<div style="text-align:center; margin:20px 0;">
+  <img src="R.jpg" alt="imagen vectorial" width="450" height="250" style="border-radius:20px; box-shadow:0 0 25px rgba(255,124,224,.5);">
+</div></div>
+    <div class="section-card">
+      <h2>Máquinas virtuales de sistema</h2>
+      <p>
+        Una máquina virtual de sistema es aquella que emula a un ordenador completo. En palabras llanas, es un software que puede hacerse pasar por otro dispositivo -como un PC- de tal modo que puedes ejecutar otro sistema operativo en su interior. Tiene su propio disco duro, memoria, tarjeta gráfica y demás componentes de hardware, aunque todos ellos son virtuales.<br><br>
+        Que sus componentes sean virtuales no quiere decir necesariamente que no existan. Por ejemplo, una máquina virtual puede tener unos recursos reservados de 2 GB de RAM y 20 GB de disco duro, que obviamente salen de algún sitio: del PC donde está instalada la máquina virtual, también llamado a veces el hipervisor, el host o el anfitrión. Otros dispositivos podrían realmente ser inexistentes físicamente, como por ejemplo un CD-ROM que en verdad es el contenido de una imagen ISO en vez de un lector de CD de verdad.
+      </p>
+    <div style="text-align:center; margin:20px 0;">
+ <img src="CFwM_fBqVGJOM4Aba3xR1Hu_Py8.jpg" alt="imagen vectorial" width="450" height="450" style="border-radius:20px; box-shadow:0 0 25px rgba(255,124,224,.5);">
+</div></div>
+
+    <div class="section-card">
+<h2>Para qué se usan las máquinas virtuales<h2>
+    <p>
+        Todo esto está muy bien, pero ¿para qué querría alguien crear un PC virtual dentro de su PC?
+        Aunque de entrada parezca trivial, la verdad es que las máquinas virtuales tienen una gran variedad de utilidades tanto en el ámbito profesional como para el usuario común.
+        Estos son los principales usos:
+    </p>
+
+    <div style="text-align:center; margin:25px 0;">
+        <img src="R (1).jpg" alt="imagen vectorial" width="650" height="450"
+             style="border-radius:22px; box-shadow:0 0 25px rgba(255,124,224,.5);">
+    </div>
+
+    <ul style="line-height:1.8; color:var(--muted); padding-left:20px;">
+
+        <li style="margin-bottom:12px;">
+            <strong>Para poder probar otros sistemas operativos.</strong><br>
+            Instalar un sistema operativo en tu PC es un proceso largo y difícil de revertir.
+            Con una máquina virtual puedes probar versiones nuevas de Windows, Linux u otros sistemas sin riesgo:
+            si algo sale mal, simplemente la borras.
+        </li>
+
+        <li style="margin-bottom:12px;">
+            <strong>Para ejecutar programas antiguos.</strong><br>
+            Cuando una empresa depende de software que no se actualiza hace décadas, las máquinas virtuales permiten ejecutarlo en hardware moderno.
+            Lo mismo ocurre con juegos o aplicaciones antiguas que ya no funcionan en sistemas actuales.
+        </li>
+
+        <li style="margin-bottom:12px;">
+            <strong>Para usar aplicaciones de otros sistemas operativos.</strong><br>
+            Puedes usar programas exclusivos de Linux desde Windows, o viceversa, simplemente ejecutándolos dentro de una máquina virtual.
+        </li>
+
+        <li style="margin-bottom:12px;">
+            <strong>Para probar una aplicación en distintos sistemas.</strong><br>
+            Los desarrolladores suelen probar sus apps en varias versiones de Windows o Linux.
+            En vez de usar muchos equipos, pueden usar una sola PC con múltiples máquinas virtuales.
+        </li>
+
+        <li style="margin-bottom:12px;">
+            <strong>Como seguridad adicional.</strong><br>
+            Una máquina virtual está aislada del sistema principal, lo que permite realizar pruebas peligrosas
+            como instalar malware para estudiarlo sin afectar tus datos.
+        </li>
+
+        <li style="margin-bottom:12px;">
+            <strong>Por su dinamismo.</strong><br>
+            Puedes guardar estados exactos, ampliarlas, moverlas a otro hardware y seguirán funcionando.
+            Por esto son esenciales en empresas que manejan servidores con muchas páginas web o servicios alojados.
+        </li>
+
+    </ul>
+
+    <p>
+        Todos estos usos vienen con una pega principal: <strong>el rendimiento</strong>.
+        Tu PC debe ejecutar dos sistemas operativos a la vez, por lo que se requiere más potencia.
+        Aunque el hardware moderno ayuda mucho, emular siempre exige más recursos que ejecutar un sistema directamente.
+    </p>
+
+</div>
+
+</body>
+</html>

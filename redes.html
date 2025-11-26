@@ -1,0 +1,230 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>redes</title>
+</head>
+	<body>
+	<style>
+   @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Roboto', sans-serif;
+    background: #0a0f25; /* fondo oscuro elegante */
+    color: #e0f7ff;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+/* Fondo dinámico con líneas de red sutiles */
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: radial-gradient(circle at center, #0f1b3d 0%, #0a0f25 100%);
+    z-index: -2;
+}
+
+.network-grid {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background-image: repeating-linear-gradient(0deg, rgba(0,255,255,0.05) 0, rgba(0,255,255,0.05) 1px, transparent 1px, transparent 25px),
+                      repeating-linear-gradient(90deg, rgba(0,255,255,0.05) 0, rgba(0,255,255,0.05) 1px, transparent 1px, transparent 25px);
+    z-index: -1;
+}
+
+/* Título principal */
+h1 {
+    font-size: 3rem;
+    margin: 40px 0 20px;
+    color: #00f0ff;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    text-shadow: 0 0 10px #00f0ff, 0 0 20px #0088ff;
+}
+
+/* Línea decorativa */
+hr {
+    width: 60%;
+    height: 4px;
+    margin: 20px auto 40px;
+    background: linear-gradient(90deg, #00f0ff, #0088ff);
+    border-radius: 5px;
+}
+
+/* Tarjetas de contenido */
+.container {
+    width: 85%;
+    max-width: 1000px;
+    margin: 30px auto;
+    background: rgba(10, 15, 40, 0.85);
+    padding: 30px 35px;
+    border-radius: 20px;
+    box-shadow: 0 0 25px rgba(0, 240, 255, 0.3), inset 0 0 15px rgba(0, 100, 255, 0.2);
+    backdrop-filter: blur(6px);
+    text-align: left;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.container:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 40px rgba(0, 240, 255, 0.5), inset 0 0 20px rgba(0, 100, 255, 0.3);
+}
+
+/* Subtítulos */
+h2 {
+    font-size: 2rem;
+    color: #00cfff;
+    margin-bottom: 15px;
+    text-shadow: 0 0 8px #00cfff;
+}
+
+/* Párrafos y listas */
+p, li {
+    font-size: 1.1rem;
+    line-height: 1.7;
+    color: #cceeff;
+    text-align: justify;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+ul li {
+    position: relative;
+    margin-bottom: 12px;
+    padding-left: 25px;
+}
+
+ul li::before {
+    content: '▸';
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: #00f0ff;
+    font-weight: bold;
+}
+
+/* Imágenes con glow */
+img {
+    display: block;
+    max-width: 100%;
+    border-radius: 15px;
+    margin: 25px auto;
+    box-shadow: 0 0 20px rgba(0, 240, 255, 0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 35px rgba(0, 240, 255, 0.5);
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    margin-top: 60px;
+    font-size: 1.2rem;
+    color: #00cfff;
+    text-shadow: 0 0 8px #00cfff;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    h1 { font-size: 2.4rem; }
+    .container { padding: 20px; width: 95%; }
+    h2 { font-size: 1.6rem; }
+    p, li { font-size: 1rem; }
+}
+</style>
+
+
+ <h1><center><font color="#FFFCFC" face="Times New Roman" size="8pts">Redes de Computadoras</center></h1></font>
+        <hr color="#3390ff" size="20px" widht="20px">
+		
+                    <div class="container">
+	                <h2>¿Qué son las redes de computadoras y para que se utilizan?</h2>
+		<img src="compu.jpg" alt="Redes computadora" width="400" height="200" style="float: left;margin-right: 10px;">
+<table>
+<td>
+<tr>
+                    <p style="text-align: justify"><font color="#000000"  face="Times New Roman" size="4pts">Una red de computadoras es cualquier grupo de dispositivos de cómputo interconectados que pueden enviar o recibir datos. Un dispositivo de cómputo no es sólo una computadora, es cualquier dispositivo que puede correr un programa, como una tableta, teléfono o sensor inteligente y a través de esos sistemas pueden compartir información en paquetes de datos, que se transmiten mediante impulsos eléctricos, ondas electromagnéticas o cualquier otro medio físico.
+
+Las redes de computadoras no son diferentes, en su lógica de intercambio, de otros procesos de comunicación: cuentan con un emisor, un receptor y un mensaje, un medio a través del cual transmitirlo y una serie de códigos para garantizar el mutuo entendimiento. La particularidad es que en este caso, los emisores y receptores son computadoras.
+
+La invención de las redes de computadoras supuso una revolución tecnológica, social y económica, permitiendo la interacción a distancia para numerosas operaciones, y es uno de los grandes adelantos de finales del siglo XX en materia de informática.
+
+						Quien posee una red de computadoras puede manejar un sistema de comunicación interna, compartiendo archivos, puntos de acceso a Internet o incluso el control de periféricos como impresoras, escáneres, etc.Esto significa que las computadoras pueden intercambiar información directamente, superando distancias físicas y reduciendo el tiempo necesario para ello.</p></font>
+	</div>
+             <br>
+	<h2>Tipos de Redes de Computadoras</h2>
+	<img src="tipos.jpg" alt="Redes computadora" width="400" height="200" style="float: right; 10px;">
+	<p style="text-align: justify"><font color="#000000"  face="Times New Roman" size="4pts">Comúnmente, las redes informáticas se clasifican según su alcance, del siguiente modo:</p></font>
+	<style>
+		ul{
+			list-style-type: circle;
+		}
+		</style>	
+<ul>
+	<li><b><font color="#000000"  face="Times New Roman">
+		LAN.</b>Local Area Network (“Red de Área Local”) se llama a las redes de menor tamaño, como las de un locutorio o cyber café, o una casa.</li>
+<li>MAN.</b> Metropolitan Area Network (“Red de Área Metropolitana”) designa a redes de tamaño intermedio, como las de los campus universitarios o las grandes bibliotecas y empresas.</li>
+<li>WAN.</b> Wide Area Network (“Red de Área Amplia”) es como se llama a las redes de mayor envergadura y alcance, como la red global de Internet.</li>
+</ul>
+		<p >También pueden clasificarse las redes según la tecnología que permite la conexión, de la siguiente manera:</p></font>
+<style>
+		ul{
+			list-style-type: circle;
+		}
+		</style>	
+<ul>
+	<li> Entrelazan computadores mediante algún sistema físico de cables: por trenzado, cable coaxial o fibra óptica.</li>
+<li>Redes de medios no guiados.Conectan sus computadores mediante medios dispersos y de alcance de área, como ondas de radio, infrarrojo o microondas.</li>
+</ul>
+<div class="container">
+<h2>Historia de las Redes de Computadora</h2>
+<p>
+	Las redes de computadoras, hoy indispensables en la vida cotidiana y en el desarrollo tecnológico, surgieron en la década de 1950 en Estados Unidos con la fundación de la Agencia de Proyectos de Investigación Avanzados (ARPA), más tarde conocida como DARPA.<<br><br> Esta entidad del Departamento de Defensa fue instrumental en la revolución de la información, con un enfoque en la investigación y el desarrollo de tecnologías con aplicaciones tanto militares como civiles. La Oficina de Técnicas de Procesamiento de Información (IPTO), una división de ARPA, se dedicó a la tarea de desarrollar sistemas computacionales avanzados que pudieran comunicarse entre sí, superando las limitaciones de las computadoras de la época, que eran máquinas voluminosas y aisladas, operando sin la capacidad de interconexión.Las primeras redes informáticas fueron herederas de las ya difundidas redes telegráficas y luego telefónicas, ya que aplicaban los mismos principios.
+
+La conexión de los primeros ordenadores, que eran lentos, costosos y ocupaban un cuarto entero. La primera transmisión entre uno y otro se dio en 1940, cuando enviaron un mensaje de la Universidad de Darmouth en Nuevo Hampshire a Nueva York.
+
+Así surgió Internet, exclusivamente para usos militares al principio, pero después como un servicio doméstico más.
+
+La creación en los años posteriores de los miniordenadores y computadoras personales revolucionó este campo, permitiendo en la década de los 80 que las computadoras emplearan sus módems para enviar y recibir información por vía telefónica.
+
+En la década siguiente, cuando Internet ya era un servicio de demanda masiva, las líneas telefónicas fueron la vía de conexión de estos módems, llamados “dial up” o de discado, pues ocupaban la línea.
+
+Posteriormente se introdujo el ADSL o “banca ancha”, que permitió la transmisión por canales independientes, y finalmente la tecnología WiFi, que suprimió el cableado que iba tradicionalmente hasta la computadora.
+	</p></font></div>
+<center><img src="historia.jpg" alt="Historia" width="350" height="250" ></center>
+		
+<h2>Topologia de Red</h2>
+ <img src="topo.jpg" alt="Redes computadora" width="400" height="200" style="float: left;margin-right: 10px;">
+		<p>Se llama así al modelo de interconexión que dispone de las relaciones entre clientes y servidores dentro de una red. Puede ser de tres tipos:</font>
+<style>
+		ul{
+			list-style-type: circle;
+		}
+		</style>	
+			<ul>
+				
+<li> Un servidor está a la cabeza de la red y los clientes repartidos a lo largo de una línea recta a partir de él. Esta línea es el único canal de comunicación, llamado bus o backbone (“columna vertebral”).</li>
+<li>El servidor está en el centro y cada cliente tiene una conexión exclusiva con él, por lo que la comunicación entre servidores debe pasar primero por el centro.</li>
+<li>>En anillo o circular.</b> Todas las computadoras están conectadas en círculo, en contacto con las cercanas y en igualdad de condiciones.</li>
+
+</ul>
+			</p>
+		
+
+
+	
+
+
+	
+
+</body>
+</html>

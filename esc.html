@@ -1,0 +1,215 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>escaner</title>
+</head>
+ <style>
+        /* Fuente y colores base */
+    @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap');
+
+    body {
+        background-image: url('fondoesc.jpeg');
+        background-size: cover;
+        background-position: center;
+        font-family: 'Montserrat', sans-serif;
+        color: #2c2c2c;
+        margin: 0;
+        padding: 0;
+        text-align: center;
+        background-attachment: fixed;
+        /* efecto overlay para mejor legibilidad */
+        position: relative;
+        min-height: 100vh;
+    }
+
+    body::before {
+        content: "";
+        position: fixed;
+        top: 0; left: 0; right: 0; bottom: 0;
+        background: rgba(58, 34, 75, 0.65);
+        z-index: -1;
+        backdrop-filter: blur(6px);
+    }
+
+    h1 {
+        font-size: 3rem;
+        color: #e0c3fc;
+        text-transform: uppercase;
+        letter-spacing: 4px;
+        margin: 30px 0 10px 0;
+        text-shadow: 0 0 10px #9f0a5b;
+        transition: color 0.3s ease;
+    }
+    h1:hover {
+        color: #f9a8d4;
+        cursor: default;
+    }
+
+    hr {
+        border: none;
+        height: 6px;
+        width: 80%;
+        max-width: 700px;
+        margin: 15px auto 40px auto;
+        background: linear-gradient(90deg, #9f0a5b, #f9a8d4);
+        border-radius: 8px;
+        box-shadow: 0 2px 10px rgba(255, 105, 180, 0.7);
+        transition: width 0.5s ease;
+    }
+    hr:hover {
+        width: 90%;
+    }
+
+    .container {
+        background: rgba(255, 255, 255, 0.95);
+        width: 80%;
+        max-width: 900px;
+        margin: 20px auto 40px auto;
+        padding: 30px 40px;
+        border-radius: 20px;
+        box-shadow: 0 8px 25px rgba(155, 30, 99, 0.35);
+        text-align: left;
+        transition: box-shadow 0.3s ease;
+    }
+    .container:hover {
+        box-shadow: 0 12px 40px rgba(155, 30, 99, 0.6);
+    }
+
+    h2 {
+        color: #b21e63;
+        font-size: 2.2rem;
+        margin-bottom: 15px;
+        border-bottom: 3px solid #f9a8d4;
+        padding-bottom: 8px;
+        letter-spacing: 1.2px;
+        font-weight: 700;
+    }
+
+    p, li {
+        font-size: 1.15rem;
+        line-height: 1.7;
+        color: #444;
+        margin-bottom: 1em;
+    }
+
+    ul {
+        list-style: none;
+        padding-left: 1.2em;
+    }
+
+    ul li::before {
+        content: '●';
+        color: #b21e63;
+        font-weight: 900;
+        display: inline-block;
+        width: 1em;
+        margin-left: -1em;
+        font-size: 1.3rem;
+        line-height: 1;
+        vertical-align: middle;
+        transition: color 0.3s ease;
+    }
+    ul li:hover::before {
+        color: #f9a8d4;
+        cursor: default;
+    }
+
+    /* Imágenes centradas y con sombra suave */
+    img {
+        display: block;
+        margin: 20px auto 30px auto;
+        max-width: 100%;
+        height: auto;
+        border-radius: 15px;
+        box-shadow: 0 8px 20px rgba(155, 30, 99, 0.25);
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    img:hover {
+        transform: scale(1.05);
+        box-shadow: 0 12px 30px rgba(155, 30, 99, 0.45);
+        cursor: default;
+    }
+
+    /* Aside style for extra emphasis */
+    aside .container {
+        background: linear-gradient(135deg, #f9a8d4, #e0c3fc);
+        color: #3a224b;
+        font-style: italic;
+        box-shadow: 0 10px 30px rgba(155, 30, 99, 0.4);
+    }
+
+    /* Responsive adjustments */
+    @media (max-width: 768px) {
+        h1 {
+            font-size: 2.2rem;
+        }
+        .container {
+            width: 95%;
+            padding: 20px;
+        }
+        h2 {
+            font-size: 1.8rem;
+        }
+        p, li {
+            font-size: 1rem;
+        }
+    }
+    </style>
+<body>
+	 <h1 style="font-size: 2.5em; color:#3A224B; text-align: center; text-transform: uppercase; letter-spacing: 2px; margin-top: 20px;">Escaner</h1>
+	<hr color="#A72BF9" size="20px" widht="20px">
+<div class="container">
+	<h2>¿Qué es un escaner?</h2><p>El escáner es un dispositivo o periférico de computadora que ha sido diseñado para permitirnos digitalizar una imagen impresa para transferirla a nuestra computadora con el fin de procesarla a través de programas como Photoshop o GIMP, o incluirla en algún proyecto de diseño gráfico o documento de otro tipo.
+<br><br>
+Mediante el escáner estaremos en posición de realizar tareas que de otra manera serían poco prácticas o que demandaría mucho trabajo, tales como el reconocimiento de textos mediante el OCR, o la obtención de imágenes de elementos específicos, los que no podemos encontrar en Internet.
+	 <center><img src="esc1.jpg" width="400" height="300"></center>
+	</p></div>
+	
+	<div class="container"><h2>¿Cómo funciona un escáner?</h2><p>
+Básicamente, un escáner funciona mediante luz, es decir que el dispositivo proyecta luz sobre la imagen que debe tomar y luego la recorre leyendo línea por línea lo que está impreso en ella mediante sensores del tipo CCD o CID, analizando cada pixel y asignándole un valor, que luego se utilizará para enviarse a la computadora para que la procese y convierta en una imagen que podamos utilizar.
+
+El modo que tienen los escáneres para comunicarse con la PC es a través de la llamada interfaz, la que puede ser en la actualidad USB o Firewire, siendo hace algunos años SCSI y puerto paralelo las principales vías de conexión. 
+		<br><br> 
+		A través de este medio de comunicación el escáner envía a la PC, específicamente al software que está comunicado con el dispositivo, la información necesaria para reconstruir la imagen en la pantalla, y que incluyen los tres parámetros más importantes, la profundidad del color, la resolución y la densidad. Estos tres elementos en conjunto determinan la calidad del resultado final del escaneado, es decir de la imagen “levantada” por el escáner.<center><img src="esccomo.jpg" width="400" height="500"></center>
+
+</p></div>
+	
+	<div class="container"><h2>Tipos de escáner</h2><p>En la actualidad, los escáneres básicos, es decir aquellos que podemos utilizar en la oficina o en el hogar, son en general del tipo de cama, también llamados “Planos” y vienen equipados con conexión USB y una resolución no superior a los 4800 DPI, si bien estos son interpolados, es decir una combinación de óptica y software. Sin embargo, esta resolución es adecuada a la mayoría de los trabajos que se realizan en estos ámbitos. Este tipo de escáneres de cama o planos pueden llegar a tener la capacidad para escanear documentos hasta el formato Oficio.<br><br>Otros tipos de escáner básicos son los llamados “Escáneres de mano”, los cuales y de acuerdo a su nombre deben ser utilizados en forma manual, lo que la mayoría de las veces se traduce en un imagen distorsionada. Sin embargo, pueden llegar a ser muy útiles para cuando necesitamos escanear documentos y no podemos acceder a algo de mejor calidad.
+
+También existen otros tipos de escáneres como los escáneres de tambor, utilizados en las artes gráficas, y que ofrecen valores de resolución y tamaño extremadamente altos, aptos para este tipo de actividad.
+
+</p><div class="container"><h2>Escaner de documentos</h2><p>La digitalización de documentos se ha convertido en los últimos años en una verdadera necesidad, no sólo a nivel hogareño, sino sobre todo en los ámbitos de las empresas, ya que el escanear documentos que están en papel ofrece una enorme cantidad de ventajas.<br><br>
+
+Entre ellas podemos mencionar a grandes rasgos ventajas tales como un notable ahorro en el consumo de papel, reducción del espacio físico que ocupan los documentos, la posibilidad de obtener un almacenamiento mucho más seguro para dichos documentos digitales y al mismo tiempo el poder acceder a dichos documentos de forma online desde cualquier lugar y en cualquier momento.</p>
+		 <center><img src="escdoc.jpg" width="400" height="300"></center>
+					
+	<br><br><p>Esas son sólo algunas de las principales ventajas del escaneo de documentos, y es por ello y por muchas otras razones que cada vez se vuelven más populares en el mercado los escáner de documentos, los cuales son dispositivos desarrollados para precisamente realizar la digitalización de este tipo de archivos, entre los que se incluyen facturas y remitos, expedientes, legajos, credenciales, tarjetas, libros y una gran variedad de documentación impresa de todo tipo.
+<br><br>
+Entre las principales características de los modernos escáner de documentos podemos mencionar que al contrario de lo que sucede con los escáner convencionales, suelen ser mucho más pequeños, ya que poseen las dimensiones adecuadas precisamente para llevar a cabo el escaneo de este tipo de documentación.	</p>
+		<h2>Escaner PDF</h2><p>Una de las formas más tradicionales y más eficientes en el momento de escanear documentos que luego podrán visualizarse en forma digital en la pantalla de la computadora, es convertir esos archivos escaneados al formato de archivo PDF.
+		Esto se debe a varios beneficios que brindan este tipo de archivos, pero sobre todo su popularidad se debe a su principal ventaja, la cual reside en el hecho que un archivo PDF posee una enorme compatibilidad con casi todos los tipos de sistema, además de poder ser fácilmente portable a través de pendrives, tarjetas de memoria e incluso en la nube.</p>
+		<br><br> <center><img src="escpdf.png" width="400" height="300"></center>
+<p>Bien sabemos que un archivo PDF es fácilmente ejecutable y visualizable tanto en Windows, como en iOS, Android y los más diversos sistemas operativos, y esa es precisamente su principal ventaja.
+<br>
+De todas formas, antes de repasar los pasos a seguir para poder escanear un documento y transformarlo al formato PDF de la manera adecuada, debemos tener en cuenta una serie de pautas realmente importantes para poder crear un PDF desde nuestro escáner sin inconvenientes.</p>
+<h2>Escaner 3D</h2><p>Los escáner 3D son aquellos que nos permite realizar escaneo tridimensional a través de la tecnología láser, es decir que brindan la posibilidad de capturar información digital de objetos y terrenos del mundo real en el cual vivimos.<br>
+
+Para lograrlo, los escáner 3D hacen uso de la tecnología láser, ya que utilizan un haz de luz láser con la cual detectan y recorren la superficie del objeto que deseamos escanear, generando la información necesaria para poder plasmar en la computadora la figura 3D de dicho objeto, a través del uso de software que crea modelos virtuales.
+		<br> <center><img src="esc3d.png" width="400" height="300"></center><br>
+		Un escáner 3D permite escanear cualquier tipo de objeto, y en general los dispositivos de este tipo pueden ser de diferentes formatos, ya que incluso hoy día se comercializan en el mercado escáner 3D de mano.<br>
+
+Si bien existen diferentes tipos de escáners 3D, lo cierto es que el procedimiento que lleva a cabo el escáner 3D para escanear un objeto tridimensional a través del barrido realizado con el haz de láser se denomina triangulación, y en realidad se trata de medir los espacios para poder conformar la figura 3D del objeto en cuestión.</p>
+		<h2>Escaner de negativos
+</h2><p>Si bien las nuevas tecnologías digitales han dado lugar a la utilización de cámaras de fotos digitales que permiten capturar imágenes de excelente calidad, dejando casi por completo obsoletas aquellas viejas cámaras de rollo, lo cierto es que en la actualidad aún existen fotógrafos profesionales que prefieren continuar plasmando su trabajo en cámaras de película. <br><br>Esto se debe, según aseguran los expertos, en el hecho de que las cámaras de película suelen ofrecer un mayor control sobre todas las variables que intervienen en la captura de una foto. No obstante, luego de tomar una fotografía con este tipo de cámara, el fotógrafo necesitará revelar el contenido de la película, y trasladarlo al formato digital.
+<br><br><br> <center><img src="escnegativos.jpg" width="400" height="300"></center><br>
+Gracias a la tecnología actual, el proceso de revelar la película de la cámara ya no es necesario, ya que este se puede llevar a cabo a través de un escáner de negativos conectado a una computadora, para luego poder manipular y procesar digitalmente las imágenes capturadas.
+<br><br>Básicamente entonces podríamos decir que un escáner de negativos consiste en un tipo de dispositivo que permite leer el negativo de una película, recopilar la información, enviar esos datos a la computadora para luego poder visualizar el resultado en la pantalla de la misma.
+<br><br>
+En lo que respecta al software utilizado, si bien existe una enorme variedad de herramientas disponibles para ello, por lo general la mayoría de los fotógrafos profesionales suelen optar por utilizar Adobe Photoshop para la importación de las imágenes en negativo escaneadas por el escáner de negativos.
+</p>
+
+</div>
+</div>
+</body>
+</html>

@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Técnicas o Tipos de Compresión</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;700&display=swap');
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    font-family: 'Outfit', sans-serif;
+    background-color: #121212;
+    color: #e0e0e0;
+    padding: 40px 20px;
+  }
+
+  h1 {
+    font-size: 3rem;
+    text-align: center;
+    margin-bottom: 60px;
+    color: #00ffd5;
+    text-shadow: 0 0 15px #00ffd5;
+    letter-spacing: 4px;
+  }
+
+  .container {
+    max-width: 1000px;
+    margin: 0 auto 50px;
+    background: #1e1e1e;
+    border-radius: 20px;
+    padding: 40px;
+    box-shadow: 0 10px 30px rgba(0, 255, 213, 0.1);
+    transition: transform 0.3s ease;
+  }
+
+  .container:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 40px rgba(0, 255, 213, 0.25);
+  }
+
+  h2 {
+    font-size: 2rem;
+    margin-bottom: 25px;
+    color: #ff69b4;
+  }
+
+  p {
+    font-size: 1.15rem;
+    line-height: 1.7;
+    margin-bottom: 20px;
+  }
+
+  h3 {
+    font-size: 1.5rem;
+    margin-top: 30px;
+    margin-bottom: 10px;
+    color: #00ffc8;
+  }
+
+  ul {
+    list-style: none;
+    padding-left: 0;
+    margin-bottom: 30px;
+  }
+
+  ul li {
+    position: relative;
+    padding-left: 25px;
+    margin-bottom: 12px;
+  }
+
+  ul li::before {
+    content: "➤";
+    position: absolute;
+    left: 0;
+    color: #00ffd5;
+  }
+
+  img {
+    max-width: 100%;
+    border-radius: 15px;
+    margin: 30px auto;
+    display: block;
+    box-shadow: 0 10px 25px rgba(0, 255, 213, 0.2);
+    transition: transform 0.3s ease;
+  }
+
+  img:hover {
+    transform: scale(1.03);
+  }
+
+  @media (max-width: 768px) {
+    h1 {
+      font-size: 2.2rem;
+      margin-bottom: 40px;
+    }
+    h2 {
+      font-size: 1.6rem;
+    }
+    p, ul li {
+      font-size: 1rem;
+    }
+  }
+</style>
+</head>
+<body>
+
+<main>
+  <h1>Técnicas o Tipos de Compresión</h1>
+  <hr>
+<div class="container">
+  <section>
+    <h2>¿Qué es Técnicas o Tipos de Compresión?</h2>
+  <p>Compresión de datos es un proceso en el que se reduce el tamaño de los archivos de datos sin perder información para ahorrar espacio en disco y mejorar la velocidad de transmisión. Esto se logra mediante algoritmos matemáticos que eliminan partes no necesarias del archivo, como los espacios en blanco o las repeticiones.
+<br><br>
+La compresión de datos es una técnica que permite reducir el tamaño de los archivos sin perder ninguna información. Es decir, que se pueden ahorrar espacio en disco y aumentar la velocidad de transmisión. Esto se consigue mediante algoritmos matemáticos que detectan y eliminan partes no necesarias del archivo, como los espacios en blanco o las repeticiones.
+
+En el presente artículo analizaremos los diferentes tipos de compresión de datos, algoritmos, ventajas y desventajas, uso en redes y almacenamiento así como su aplicación en multimedia.
+</p>
+<center><img src="tecn.jpeg"  width="500" height="400" ></center>
+</div>
+  </section>
+
+  <section><div class="container">
+    <h2>Historia de la Compresión de Datos</h2>
+    <img src="comp.png" alt="Historia y evolución de la compresión de datos" />
+<p>La comprensión de datos se refiere al proceso de interpretar, analizar y extraer información útil a partir de datos. Su historia y origen están ligados al desarrollo de la estadística, la informática y el análisis de información.
+
+Origen y evolución:</p>
+<div class="container">
+       
+        <ul>
+            <li><span class="highlight">Claude Shannon (1948):</span> Introduce la teoría de la información, estableciendo las bases matemáticas para la compresión de datos.</li>
+            <li><span class="highlight">David A. Huffman (1952):</span> Crea la <i>codificación de Huffman</i>, un algoritmo de compresión sin pérdida usado en formatos como ZIP y JPEG.</li>
+            <li><span class="highlight">Abraham Lempel y Jacob Ziv (1977-1978):</span> Desarrollan los algoritmos <i>LZ77 y LZ78</i>, base de formatos como ZIP, GIF y PNG.</li>
+            <li><span class="highlight">Terry Welch (1984):</span> Mejora LZ78 con el <i>algoritmo LZW</i>, utilizado en GIF y otros formatos.</li>
+            <li><span class="highlight">Karlheinz Brandenburg (1990s):</span> Participa en el desarrollo del <i>MP3</i>, basado en la Transformada Discreta de Coseno (DCT).</li>
+        </ul>
+
+        <li>Siglo XVII-XVIII: Los inicios de la estadística como disciplina con figuras como John Graunt, quien analizó datos poblacionales, y Carl Friedrich Gauss, con la distribución normal.</li>
+
+<li>Siglo XIX: Florence Nightingale utilizó datos para mejorar las condiciones sanitarias en hospitales, demostrando el poder de la visualización de datos.</li>
+
+<li>1940-1950: Con el auge de las computadoras, como la ENIAC, se facilitó el procesamiento de grandes cantidades de datos.</li>
+
+<li>Década de 1960: Nace el concepto de Data Science como un campo interdisciplinario.</li>
+
+<li>Década de 1980: Surgen las bases de datos relacionales y herramientas como SQL, que simplificaron la manipulación de datos.</li>
+
+<li>2000 en adelante: Con el Big Data y el Machine Learning, la comprensión de datos se convierte en esencial, utilizando algoritmos avanzados para analizar grandes volúmenes de información.</li></div>
+		
+  </section>
+
+  <section><div class="container">
+    <h2>¿Cuáles son los tipos y métodos de compresión?</h2>
+    <img src="compression.png" alt="Tipos y métodos de compresión" />
+    
+    <h3>Tipos de compresión</h3>
+ <ul>
+      <li><strong>Compresión con pérdida (Lossy Compression)</strong></li>
+      <p>Este tipo de compresión elimina datos irrelevantes o redundantes para reducir el tamaño del archivo. Se usa principalmente en formatos multimedia, donde una ligera pérdida de calidad es aceptable.</p>
+      
+      <p><strong>📌 Ejemplos de formatos con pérdida:</strong></p>
+      <ul>
+        <li><strong>Imagen:</strong> JPEG, WebP</li>
+        <li><strong>Audio:</strong> MP3, AAC</li>
+        <li><strong>Video:</strong> MP4, H.264</li>
+      </ul>
+
+      <p><strong>📌 Ventajas:</strong></p>
+      <ul>
+        <li>✔️ Reducción significativa del tamaño del archivo.</li>
+        <li>✔️ Adecuado para aplicaciones donde la calidad absoluta no es crucial.</li>
+      </ul>
+
+      <p><strong>📌 Desventajas:</strong></p>
+      <ul>
+        <li>❌ Pérdida de calidad irreversible.</li>
+        <li>❌ No es adecuado para archivos que requieren precisión (como documentos de texto o bases de datos).</li>
+      </ul>
+
+      <li><strong>Compresión sin pérdida (Lossless Compression)</strong></li>
+      <p>Este método comprime los datos sin eliminar información, lo que permite recuperar el archivo original exactamente como estaba antes de la compresión. Se utiliza en archivos de texto, bases de datos, imágenes técnicas y archivos ejecutables.</p>
+
+      <p><strong>📌 Ejemplos de formatos sin pérdida:</strong></p>
+      <ul>
+        <li><strong>Texto y datos:</strong> ZIP, GZIP, TAR</li>
+        <li><strong>Imagen:</strong> PNG, TIFF</li>
+        <li><strong>Audio:</strong> FLAC, ALAC</li>
+      </ul>
+
+      <p><strong>📌 Ventajas:</strong></p>
+      <ul>
+        <li>✔️ Preserva la calidad original del archivo.</li>
+        <li>✔️ Útil para aplicaciones donde la precisión es esencial.</li>
+      </ul>
+
+      <p><strong>📌 Desventajas:</strong></p>
+      <ul>
+        <li>❌ La reducción de tamaño suele ser menor en comparación con la compresión con pérdida.</li>
+      </ul>
+    </ul>
+
+    <h3>Métodos de compresión</h3>
+     <p>Los algoritmos de compresión utilizan diferentes técnicas matemáticas para eliminar redundancia y reducir el tamaño de los datos.</p>
+
+    <ul>
+      <li><strong>Codificación de Huffman</strong></li>
+      <p>Es un método de compresión sin pérdida que usa códigos más cortos para los símbolos más frecuentes y códigos más largos para los menos comunes. Se usa en formatos como ZIP y JPEG.</p>
+
+      <li><strong>Codificación LZW (Lempel-Ziv-Welch)</strong></li>
+      <p>Crea diccionarios de secuencias repetidas en un archivo y las reemplaza con referencias más cortas. Se utiliza en GIF y TIFF.</p>
+
+      <li><strong>Algoritmo RLE (Run-Length Encoding)</strong></li>
+      <p>Reemplaza secuencias repetitivas de caracteres con un solo valor y un contador. Se usa en imágenes BMP y algunas formas de compresión de fax.</p>
+
+      <li><strong>Transformada discreta de coseno (DCT)</strong></li>
+      <p>Separa la imagen o el audio en componentes de frecuencia y descarta aquellas menos perceptibles. Se usa en JPEG y MP3.</p>
+
+      <li><strong>Transformada Wavelet</strong></li>
+      <p>Similar a la DCT, pero más eficiente en la compresión de imágenes y videos de alta calidad. Se usa en JPEG 2000.</p>
+
+      <li><strong>Codificación de entropía</strong></li>
+      <p>Reduce la redundancia en los datos mediante modelos estadísticos para representar la información de manera eficiente. Se usa en compresión de texto y formatos multimedia.</p>
+    </ul></div>
+  </section>
+</main>
+
+</body>
+</html>
+
+

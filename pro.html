@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Compresión con Pérdida (Lossy)</title>
+    <style>
+        body {
+    background-image: url('fondopro.jpg');
+    background-size: cover;
+    background-position: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #f0f0f0;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    backdrop-filter: brightness(0.75);
+}
+
+h1 {
+    font-size: 3em;
+    color: #0066ff;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    margin: 30px 0 10px 0;
+    text-shadow: 0 0 10px #0047b3;
+}
+
+hr {
+    border: none;
+    height: 6px;
+    width: 70%;
+    margin: 0 auto 40px auto;
+    background: linear-gradient(90deg, #ff0044, #6600ff, #00ccff);
+    border-radius: 15px;
+    box-shadow: 0 0 15px #6600ff;
+}
+
+.container {
+    width: 85%;
+    max-width: 900px;
+    margin: 30px auto;
+    background: rgba(20, 20, 40, 0.85);
+    padding: 30px 40px;
+    border-radius: 20px;
+    box-shadow: 0 0 40px rgba(0, 102, 255, 0.7);
+    text-align: left;
+    transition: transform 0.25s ease-in-out, box-shadow 0.25s ease-in-out;
+}
+
+.container:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 60px rgba(0, 153, 255, 0.9);
+}
+
+h2 {
+    font-size: 2.2em;
+    color: #66ccff;
+    margin-bottom: 20px;
+    text-shadow: 0 0 5px #3399ff;
+}
+
+p, li {
+    font-size: 1.25em;
+    line-height: 1.8;
+    color: #ddd;
+    margin-bottom: 15px;
+}
+
+ul {
+    padding-left: 20px;
+    margin-bottom: 20px;
+}
+
+ul li {
+    position: relative;
+    padding-left: 25px;
+    margin-bottom: 15px;
+}
+
+ul li::before {
+    content: '►';
+    position: absolute;
+    left: 0;
+    color: #ff3399;
+    font-weight: bold;
+    font-size: 1.3em;
+    top: 2px;
+    text-shadow: 0 0 3px #ff66cc;
+}
+
+img {
+    display: block;
+    margin: 30px auto;
+    max-width: 100%;
+    height: auto;
+    border-radius: 15px;
+    box-shadow: 0 0 20px #3399ff;
+    transition: transform 0.3s ease;
+}
+
+img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 40px #66ccff;
+}
+
+strong {
+    color: #ff66cc;
+}
+
+@media (max-width: 768px) {
+    .container {
+        width: 95%;
+        padding: 20px;
+    }
+    h1 {
+        font-size: 2.2em;
+    }
+    h2 {
+        font-size: 1.7em;
+    }
+    p, li {
+        font-size: 1.1em;
+    }
+}
+    </style>
+	<h1 style="font-size: 2.5em; color:darkblue; text-align: center; text-transform: uppercase; letter-spacing: 2px; margin-top: 20px;">Propiedades de la imagen digital</h1>
+<hr color="#0061ff" size="20px" widht="20px">
+	<body>
+	<div class="container">
+		<h2>¿Que es Propiedades de la imagen digital?</h2>
+		<p>Una imagen digital es una representación visual compuesta por píxeles organizados en una matriz de filas y columnas. Cada píxel contiene información de color e intensidad, permitiendo formar imágenes que pueden visualizarse en pantallas electrónicas o imprimirse.
+</p>
+	<center><img src="d.jpg"  width="600" height="400" >	
+		</div>
+		</center>
+		<div class="container">
+		<h2>Caracteristicas</h2>
+		<p>Una imagen digital se compone de una matriz de píxeles, donde cada píxel almacena información de color e intensidad. Sus principales características son:
+<br><br>
+<li>Resolución: Determina el número de píxeles en la imagen, expresado en megapíxeles o en dimensiones (por ejemplo, 1920x1080).</li>
+<li>Profundidad de color: Indica cuántos bits se usan para representar cada píxel, lo que afecta la cantidad de colores disponibles.</li>
+<li>Formato de archivo: Existen varios formatos como JPEG (con pérdida), PNG (sin pérdida) y GIF (para animaciones).</li>
+<li>Compresión: Puede ser con pérdida (reduce el tamaño sacrificando calidad) o sin pérdida (mantiene toda la información).</li>
+<li>Aliasing: Ocurre cuando la resolución no es suficiente para representar detalles finos, provocando efectos visuales no deseados</li>
+			
+			</p>
+			<center><img src="i.jpg"  width="600" height="400"</center>
+		</div>
+	<div class="container">
+		<h2>Tipos de Imágenes Digitales</h2>
+<ul>
+    <li><strong>Imágenes Raster o de Mapa de Bits</strong>
+        <ul>
+            <li>Se componen de una rejilla de píxeles de diferentes colores.</li>
+            <li>Dependen de la resolución: si se amplían, pueden perder calidad y volverse pixeladas.</li>
+            <li>Se utilizan en fotografías digitales y escaneos.</li>
+            <li>Ejemplos de formatos: JPEG, PNG, GIF, BMP.</li>
+        </ul>
+    </li>
+</ul>
+<li><strong>Imágenes Vectoriales</strong>
+        <ul>
+            <li>Se crean mediante fórmulas matemáticas basadas en líneas, curvas y polígonos.</li>
+            <li>No pierden calidad al ser escaladas.</li>
+            <li>Se usan en logotipos, ilustraciones y gráficos escalables.</li>
+            <li>Ejemplos de formatos: SVG, AI, EPS.</li>
+        </ul>
+    </li>
+</ul>
+			<center><img src="formatos.png" width="600" height="400"</center>
+		</div>
+	
+	<div class="container">
+	<h2>Ejemplos</h2>
+	<ul>
+    <li><strong>Fotografías digitales:</strong> Tomadas con cámaras digitales o teléfonos inteligentes.</li>
+    <li><strong>Imágenes escaneadas:</strong> Convertidas de papel a formato digital mediante escáneres.</li>
+    <li><strong>Gráficos generados por computadora:</strong> Como ilustraciones vectoriales o imágenes en 3D.</li>
+    <li><strong>Capturas de pantalla:</strong> Imágenes tomadas directamente desde una computadora o dispositivo móvil.</li>
+</ul>
+	
+	
+	<center><img src="desktop.jpg"  width="600" height="400"</center>
+	</div>
+	
+	</body>

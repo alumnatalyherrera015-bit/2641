@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Compresión con Pérdida (Lossy)</title>
+  
+  <!-- Fuentes Google -->
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&family=Roboto&display=swap" rel="stylesheet" />
+  
+  <style>
+    /* Reset */
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0; padding: 0;
+      font-family: 'Roboto', sans-serif;
+      background: linear-gradient(135deg, #e3f2fd, #bbdefb);
+      color: #263238;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    header {
+      background: linear-gradient(90deg, #283593, #5c6bc0);
+      box-shadow: 0 8px 15px rgba(40, 53, 147, 0.5);
+      padding: 50px 20px;
+      text-align: center;
+      color: #f3f4f6;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    header h1 {
+      font-family: 'Merriweather', serif;
+      font-size: 3rem;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      margin: 0;
+      text-shadow: 2px 2px 6px rgba(0,0,0,0.3);
+    }
+
+    hr {
+      width: 90%;
+      max-width: 960px;
+      height: 5px;
+      background: linear-gradient(90deg, #3949ab, #7986cb);
+      border: none;
+      border-radius: 5px;
+      margin: 30px auto 50px auto;
+      box-shadow: 0 4px 14px rgba(57, 73, 171, 0.6);
+    }
+
+    main {
+      max-width: 960px;
+      margin: 0 auto 80px auto;
+      padding: 0 25px;
+    }
+
+    section.content-block {
+      background: #ffffffcc; /* blanco semitransparente */
+      border-radius: 15px;
+      padding: 40px 45px;
+      margin-bottom: 60px;
+      box-shadow: 0 12px 28px rgba(38, 50, 56, 0.15);
+      border: 1.5px solid #5c6bc0;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    section.content-block:hover {
+      box-shadow: 0 20px 40px rgba(38, 50, 56, 0.25);
+      transform: translateY(-6px);
+    }
+
+    h2 {
+      font-family: 'Merriweather', serif;
+      font-weight: 700;
+      font-size: 2.4rem;
+      color: #283593;
+      border-bottom: 4px solid #5c6bc0;
+      padding-bottom: 12px;
+      margin-bottom: 28px;
+      text-shadow: 1px 1px 3px rgba(92, 107, 192, 0.7);
+    }
+
+    p {
+      font-size: 1.18rem;
+      color: #37474f;
+      margin-bottom: 24px;
+    }
+
+    ul {
+      list-style-type: none;
+      padding-left: 0;
+      margin-left: 2rem;
+      margin-bottom: 24px;
+    }
+
+    ul li {
+      position: relative;
+      font-size: 1.18rem;
+      color: #455a64;
+      margin-bottom: 14px;
+      padding-left: 1.7em;
+      line-height: 1.4;
+    }
+
+    ul li::before {
+      content: '✔';
+      position: absolute;
+      left: 0;
+      top: 0;
+      color: #3949ab;
+      font-weight: bold;
+      font-size: 1.3rem;
+      line-height: 1;
+      user-select: none;
+      text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+    }
+
+    img {
+      display: block;
+      margin: 35px auto;
+      max-width: 100%;
+      height: auto;
+      border-radius: 12px;
+      box-shadow: 0 8px 22px rgba(0, 0, 0, 0.12);
+      transition: transform 0.3s ease;
+    }
+    img:hover {
+      transform: scale(1.03);
+    }
+
+    /* Subtítulos pequeños dentro de secciones */
+    h3 {
+      font-family: 'Merriweather', serif;
+      font-weight: 600;
+      font-size: 1.8rem;
+      margin-top: 36px;
+      margin-bottom: 18px;
+      color: #3949ab;
+      text-shadow: 1px 1px 2px rgba(92, 107, 192, 0.7);
+    }
+
+    strong {
+      color: #1a237e;
+    }
+
+    /* Botón decorativo (puedes agregar si quieres) */
+    .btn {
+      display: inline-block;
+      padding: 12px 30px;
+      font-size: 1.2rem;
+      font-weight: 600;
+      color: #fff;
+      background: linear-gradient(45deg, #3949ab, #5c6bc0);
+      border: none;
+      border-radius: 30px;
+      cursor: pointer;
+      box-shadow: 0 6px 14px rgba(57, 73, 171, 0.7);
+      transition: background 0.3s ease;
+      text-decoration: none;
+      margin-top: 20px;
+    }
+    .btn:hover {
+      background: linear-gradient(45deg, #5c6bc0, #3949ab);
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 2.2rem;
+      }
+
+      main {
+        padding: 0 15px;
+      }
+
+      section.content-block {
+        padding: 30px 25px;
+      }
+
+      h2 {
+        font-size: 2rem;
+      }
+
+      p, ul li {
+        font-size: 1.1rem;
+      }
+    }
+
+    @media (max-width: 480px) {
+      ul li {
+        padding-left: 1.4em;
+      }
+
+      ul li::before {
+        font-size: 1.1rem;
+        left: 0.1em;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Comprensión de Datos</h1>
+  </header>
+
+  <hr />
+
+  <main>
+    <section class="content-block">
+      <h2>¿Qué es Comprensión de Datos?</h2>
+      <p>Compresión de datos es un proceso en el que se reduce el tamaño de los archivos de datos sin perder información para ahorrar espacio en disco y mejorar la velocidad de transmisión. Esto se logra mediante algoritmos matemáticos que eliminan partes no necesarias del archivo, como los espacios en blanco o las repeticiones.</p>
+      <p>La compresión de datos es una técnica que permite reducir el tamaño de los archivos sin perder ninguna información. Es decir, que se pueden ahorrar espacio en disco y aumentar la velocidad de transmisión. Esto se consigue mediante algoritmos matemáticos que detectan y eliminan partes no necesarias del archivo, como los espacios en blanco o las repeticiones.</p>
+      <p>En el presente artículo analizaremos los diferentes tipos de compresión de datos, algoritmos, ventajas y desventajas, uso en redes y almacenamiento así como su aplicación en multimedia.</p>
+      <img src="compresion.jpg" alt="Compresión de datos" />
+    </section>
+
+    <section class="content-block">
+      <h2>Historia y Origen</h2>
+      <p>La comprensión de datos se refiere al proceso de interpretar, analizar y extraer información útil a partir de datos. Su historia y origen están ligados al desarrollo de la estadística, la informática y el análisis de información.</p>
+      <p><strong>Origen y evolución:</strong></p>
+      <img src="datos.jpg" alt="Historia de la comprensión de datos" />
+      <ul>
+        <li>Siglo XVII-XVIII: Los inicios de la estadística con figuras como John Graunt y Carl Friedrich Gauss.</li>
+        <li>Siglo XIX: Florence Nightingale usó datos para mejorar condiciones sanitarias en hospitales.</li>
+        <li>1940-1950: Auge de computadoras como ENIAC facilitó el procesamiento de datos.</li>
+        <li>Década de 1960: Nace el concepto de Data Science como campo interdisciplinario.</li>
+        <li>Década de 1980: Surgen bases de datos relacionales y herramientas como SQL.</li>
+        <li>2000 en adelante: Big Data y Machine Learning hacen esencial la comprensión de datos.</li>
+      </ul>
+    </section>
+
+    <section class="content-block">
+      <h2>Características de los algoritmos de compresión de datos</h2>
+      <p>Los algoritmos de compresión de datos buscan reducir el tamaño de los archivos o flujos de datos, manteniendo su integridad o permitiendo una pérdida controlada de información. Sus principales características incluyen:</p>
+      <ul>
+        <li>Reducción del tamaño: Disminuyen el espacio de almacenamiento y ancho de banda.</li>
+        <li>Velocidad de compresión/descompresión: Varía según algoritmo e implementación.</li>
+        <li>Compresión con pérdida vs. sin pérdida: La compresión sin pérdida preserva toda la información, la otra descarta datos menos importantes.</li>
+        <li>Eficiencia: Depende del tipo y redundancia de datos.</li>
+        <li>Complejidad: Algunos requieren más recursos computacionales.</li>
+      </ul>
+      <img src="compresiondedatos.jpg" alt="Algoritmos de compresión" />
+    </section>
+
+    <section class="content-block">
+      <h2>Clasificación de los algoritmos de compresión</h2>
+      <img src="clasif.png" alt="Clasificación de algoritmos" />
+      <p>Los algoritmos de compresión se dividen principalmente en dos categorías:</p>
+      <ul>
+        <li><strong>Compresión sin pérdida:</strong> No elimina información, esencial para reconstrucción exacta (texto, ejecutables, imágenes sin pérdida). Ejemplos: Huffman, LZW, DEFLATE.</li>
+        <li><strong>Compresión con pérdida:</strong> Reduce tamaño eliminando datos menos relevantes, usada en multimedia. Ejemplos: JPEG, MP3, MPEG.</li>
+      </ul>
+    </section>
+
+    <section class="content-block">
+      <h2>Algoritmo de Huffman</h2>
+    <p>El algoritmo de Huffman, desarrollado por David A. Huffman en 1952, es una técnica de compresión sin pérdida que se basa en la asignación de códigos de longitud variable a los símbolos de entrada, según su frecuencia de aparición. Los símbolos más frecuentes reciben códigos más cortos, mientras que los menos frecuentes obtienen códigos más largos, lo que reduce el tamaño total del conjunto de datos.
+<br><br>
+Funcionamiento</p>
+
+<li> Conteo de frecuencias: Se calcula la frecuencia de aparición de cada símbolo en el conjunto de datos.</li>
+
+
+<li> Construcción del árbol de Huffman: Se crea un árbol binario donde cada nodo representa un símbolo y su frecuencia. Los nodos se combinan iterativamente, comenzando por los de menor frecuencia, hasta formar un único árbol que incluye todos los símbolos.</li>
+
+
+<li> Asignación de códigos: A cada símbolo se le asigna un código binario según su posición en el árbol: moverse a la izquierda añade un '0' y a la derecha un '1'.</li>
+
+
+
+<p>Este método garantiza que los códigos asignados sean prefijos únicos, evitando ambigüedades durante la descompresión.
+
+<br>
+
+
+Aplicaciones
+
+El algoritmo de Huffman se utiliza en diversos formatos y aplicaciones, como en la compresión de imágenes JPEG y en estándares de compresión de datos como DEFLATE, empleado en archivos ZIP y en el formato PNG.
+
+Algoritmo LZW (Lempel-Ziv-Welch)
+
+El algoritmo LZW, introducido por Terry Welch en 1984 como una mejora de los algoritmos LZ77 y LZ78 de Abraham Lempel y Jacob Ziv, es una técnica de compresión sin pérdida que utiliza un diccionario dinámico para reemplazar cadenas repetidas de datos por códigos más cortos.
+
+Funcionamiento
+
+<li>Inicialización del diccionario: Se comienza con un diccionario que contiene todas las posibles cadenas de un solo carácter del alfabeto de entrada.</li>
+
+
+<li> Lectura de datos: Se lee la secuencia de entrada y se buscan las subcadenas más largas que coincidan con entradas en el diccionario.</li>
+
+
+<li> Codificación: Cuando se encuentra la subcadena más larga en el diccionario, se emite el código correspondiente y se añade al diccionario una nueva entrada que extiende la subcadena actual con el siguiente carácter de la entrada.</li>
+
+
+
+Este proceso permite que el diccionario se adapte dinámicamente a las repeticiones y patrones en los datos, mejorando la eficiencia de la compresión a medida que avanza.
+
+Aplicaciones
+
+LZW ha sido ampliamente utilizado en formatos de archivo como GIF y TIFF, así como en sistemas de compresión como el comando compress en Unix. Aunque su uso ha disminuido en favor de algoritmos más eficientes, sigue siendo relevante en aplicaciones donde la simplicidad y la velocidad son prioritarias.</p>
+
+	<center><img src="huff.png"  width="800" height="400" ></center></div>
+	

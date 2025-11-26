@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>opin</title>
+<style>
+:root {
+      --main-bg: #e6f2f8;
+      --accent: #94c6eb;
+      --text-dark: #333;
+      --highlight: #ff89a6;
+      --container-bg: #ffffff;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Nunito', sans-serif;
+      background: var(--main-bg) url("oin.jpg") no-repeat center center fixed;
+      background-size: cover;
+      color: var(--text-dark);
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 3em;
+      margin-top: 40px;
+      color: white;
+      text-shadow: 2px 2px 6px #555;
+      letter-spacing: 2px;
+    }
+
+    hr {
+      border: none;
+      height: 5px;
+      width: 80%;
+      margin: 0 auto 30px;
+      background: linear-gradient(to right, var(--highlight), var(--accent));
+      border-radius: 5px;
+    }
+
+    .container {
+      background: var(--container-bg);
+      max-width: 1000px;
+      margin: 30px auto;
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      color: #5e9ca0;
+      font-size: 2em;
+      margin-bottom: 10px;
+    }
+
+    h3 {
+      color: var(--highlight);
+      margin-top: 25px;
+    }
+
+    p, li {
+      font-size: 1.1em;
+      line-height: 1.7;
+      text-align: justify;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    ul li::marker {
+      color: var(--highlight);
+    }
+
+    img {
+      max-width: 100%;
+      border-radius: 15px;
+      margin: 15px 0;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    .img-float-right {
+      float: right;
+      margin-left: 20px;
+      width: 350px;
+    }
+
+    .img-float-left {
+      float: left;
+      margin-right: 20px;
+      width: 300px;
+    }
+
+    .clearfix::after {
+      content: "";
+      display: table;
+      clear: both;
+    }
+
+    @media (max-width: 768px) {
+      .img-float-left, .img-float-right {
+        float: none;
+        display: block;
+        margin: 20px auto;
+        width: 100%;
+      }
+    }
+    </style>
+</head>
+<body>
+
+<h1>Operador Inverso</h1>
+	<hr>
+	<div class="container">
+	<nav><b>¿Que es?</b><br>
+	  Es una operación punto a punto que transforma cada píxel de una imagen en su complemento de intensidad. Es uno de los operadores más básicos del procesamiento de imágenes.
+	<br>
+	<b>Objetivo:<br></b>
+<ul><li>Resaltar detalles en regiones oscuras o claras.</li>
+
+<li>Facilitar la interpretación de radiografías o imágenes médicas (se usa mucho en análisis de rayos X).</li>
+
+<li>Transformación artística (inversión de colores).</li>
+
+<li>Preprocesamiento para ciertos algoritmos de segmentación o reconocimiento.</li><center><img src="op.jpg" width="500" height="350"></center></ul>
+		
+<br>
+</li></div></ul>
+		<div class="container">
+<h2>Funcionamiento matemático</h2><br><br><br>
+		
+<ul>
+	<br><br>
+<li><b>Para imágenes de 8 bits (niveles de gris o color):</b><img src="8b.jpg" alt="Sonido" width="350" height="170" style="float: right;margin-right: 10px;">
+Inegativo(x,y)=L-1-I(x,y)<br>
+Donde L es un numero de nivel de intensidad(por ejemplo,256 para imagenes de 8 bits).<br>
+I(x,y) es el valor inicial del pixel<br>
+I_negativo(x,y) es el nuevo valor tras aplicar el negativo</li>
+<br><br>
+<li><b>Para  imagenes RGB:<img src="rgb.jpg" alt="Sonido" width="280" height="200" style="float: left;margin-right: 10px;"></b><br>
+El negativo de una imagen se calcula canal por canal,usando la formula:<br>
+Pnegativo(x,y)=(255-R,255-G,255-B)<br>
+Lo cual significa:<br>
+Rojo inverso:Rneg=255-R<br>
+Verde inverso:Gneg=255-G<br>
+Azul inverso:Bneg=255-B</li>
+<br><br>
+	<li><b>Resultados esperados</b>
+<br>
+Los tonos claros se vuelven oscuros, y viceversa.<br>
+
+En color, el azul se vuelve naranja, el rojo se vuelve cian, etc., siguiendo el círculo cromático.<br>
+
+En imágenes médicas, el negativo puede revelar estructuras que no se ven fácilmente en la imagen original.<br>
+</li>
+<br><br>
+	<li><b> Aplicaciones prácticas</b><img src="ap.jpg" alt="aplicaciones" width="300" height="170" style="float: right;margin-left: : 10px;"></b><br>
+<br>
+Diagnóstico por imágenes (radiografías, resonancias).<br>
+
+Análisis forense.<br>
+
+Efectos visuales en arte y diseño gráfico.<br>
+
+Preparación de imágenes para algoritmos de detección de bordes o binarización<br>
+
+</li>
+</ul></div>
+</div>	
+</body>
+</html>

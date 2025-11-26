@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modulación de pulsos codificados (PCM) </title>
+<style>
+	@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&family=Playfair+Display&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Montserrat', sans-serif;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  color: #e0e6f0;
+  text-align: center;
+  min-height: 100vh;
+  background-image: url("sonido.jpg");
+  background-size: cover;
+  background-position: center;
+  background-blend-mode: multiply;
+  line-height: 1.6;
+}
+
+h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 3rem;
+  color: #a0e9fd;
+  margin-top: 40px;
+  letter-spacing: 4px;
+  text-shadow: 0 0 10px #60c0ff;
+  text-transform: uppercase;
+}
+
+hr {
+  width: 70%;
+  height: 6px;
+  border: none;
+  background: linear-gradient(90deg, #81ecec, #74b9ff, #55efc4);
+  margin: 20px auto 50px;
+  border-radius: 12px;
+  box-shadow: 0 0 20px #74b9ff;
+}
+
+.container {
+  background: rgba(32, 56, 76, 0.85);
+  max-width: 900px;
+  margin: 20px auto 60px;
+  padding: 30px 40px;
+  border-radius: 20px;
+  box-shadow: 0 8px 30px rgba(46, 204, 113, 0.6);
+  text-align: left;
+  color: #d1e8ff;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.container:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 40px rgba(46, 204, 113, 0.9);
+}
+
+b, strong {
+  color: #81ecec;
+  font-weight: 700;
+}
+
+h2 {
+  font-family: 'Playfair Display', serif;
+  color: #55efc4;
+  font-size: 2.2rem;
+  margin-bottom: 20px;
+  border-bottom: 3px solid #00cec9;
+  padding-bottom: 8px;
+}
+
+p, li {
+  font-size: 1.15rem;
+  margin-bottom: 18px;
+  line-height: 1.7;
+}
+
+ul {
+  list-style: none;
+  padding-left: 25px;
+}
+
+ul li {
+  position: relative;
+  padding-left: 30px;
+  margin-bottom: 15px;
+  font-weight: 600;
+  color: #d1f7ff;
+}
+
+ul li::before {
+  content: '🔊';
+  position: absolute;
+  left: 0;
+  top: 0;
+  font-size: 1.3rem;
+  filter: drop-shadow(1px 1px 1px #06b6d4);
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  border-radius: 20px;
+  margin: 25px auto;
+  box-shadow: 0 10px 30px rgba(0, 191, 255, 0.6);
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+
+img:hover {
+  transform: scale(1.05) rotate(2deg);
+  box-shadow: 0 15px 40px rgba(0, 191, 255, 0.9);
+}
+
+nav {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+  line-height: 1.7;
+  color: #cce7ff;
+}
+
+@media (max-width: 768px) {
+  h1 {
+    font-size: 2.4rem;
+  }
+  h2 {
+    font-size: 1.8rem;
+  }
+  .container {
+    padding: 20px 20px;
+  }
+  p, li {
+    font-size: 1rem;
+  }
+  img {
+    width: 90%;
+  }
+}
+
+    </style>
+</head>
+<body>
+
+<h1>Modulación de pulsos codificados (PCM) </h1>
+	<hr>
+	<div class="container">
+	<nav><b>¿Que son las Modulación de pulsos codificados (PCM) ?</b><br>
+	  El sonido es la sensación que se produce a través del oído en el cerebro y las causas físicas que lo provocan son las vibraciones de un medio elástico que pueden ser sólido, líquido y gaseoso. Estas vibraciones se producen por desplazamiento de las moléculas del aire debido a la acción de una presión externa. Cada molécula transmite la vibración a las que hay a su lado
+      provocándose un movimiento en cadena.
+<br>
+<br>
+¿Como se propaga?<br><img src="s.jpg" alt="Sonido" width="250" height="170" style="float: left;margin-right: 10px;">El sonido se propaga a través de ondas elásticas en un medio físico, la velocidad del sonido depende del medio por el cuál viaja, por ejemplo, en los sólidos como el hierro, las ondas sonoras viajan a gran velocidad, en los líquidos como el agua van un poco más despacio, y en los gases como el aire es donde viaja de manera más lenta. <br>
+La frecuencia del sonido se describe con la palabra tono, la cual es conocida también con el nombre de altura, por lo que se puede decir que la frecuencia corresponde a la altura, un sonido agudo tiene una frecuencia de vibración alta,
+mientras que un sonido grave tiene una frecuencia de vibración baja<br>
+<b>Las variables que se trabajarán para comprender más a profundidad las ondas son
+las siguientes:</b>
+<ul>
+<li>Amplitud</li>
+<li>Longitud de onda (λ letra griega Lambda)</li>
+<li>Periodo (T)</li>
+<li>Frecuencia (f)</li></ul>
+	<section></div>
+	<ul><div class="container">
+	<li><b>Amplitud</b><br>
+	Es la distancia entre el punto medio o la posición de equilibrio y una cresta o un valle de una onda; se pude concluir que la amplitud es el desplazamiento máximo a partir del punto de equilibrio. Y será el mismo ya sea que se mida hacia un valle o hacia una cresta.</li>
+
+<li><b>Longitud de onda</b><br>Se representará con la letra griega Lambda λ, es la distancia en metros de una cresta hacia otra, o bien de un valle hacia otro, o en otras palabras es la distancia entre dos puntos sucesivamente idénticos de la onda.</li>
+<li><b>Periodo</b><img src="fre.jpg" alt="Tipos" width="300" height="200" style="float: right; 10px;"> Se representará por medio de la letra T, es el tiempo necesario en segundo para completar una vibración, o bien el tiempo necesario que tarda a la vibración en volver a pasar por un punto idéntico al anterior. La fórmula para poder determinar el periodo es la siguiente:  Periodo = 1 / frecuencia
+</li>
+<li><b>Frecuencia</b>Se representará con la letra f, es el número de vibraciones de que realiza en un tiempo determinado, una oscilación completa de ida y vuelta es una vibración. En otras palabras, es el número de veces que se repite una onda en cierto tiempo. La frecuencia se mide en Hertz (Hz), las ondas de radio AM se miden den kilohertz y las ondas de radio FM se miden en megahertz. Para determinar la frecuencia existen dos fórmulas, las cuales se muestran a continuación.
+                                           f = 1 ÷T                                  f = número de vueltas ÷ tiempo
+</li></div></ul>
+		<div class="container">
+<b>Caracteristicas del Sonido</b><br> <ul>
+<li><b>El Tono:</b>El tono es la cualidad que permite distinguir entre un sonido agudo y otro grave. Para un sonido puro el tono está determinado principalmente por la frecuencia, aunque también puede cambiar con la presión. Las frecuencias de los tonos agudos son altas, y las de los tonos graves son bajas.</li>
+<li><b>El Timbre:</b>El timbre de un sonido es la cualidad en virtud de la que se pueden distinguir dos sonidos de igual frecuencia e intensidad emitidos por dos focos sonoros diferentes. El timbre se debe a que generalmente un sonido no es puro y depende principalmente del espectro de frecuencias que lo acompaña. Pero también depende en gran manera de la frecuencia.</li>
+<li><b>Armónicos:</b>Los armónicos de una señal, son frecuencias senoidales que acompañan a laseñal principal modificando sus características acústicas cambiando el color y Sistema Caracterizador de Equipos de audio la tesitura de la música y de los sonidos en general, algunos armónicos son deseados y otros no, pues en general se presentan como distorsión en una
+onda.</li>
+<li><b>Intensidad:</b>los sonidos pueden dividirse en fuertes y débiles. La intensidad depende principalmente de la presión sonora (fuerzas).</li>
+<li><b>Duracion:</b>la duración es cuánto tiempo permanece la oscilación en el medio a una misma intensidad o a una intensidad muy parecida sin que varíe el tono.</li>
+<li><b>El Timbre:</b>El timbre de un sonido es la cualidad en virtud de la que se pueden distinguir dos sonidos de igual frecuencia e intensidad emitidos por dos focos sonoros diferentes. El timbre se debe a que generalmente un sonido no es puro y depende principalmente del espectro de frecuencias que lo acompaña. Pero también depende en gran manera de la frecuencia.</li>
+			
+	<center><img src="pixe.jpg" width="400" height="200"></center>
+</ul></div>
+</div>	
+</body>
+</html>

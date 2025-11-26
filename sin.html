@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Sin Perdida o Lossless</title>
+   <style>
+        body {
+    background-image: url('sin.jpg');
+    background-size: cover;
+    background-position: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #f0f0f0;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+h1 {
+    font-size: 2.8em;
+    color: #00ffe5;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    margin-top: 20px;
+    text-shadow: 2px 2px 5px #000;
+}
+
+hr {
+    border: none;
+    height: 4px;
+    background-color: #00ffe5;
+    width: 60%;
+    margin: 15px auto;
+    border-radius: 5px;
+}
+
+.container {
+    width: 85%;
+    margin: 30px auto;
+    background: rgba(0, 0, 0, 0.75);
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.8);
+    text-align: left;
+}
+
+nav, section {
+    color: #f0f0f0;
+    font-size: 1.1em;
+    line-height: 1.6;
+}
+
+nav b, section b {
+    color: #00ffe5;
+    font-weight: bold;
+    font-size: 1.2em;
+}
+
+img {
+    border-radius: 10px;
+    margin: 10px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+ul li {
+    margin: 25px 0;
+    padding: 15px;
+    background-color: rgba(255, 255, 255, 0.07);
+    border-left: 5px solid #00ffe5;
+    border-radius: 10px;
+    overflow: auto;
+    backdrop-filter: blur(4px);
+}
+
+ul li img {
+    max-width: 200px;
+    height: auto;
+    float: right;
+}
+
+ul li:nth-child(even) img {
+    float: left;
+}
+
+ul li b {
+    display: block;
+    color: #ff80c0;
+    font-size: 1.1em;
+    margin-bottom: 5px;
+}
+
+@media (max-width: 768px) {
+    ul li img {
+        float: none;
+        display: block;
+        margin: 10px auto;
+    }
+}
+    </style>
+
+</head>
+<body>
+
+
+	<h1>Sin Perdida o Lossless</h1><div class="container">
+	<hr>
+	<nav><b><center>¿Que es?</b></center>
+		Como el nombre implica que los algoritmos de compresión sin pérdidas pertenecen a una categoría de algoritmos de compresión de datos que comprimen los archivos sin perder ninguno de su contenido. Significa que los algoritmos de compresión sin pérdidas pueden reconstruir con precisión los datos originales de los datos comprimidos. Muchos algoritmos diferentes están diseñados con un tipo típico de datos de entrada en mente o asumiendo qué tipos de redundancia probablemente puedan contener los datos sin comprimir.<center><img src="sp.jpg" alt="sin" width="350" height="150" ></center><br></nav></div>
+		  <div class="container"> <section><b>Algoritmos de compresión sin pérdidas más utilizados:</b><br>
+<ul>
+      <li><b>bzip2:</b><img src="bz.jpg" alt="bzip2" width="200" height="150" style="float: left; 10px;"> Este algoritmo utiliza el algoritmo Burrows-Wheeler con la codificación de RLE y Huffman para comprimir los datos. Se usa para comprimir los archivos solo sin archivarlos. Los archivos comprimidos generalmente se guardan con la extensión .bz2</li><br><br><br>
+		<li><b><br>Codificación de Huffman:</b><img src="huffman.png" alt="huffman" width="200" height="150" style="float: right; 10px;"> Este algoritmo se basa en un método específico para seleccionar la identidad para cada símbolo, lo que resulta en un código de prefijo. La codificación de Huffman es un método tan extendido para crear códigos de prefijo. Los archivos de compresión con extensiones como. MPQ ,. ACE ,. JPEG ,. PNG ,. Zip están respaldados por Huffman codificación.</li>
+		<li><b><br>Compresión de lempel-ziv:</b><img src="ziv.jpg" alt="com" width="200" height="150" style="float: left; 10px;"> Este algoritmo de compresión también se conoce como LZ77 y LZ78 son los dos algoritmos de compresión de datos sin pérdidas. La combinación de estos algoritmos se basa en muchas variaciones que incluyen LZW, LZSS, LZMA y otros. Ambos son teóricamente codificadores de diccionario. Durante la compresión, el LZ77 mantiene una ventana deslizante. Más tarde o más tarde se demostró que era equivalente al diccionario explícito construido por LZ78. Por lo tanto, se vuelven equivalentes a la descompresión de todos los datos. Los archivos con. LZMA ,. LZO ,. LZ ,. LZH Las extensiones son compatibles con la compresión Lempel-Ziv</li>
+	    <li><b><br>Predicción por coincidencia parcial (PPM):</b><img src="pre.jpg" alt="cl" width="200" height="150" style="float: right; 10px;">La predicción por coincidencia parcial**que también se conoce como PPM es un algoritmo de compresión basado en la predicción y el modelado de contexto. Para predecir el siguiente símbolo en una transmisión, los modelos PPM usan un conjunto de símbolos anteriores en la secuencia de símbolos sin comprimir. El algoritmo PPM admite los archivos ZIP y 7Z </li>
+		<li><b><br>Codificación de longitud de ejecución (RLE):</b><img src="long.png" alt="cl" width="250" height="150" style="float: left; 10px;">Este algoritmo también se conoce como algoritmo de compresión sin pérdidas RLLE basado en secuencias que contienen el mismo valor de datos que ocurre en muchos elementos de datos adyacentes. Estas secuencias se llaman corridas. El RLE almacenó cada una ejecución como un solo valor de datos y cuenta. Esto es beneficioso en los datos que contienen muchas ejecuciones, como imágenes gráficas simples, p. Dibujos, iconos, líneas y animaciones. Los archivos con. PSD ,. PSB ,. TGA Las extensiones son compatibles con RLE </li>
+			   </ul></section>
+	</div>
+</body>
+</html>

@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¿Cómo se crean imágenes digitales? </title>
+<style>
+       * {
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(to right, #ffecd2, #fcb69f);
+  color: #2f2f2f;
+}
+
+h1 {
+  text-align: center;
+  font-size: 3rem;
+  color: #ffffff;
+  background: linear-gradient(to right, #ff6a00, #ee0979);
+  padding: 2rem 1rem;
+  margin: 0;
+  text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.2);
+}
+
+hr {
+  width: 80px;
+  height: 6px;
+  border: none;
+  background: #ffffff;
+  margin: 1rem auto 2rem;
+  border-radius: 10px;
+}
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 2rem;
+  background: #ffffffee;
+  border-radius: 25px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
+  margin-bottom: 2rem;
+  transition: transform 0.3s ease;
+}
+
+.container:hover {
+  transform: scale(1.01);
+}
+
+nav, section {
+  margin-bottom: 2.5rem;
+}
+
+nav b, section b {
+  color: #d63384;
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+img {
+  border-radius: 15px;
+  margin: 1rem 0;
+  max-width: 100%;
+  height: auto;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+ul, ol {
+  padding-left: 1.5rem;
+}
+
+li {
+  margin-bottom: 1rem;
+  font-weight: 500;
+}
+
+@media (max-width: 768px) {
+  body {
+    padding: 1rem;
+  }
+
+  h1 {
+    font-size: 2.2rem;
+  }
+
+  .container {
+    padding: 1.5rem;
+  }
+}
+
+    </style>
+</head>
+<body>
+
+<h1>¿Cómo se crean imágenes digitales?</h1>
+	<hr>
+	<div class="container">
+	<nav><b>Imagen digital</b><br>
+La imagen se define como toda forma percibida generalmente por el sentido de la vista. La idea de imagen dentro del diseño está asociada al concepto gráfico. Las imágenes utilizadas en computadora suelen ser creadas en programas o bien tomadas de la realidad a través de diversos medios (como cámaras digitales) y son procesadas bajo el código binario. Estas imágenes se clasifican en dos tipos: imagen de mapa de bits e imagen vectorial; sin embargo, no es una división tajante, ya que las imágenes vectoriales suelen admitir la incrustación de imágenes de mapa de bits en su interior y los programas especializados en dibujo vectorial (Illustrator, FreeHand y CorelDRAW) cada vez tienen más cualidades de los programas de tratamiento de imágenes de mapa de bits (Photoshop, o Corel Photo-Paint) y viceversa.
+<br><br>
+<b>Imagen de mapa de bits o bitmap:</b><br><img src="mapa.png" alt="imagen mapa bits" width="300" height="180" style="float: left;margin-left: : 10px;"><br>
+Es una estructura de datos que representa una rejilla rectangular de pixeles o puntos de color conocida como raster, la cual puede visualizarse en un monitor de computadora, papel u otros dispositivos de representación. Este tipo de imágenes se obtiene de medios como el escáner o las cámaras digitales; su representación en pantalla es a través de la unidad mínima denominada pixel, que proviene del inglés picture element.<br>
+Sólo cuando se le asigna una resolución a la imagen de la que se habla, se le está dando un tamaño concreto al pixel. Es como tener una gran cantidad de estos pixeles organizados uno tras otro en forma horizontal y vertical hasta formar una matriz. De esta manera, al ver la matriz, el ojo humano percibe una imagen, aunque sólo esté conformada por pequeños puntos. Entre más grande sea el número de puntos por unidad de superficie, mejor será la calidad o resolución de una imagen. Es decir, a mayor resolución, mayor nitidez del dibujo y mejor reflejo de los detalles. La resolución de las imágenes parte del número de puntos de largo por el número de puntos de alto que la definen, y queda definida como dot per inch (DPI) o puntos por pulgada (PPP).
+<br><br><br>
+<img src="vector.png" alt="imagen vectorial" width="250" height="150" style="float: right;margin-right: 10px;">
+<b>Imagen vectorial:</b>Este tipo de imágenes se crea mediante cálculos matemáticos y coordenadas sobre los ejes “X” y “Y” en la pantalla que describen posiciones de puntos trazados sobre la pantalla de la computadora. En las imágenes vectoriales los trazados (líneas curvas o rectas) se modifican fácilmente, ya que se generan como objetos independientes y, a su vez, se constituyen por otros objetos que también lo son. Esta independencia se debe a que, al definir cada uno de ellos e integrarlo en la imagen, no pierde sus características de objeto, ya que se puede editar y manipular en su momento, sin que por ello los demás componentes del dibujo se vean modificados. Esto no ocurre con los mapas de bits ya que, al incluir un elemento en la imagen éste queda automáticamente incrustado en la imagen y no puede volver a editarse independientemente.<br>
+Las imágenes vectoriales ocupan poco espacio y no dependen de la resolución, lo que permite editarlas fácilmente mediante curvas Bézier. Sin embargo, tienen limitaciones al representar elementos como sombras o luces y se vuelven lentas y difíciles de manejar cuando son muy complejas. Los formatos más usados en artes gráficas son EPS y AI. Además, en el tratamiento digital de imágenes, es clave el manejo del color, que se describe mediante modelos como RGB, CMYK y HSB.<br><br>
+<b>Imagen multimedia:</b><br><img src="multi.jpg" alt="Imagen multimedia" width="250" height="150" style="float: left;margin-left: : 10px;"><br>
+El uso coherente de imágenes en multimedia ayuda a definir un estilo visual que aporta personalidad y atractivo al contenido. Este estilo se logra mediante el manejo consistente de elementos como tamaño, posición o enmarcado. Es fundamental considerar los objetivos y el público al que va dirigido el proyecto para elegir el estilo adecuado. Además, el tratamiento visual de la imagen y su relación con los demás elementos en pantalla influye en su protagonismo dentro de la composición.</nav><br><br><br><br><br>
+	<section></div>
+	<ul><div class="container">
+	<img src="metodos.jpg" alt="metodos" width="300" height="180" style="float: right;margin-right: 10px;">
+<b>Metodos para la creacion de imagenes digitales:</b><br>
+La captura y digitalización de imágenes puede realizarse mediante varios métodos:
+
+<li><b>Escáner:</b> Digitaliza imágenes impresas creando una réplica digital. Se conecta a la computadora mediante un programa específico que permite ajustar zona, tamaño y resolución de escaneo.</li>
+
+<li><b>Cámaras digitales:</b> Capturan imágenes en tiempo real y las almacenan en memoria. La cantidad de imágenes depende de factores como resolución y calidad. Usan una interfaz y tarjeta digitalizadora para convertir las imágenes a formato digital.</li>
+
+<li><b>Capturadores de pantalla:</b> Programas que capturan lo que se muestra en la pantalla del computador, activados por teclas específicas y con opciones para guardar en distintos formatos.</li>
+<br>
+La edición de imágenes consiste en modificar digitalmente aspectos visuales como color, forma y estilo usando programas de edición gráfica. Se utiliza para comunicar conceptos, mejorar calidad, hacer collages o crear efectos publicitarios, permitiendo modificar el formato al guardar el archivo.
+</div>  
+</ul>
+		<div class="container">
+<b>Como crear una imagen digital</b><br> 
+<ul>
+<b>La creación de una imagen digital implica dos factores clave:</b><br><br>
+<ol>Conceptual<br><br>
+Define el mensaje, función y estilo de la imagen. Se decide si será ilustrativa o principal, si acompaña otros medios, y qué estilo visual tendrá (realista, figurativo, etc.).</ol><br>
+<ol> Técnico<br><br>
+Se considera el uso práctico de la imagen:<br>
+¿Será un fondo, un ícono, parte de una interfaz?<br>
+¿Necesita transparencia o adaptarse al redimensionamiento por programación?<br>
+Estas decisiones dependen del diseño y la funcionalidad del proyecto.</ol><br>
+<br>
+	
+<li><b>Procesos de creación:</b><br>
+<b>Imagen de mapa de bits:</b><br>
+Abrir un programa graficador (como Photoshop o GIMP).<br>
+Configurar dimensiones, resolución y fondo.<br>
+Crear y editar la imagen según los objetivos.</li>
+	
+	
+<li><b>Imagen vectorial:</b><br>
+
+Abrir un programa de diseño vectorial (como Illustrator o Inkscape).<br>
+
+Dibujar usando herramientas de formas, líneas y curvas Bézier.<br>
+
+Ajustar colores, trazos y exportar en el formato deseado.<br>
+
+Ambos tipos de imagen responden a necesidades distintas según el proyecto.</li>
+</ul></div>
+</div>	
+</body>
+</html>
+

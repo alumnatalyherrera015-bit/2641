@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>pixel</title>
+    <style>
+      body {
+    background-image: url('pixel.jpg');
+    background-size: cover;
+    background-position: center;
+    font-family: 'Courier New', Courier, monospace;
+    color: #fafafa;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    background-blend-mode: multiply;
+    background-color: #121212;
+    animation: backgroundPulse 15s infinite alternate ease-in-out;
+}
+
+@keyframes backgroundPulse {
+    0% {
+        background-color: #121212;
+    }
+    50% {
+        background-color: #1f2833;
+    }
+    100% {
+        background-color: #121212;
+    }
+}
+
+h1 {
+    font-size: 3.5em;
+    color: #00ffea;
+    text-transform: uppercase;
+    letter-spacing: 5px;
+    margin-top: 30px;
+    text-shadow: 0 0 10px #00ffe7, 0 0 20px #00d8d6;
+    animation: glowPulse 3s infinite alternate ease-in-out;
+}
+
+@keyframes glowPulse {
+    0% {
+        text-shadow: 0 0 10px #00ffe7, 0 0 20px #00d8d6;
+        color: #00fff7;
+    }
+    100% {
+        text-shadow: 0 0 20px #00f0ff, 0 0 40px #00c9ff;
+        color: #00d9ff;
+    }
+}
+
+hr {
+    border: none;
+    height: 6px;
+    background: linear-gradient(90deg, #ff00d4, #00ffd1, #0083ff, #d400ff);
+    width: 70%;
+    margin: 20px auto 40px auto;
+    border-radius: 20px;
+    box-shadow: 0 0 15px #00ffd1, 0 0 30px #ff00d4;
+}
+
+.container {
+    width: 85%;
+    max-width: 900px;
+    margin: 30px auto;
+    background: rgba(0, 0, 0, 0.75);
+    padding: 30px 40px;
+    border-radius: 15px;
+    box-shadow: 0 0 30px #00ffe0;
+    text-align: left;
+    font-size: 1.25em;
+    line-height: 1.7;
+    color: #c9f9f5;
+    border: 2px solid #00ffd1;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+}
+
+.container:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 60px #00fff0, 0 0 100px #00cfff;
+    border-color: #00fff7;
+}
+
+h2 {
+    color: #00ffc8;
+    font-size: 2.3em;
+    margin-bottom: 20px;
+    text-shadow: 0 0 8px #00fff7;
+}
+
+p, li {
+    margin-bottom: 15px;
+}
+
+ul {
+    padding-left: 25px;
+}
+
+ul li {
+    position: relative;
+    padding-left: 25px;
+    margin-bottom: 20px;
+    color: #80fff7;
+    font-weight: 600;
+}
+
+ul li::before {
+    content: '▸';
+    position: absolute;
+    left: 0;
+    color: #ff00cc;
+    font-weight: bold;
+    font-size: 1.4em;
+    top: 2px;
+    text-shadow: 0 0 8px #ff00cc;
+    transition: color 0.3s ease;
+}
+
+ul li:hover::before {
+    color: #00fff7;
+    text-shadow: 0 0 12px #00fff7;
+}
+
+img {
+    display: block;
+    margin: 30px auto;
+    max-width: 100%;
+    height: auto;
+    border-radius: 15px;
+    box-shadow: 0 0 25px #00ffda;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+img:hover {
+    transform: scale(1.1) rotate(3deg);
+    box-shadow: 0 0 50px #00ffda;
+}
+
+b {
+    color: #ff00cc;
+    text-shadow: 0 0 6px #ff33d3;
+}
+
+/* Aside styling */
+aside {
+    margin-top: 50px;
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+aside .container {
+    background: rgba(20, 20, 40, 0.9);
+    border: 2px solid #ff00d4;
+    box-shadow: 0 0 40px #ff00d4;
+    color: #ff99e6;
+    font-style: italic;
+    font-size: 1.15em;
+}
+
+aside .container img {
+    box-shadow: 0 0 30px #ff00cc;
+}
+
+@media (max-width: 768px) {
+    h1 {
+        font-size: 2.5em;
+    }
+    h2 {
+        font-size: 1.8em;
+    }
+    .container {
+        width: 95%;
+        padding: 20px;
+        font-size: 1.1em;
+    }
+    ul li {
+        font-size: 1em;
+    }
+}
+
+    </style>
+</head>
+<body>
+
+<h1>Pixel</h1>
+	<hr>
+	<div class="container">
+	<nav><b>¿Que son los Pixeles?</b><br>
+	  El píxel -o px, para abreviar- es el elemento más pequeño de una imagen reproducida digitalmente. En un monitor o en la pantalla de un teléfono móvil se suelen alinear varios píxeles en una trama. La combinación de varios píxeles constituye una imagen rasterizada.
+<br>
+<br>
+	¿De que estan hechos?<br>Para que un píxel represente un color específico, se compone de subpíxeles en los colores rojo, verde y azul (RGB).
+		Estos subpíxeles pueden tener diferentes formas para crear una disposición con buena d<img src="long.png" alt="Redes computadora" width="250" height="170" style="float: left;margin-right: 10px;">efinición de imagen y pocos espacios entre los elementos de los píxeles. 
+		Un vistazo a la pantalla de un iPhone 11 Pro, por ejemplo, te muestra lo que es técnicamente posible. Tiene un tamaño de pantalla de 2436 x 1125 píxeles con una resolución de 458 ppi (píxeles por pulgada). Esto resulta en un tamaño de píxel de 0,05 milímetros con subpíxeles de 0,018 milímetros (valores redondeados). <br>
+		La disposición de los subpíxeles Subpíxel para la generación de un diseño de píxel. El tamaño de los subpíxeles está ahora muy por debajo del rango de 0,1 mm.El color de salida del píxel individual es una combinación de los valores de color de tres subpíxeles en cada caso. Los tres colores se mezclan de forma aditiva y pueden, de este modo, asumir diferentes valores. La mezcla aditiva significa superponer.
+		colores básicos en el formato RGB<br>
+Los tres colores básicos del formato de color RGB con los valores RGB.
+Si los tres colores primarios tienen el valor máximo de 255, la salida es en negro. Si RGB = 0/0/0, aparece el blanco. Los valores intermedios permiten mostrar unos 16,7 millones de tonos de color (2563).
+
+Qué es un píxel: creación del color en el formato RGB
+Representación del blanco y negro así como de un color seleccionado aleatoriamente en el formato de color RGB con los valores necesarios para controlar los subpíxeles de un píxel de la imagen.
+	<section></div>
+	<ul><div class="container">
+	<li><b>Densidad de Píxeles</b><br>
+	La densidad de píxeles, también conocida como PPI (píxeles por pulgada), se refiere a la cantidad de píxeles presentes en una pantalla por unidad de longitud, generalmente medida en pulgadas. Indica la nitidez y la calidad visual que una pantalla puede proporcionar.</li>
+
+<li><b>Resolución</b><br>Este es un formato comúnmente utilizado para fotografías digitales. Las imágenes JPEG utilizan compresión con pérdida, lo que significa que la calidad de la imagen se reduce con el fin de reducir el tamaño del archivo</li>
+<li><b>Estándares de resolución</b><img src="tipospix.jpeg" alt="Tipos" width="300" height="200" style="float: right; 10px;"> Existen varios estándares comunes de resolución utilizados en imágenes digitales y pantallas. Algunos de ellos incluyen:
+
+VGA (640x480): VGA, que significa Video Graphics Array, es un estándar de resolución que se utiliza principalmente para pantallas y proyectores de menor calidad. Proporciona una resolución de 640 píxeles en el eje horizontal y 480 píxeles en el eje vertical.
+HD (High Definition): El estándar HD se refiere a varias resoluciones de alta definición, como 720p (1280x720) y 1080p (1920x1080). Estos formatos se utilizan comúnmente en televisores de alta definición y proporcionan imágenes nítidas y detalladas.
+4K (3840x2160): La resolución 4K, también conocida como Ultra HD, ofrece una mayor densidad de píxeles y una mayor calidad de imagen que el estándar HD. Tiene una resolución de 3840 píxeles en el eje horizontal y 2160 píxeles en el eje vertical.
+8K (7680x4320): El estándar 8K es una resolución extremadamente alta que ofrece una calidad de imagen excepcionalmente detallada. Con una resolución de 7680 píxeles en el eje horizontal y 4320 píxeles en el eje vertical, se utiliza principalmente en pantallas y monitores de gama alta.</li></div></ul>
+		<div class="container">
+<b>Proceso de renderizado de Píxeles en una pantalla</b><br> 
+El proceso de renderizado de píxeles en una pantalla generalmente es realizado por el hardware y el software trabajando en conjunto.
+
+Los componentes involucrados para el renderizado son los siguientes:
+
+GPU (Unidad de Procesamiento Gráfico): La GPU es el componente del hardware que se especializa en el procesamiento de gráficos y es responsable de renderizar los píxeles en la pantalla. La GPU realiza cálculos complejos para determinar los valores de color y brillo de cada píxel en función de los datos de la imagen y la información de renderizado.
+Controlador de pantalla y software: El controlador de pantalla es una parte del hardware que se encarga de enviar la señal de los píxeles renderizados a la pantalla. El software del sistema operativo y las aplicaciones también desempeñan un papel importante en el proceso de renderizado. El software interactúa con la GPU y el controlador de pantalla para proporcionar los datos y las instrucciones necesarios para mostrar los píxeles en la pantalla de manera adecuada.
+En conjunto, la GPU, el controlador de pantalla y el software trabajan en conjunto para renderizar los píxeles en la pantalla, lo que permite la visualización de imágenes, videos, interfaces de usuario y otros contenidos visuales en dispositivos electrónicos.		<center><img src="pixe.jpg" width="400" height="200"></center>
+</div>
+<aside><div class="container">
+¿Qué es el renderizado?
+El renderizado es el proceso de generar o producir una imagen o animación a partir de un modelo o datos de entrada en formato digital. En términos más simples, es el proceso de convertir datos de computadora en una representación visual.
+
+El proceso de renderizado utiliza algoritmos y técnicas matemáticas para calcular la posición, el color y la intensidad de cada píxel en la imagen final.
+
+Efecto de Pixelación
+El efecto de pixelación ocurre cuando una imagen se amplía o escala a un tamaño mayor de lo que su resolución original permite.
+
+Esto resulta en la visualización de los píxeles individuales que componen la imagen de manera más pronunciada, lo que causa una apariencia borrosa, bloques de colores sólidos y una pérdida de detalles finos.
+
+El efecto de pixelación ocurre cuando una imagen se amplía o escala a un tamaño mayor de lo que su resolución original permite. Esto resulta en la visualización de los píxeles individuales que componen la imagen de manera más pronunciada, lo que causa una apariencia borrosa, bloques de colores sólidos y una pérdida de detalles finos.
+
+Cuando una imagen se amplía, los píxeles existentes se expanden y se hacen más grandes para llenar el espacio adicional. Dado que los píxeles son unidades discretas, esta expansión puede hacer que los bordes y los detalles de la imagen se vean poco definidos y angulares. En lugar de mostrar una transición suave entre colores y formas, los píxeles se vuelven más evidentes y crean una apariencia de bloques o mosaico.
+
+El grado de pixelación depende de la diferencia entre la resolución original de la imagen y la resolución a la que se amplía. Cuanto mayor sea la diferencia de resolución, más notorio será el efecto de pixelación.		<center><img src="u.jpg" width="400" height="200"></center>
+	</div></aside>
+	
+</body>
+</html>

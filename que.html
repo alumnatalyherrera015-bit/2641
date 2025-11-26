@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Algoritmos de Compresión Creativos</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap');
+
+  /* Reset básico */
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    color: #f0f0f0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 20px;
+  }
+
+  h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+    letter-spacing: 6px;
+    text-transform: uppercase;
+    text-shadow: 0 4px 10px #ff3c78;
+    background: linear-gradient(90deg, #ff3c78, #ffb347);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  hr {
+    width: 80px;
+    height: 5px;
+    background: #ff3c78;
+    border: none;
+    border-radius: 50px;
+    margin-bottom: 40px;
+    box-shadow: 0 0 15px #ff3c78aa;
+    animation: pulse 2.5s infinite alternate;
+  }
+
+  @keyframes pulse {
+    0% { box-shadow: 0 0 10px #ff3c78aa; }
+    100% { box-shadow: 0 0 25px #ff3c78ff; }
+  }
+
+  .container {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    box-shadow: 0 15px 30px rgba(255, 60, 120, 0.4);
+    width: 100%;
+    max-width: 900px;
+    padding: 30px 40px;
+    backdrop-filter: blur(10px);
+    border: 2px solid #ff3c78;
+    margin-bottom: 50px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .container::before {
+    content: '';
+    position: absolute;
+    top: -60px;
+    right: -60px;
+    width: 200px;
+    height: 200px;
+    background: radial-gradient(circle at center, #ff3c78aa, transparent 70%);
+    border-radius: 50%;
+    filter: blur(50px);
+    z-index: 0;
+  }
+
+  .container h2 {
+    color: #ffb347;
+    font-weight: 700;
+    font-size: 2.2rem;
+    margin-bottom: 25px;
+    position: relative;
+    z-index: 1;
+    text-shadow: 0 2px 8px #ff3c78bb;
+  }
+
+  p, li {
+    font-size: 1.15rem;
+    line-height: 1.7;
+    margin-bottom: 18px;
+    color: #f0e6e6cc;
+    position: relative;
+    z-index: 1;
+  }
+
+  ul {
+    list-style: none;
+    padding-left: 0;
+  }
+
+  ul li::before {
+    content: '🔥';
+    margin-right: 10px;
+    font-size: 1.2rem;
+    position: relative;
+    top: 1px;
+  }
+
+  img {
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(255, 60, 120, 0.5);
+    margin-bottom: 25px;
+    max-width: 100%;
+    height: auto;
+    position: relative;
+    z-index: 1;
+  }
+
+  .float-left {
+    float: left;
+    width: 45%;
+    margin-right: 30px;
+    margin-bottom: 20px;
+    animation: floatUp 2s ease forwards;
+  }
+
+  .float-right {
+    float: right;
+    width: 45%;
+    margin-left: 30px;
+    margin-bottom: 20px;
+    animation: floatUp 2s ease forwards;
+  }
+
+  @keyframes floatUp {
+    from { transform: translateY(40px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+  }
+
+  /* Responsive */
+  @media (max-width: 768px) {
+    .float-left, .float-right {
+      float: none;
+      margin: 0 auto 30px auto;
+      width: 90%;
+      display: block;
+    }
+    .container {
+      padding: 25px 20px;
+    }
+  }
+
+</style>
+</head>
+<body>
+
+   <center>  <h1>¿Qué es y como es posible?</h1> </center>
+    <hr>
+
+    <section class="container">
+        <img src="cp.jpg" alt="Ilustración de compresión de datos" class="float-left" />
+        <p>Un algoritmo de compresión es una fórmula  matemática utilizada para reducir el tamaño de archivos digitales. Esto incluye todo tipo de datos, desde textos hasta imágenes y sonidos. La idea es hacer que el archivo ocupe menos espacio sin perder información crucial, facilitando su almacenamiento y transmisión a través de Internet.<br>
+		Exiten dos tipos de compresion de datos:<br>
+		<ul>
+            <li><b>Compresión sin pérdida:</b> Este tipo conserva toda la información original del archivo. Al descomprimir el archivo, se recupera exactamente el mismo dato original. Ejemplos de esto incluyen los formatos ZIP y PNG.</li>
+			<li><b>Compresión con pérdida:</b> En este método, se elimina parte de la información no esencial del archivo para reducir su tamaño. Esto puede afectar la calidad del archivo, pero hace que el tamaño sea mucho menor. Ejemplos comunes son los formatos JPEG para imágenes y MP3 para audio.</li>
+        </ul>
+        <div style="clear: both;"></div>
+    </section>
+
+    <section class="container">
+        <h2>¿Cómo funcionan?</h2>
+        <img src="c.jpg" alt="Proceso de compresión de datos" class="float-right" />
+     <p> Los algoritmos de compresión trabajan identificando patrones en los datos y reemplazando estos patrones con representaciones más cortas o comprimidas. Esto se logra a través de técnicas como la codificación de longitud de ejecución (Run-Length Encoding), la codificación de Huffman y la transformación de coseno discreta (Discrete Cosine Transform), entre otras.Cuando se comprimen datos, se crea un diccionario de patrones que se utilizan para codificar los datos de manera más eficiente. Luego, al descomprimir los datos, el diccionario se utiliza para decodificar los patrones y restaurar los datos originales.
+			Aplicaciones en el mundo real
+			Los algoritmos de compresión de datos tienen un amplio rango de aplicaciones en el mundo real. Algunos ejemplos notables son:</p>
+<ul>
+<li><b>Formatos de audio:</b>En el ámbito de la música y el entretenimiento, los algoritmos de compresión de datos son fundamentales para la creación de formatos de audio populares como el MP3. Estos formatos permiten el almacenamiento y la transmisión eficiente de música sin sacrificar la calidad de audio en exceso.</li>
+<li><b>Edición de imágenes y vídeos:</b> En la edición de imágenes y vídeos, la compresión con pérdida es esencial para reducir el tamaño de los archivos y facilitar la edición y distribución de contenido multimedia en la web.</li>
+<li><b>Referencias externas:</b> Los algoritmos de compresión de datos también se aplican en la gestión de referencias externas en el desarrollo web. Al comprimir estos datos, se reduce la carga en los servidores y se acelera la carga de páginas web que dependen de recursos externos.</li>
+En un mundo donde el flujo de datos es constante y abrumador, los algoritmos de compresión de datos se convierten en una herramienta esencial para optimizar el manejo de información.</li>
+        </ul>
+        <div style="clear: both;"></div>
+    </section>
+
+</body>
+</html>
+

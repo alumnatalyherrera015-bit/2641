@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plataformas de musica en streaming</title>
+<style>
+           /* Reset y base */
+    * {
+        box-sizing: border-box;
+    }
+    body {
+        background-image: url("fondo8.jpg");
+        background-size: cover;
+        background-position: center;
+        font-family: 'Cambria', "Hoefler Text", "Liberation Serif", Times, "Times New Roman", serif;
+        color: #2c3e50;
+        margin: 0;
+        padding: 0;
+        text-align: center;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        background-attachment: fixed;
+    }
+    h1 {
+        font-size: 3rem;
+        color: #1a1a1a;
+        text-transform: uppercase;
+        letter-spacing: 3px;
+        margin: 30px 0 10px;
+        text-shadow: 1px 1px 3px rgba(0,0,0,0.3);
+    }
+    hr {
+        width: 80%;
+        height: 6px;
+        border: none;
+        background: linear-gradient(90deg, #6bd3c4, #2980b9);
+        margin: 0 auto 30px;
+        border-radius: 3px;
+        box-shadow: 0 2px 5px rgba(41, 128, 185, 0.5);
+    }
+    .container {
+        background: rgba(255, 255, 255, 0.95);
+        width: 85%;
+        max-width: 960px;
+        margin: 0 auto 40px;
+        padding: 25px 35px;
+        border-radius: 15px;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+        text-align: left;
+    }
+    h2 {
+        font-size: 2.2rem;
+        color: #27ae60;
+        margin-bottom: 15px;
+        border-bottom: 3px solid #27ae60;
+        padding-bottom: 6px;
+    }
+    p, li {
+        font-size: 1.15rem;
+        line-height: 1.7;
+        color: #34495e;
+        margin-bottom: 15px;
+    }
+    ol {
+        padding-left: 1.2em;
+        margin-bottom: 25px;
+    }
+    ol li {
+        margin-bottom: 15px;
+    }
+    ul {
+        list-style: none;
+        padding-left: 0;
+    }
+    ul li {
+        position: relative;
+        padding-left: 25px;
+        margin-bottom: 12px;
+    }
+    ul li::before {
+        content: '•';
+        position: absolute;
+        left: 0;
+        color: #b21e63;
+        font-size: 1.4rem;
+        top: 0;
+        line-height: 1.2;
+    }
+    table {
+      
+        color: #2c3e50;
+        box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+        border-radius: 8px;
+        overflow: hidden;
+    }
+    table thead tr {
+        background: linear-gradient(90deg, #6bd3c4, #2980b9);
+        color: white;
+        text-align: left;
+        font-weight: 700;
+    }
+    table th, table td {
+        padding: 12px 15px;
+        border-bottom: 1px solid #ddd;
+    }
+    table tbody tr:hover {
+        background-color: #f1f9f8;
+    }
+    img {
+        border-radius: 12px;
+        box-shadow: 0 6px 18px rgba(0,0,0,0.2);
+        margin: 10px 0 20px 20px;
+        float: right;
+        max-width: 280px;
+        height: auto;
+    }
+    audio {
+        width: 100%;
+        margin: 10px 0 25px;
+        outline: none;
+        border-radius: 10px;
+        box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+    }
+    /* Centramos títulos dentro de container */
+    .container h2.centered {
+        text-align: center;
+        border-bottom: none;
+        margin-bottom: 30px;
+        color: #2980b9;
+        font-size: 2.6rem;
+    }
+    /* Limpieza float después de imágenes */
+    .clearfix::after {
+        content: "";
+        display: block;
+        clear: both;
+    }
+    /* Responsive */
+    @media (max-width: 768px) {
+        .container {
+            width: 95%;
+            padding: 20px;
+        }
+        img {
+            float: none;
+            display: block;
+            margin: 15px auto 25px auto;
+            max-width: 100%;
+        }
+        audio {
+            width: 100%;
+        }
+        h1 {
+            font-size: 2.3rem;
+        }
+        h2 {
+            font-size: 1.8rem;
+        }
+        p, li {
+            font-size: 1rem;
+        }
+        table th, table td {
+            padding: 10px 8px;
+            font-size: 0.9rem;
+        }
+    }
+    </style>
+	
+</head>
+<body>
+
+<h1>Funcionamiento del Streaming en Plataformas de musica</h1>
+	<hr>
+	<div class="container">
+	<nav>
+<p><center>¿Como funciona?</center></p><br>
+<p>El streaming musical permite a los usuarios escuchar canciones en tiempo real a través de internet sin necesidad de descargarlas por completo. Plataformas como Spotify, Apple Music, Amazon Music y Deezer emplean un conjunto de tecnologías y protocolos para ofrecer una experiencia fluida, personalizada y de alta calidad.</p>
+<br>
+<p>Características Técnicas del Streaming</p><br>
+<ol> <li>Codificación y Compresión del Audio<br>
+
+Antes de ser distribuida, la música se codifica y comprime para reducir su tamaño sin perder demasiada calidad.<br>
+
+Formatos comunes:<br>
+
+<b>MP3:</b> Muy usado, buena relación entre calidad y tamaño.<br>
+
+<b>AAC (Advanced Audio Coding):</b> Mejor calidad a igual tasa de bits que MP3, usado por Apple Music.<br>
+
+<b>Ogg Vorbis:</b> Usado por Spotify en su versión gratuita.<br>
+
+<b>FLAC</b> (Free Lossless Audio Codec): Calidad sin pérdida, usado en planes HiFi (como Tidal o Deezer HiFi).</li><img src="music.jpg" alt="musica" width="280" height="190" style="float: right;margin-right: 10px;">
+<br>
+
+<li>Protocolos de Transmisión<br>
+Las plataformas utilizan protocolos como:<br>
+<b>HLS (HTTP Live Streaming) de Apple:</b> divide el contenido en pequeños segmentos (chunks) y los entrega al usuario.<br>
+<b>MPEG-DASH:</b> estándar abierto que permite streaming adaptativo de contenido multimedia.<br>
+Estos protocolos permiten que la calidad del audio se adapte en tiempo real según la velocidad del internet del usuario.</li><br>
+<li>Buffering y Reproducción Continua<br>
+El reproductor comienza a reproducir la música mientras carga los siguientes fragmentos en memoria (buffer).<br>
+Si la conexión es lenta, el sistema baja la calidad para evitar interrupciones.<br>
+Algunas plataformas permiten almacenamiento temporal (caching) para reproducir sin pausas incluso si hay fluctuaciones en la red.</li><br>
+
+<li>Reproducción Adaptativa<br>
+<b>Cambia automáticamente la calidad del audio según:</b><br>
+Estado de la red.<br>
+Dispositivo en uso.<br>
+Configuración del usuario (modo ahorro de datos, calidad alta, etc.).</li></ol>
+	<section></div>
+	<ul><div class="container">
+	<p>Velocidades de Trasmisión:</p>
+		<p>Las velocidades necesarias varían según la calidad del audio.</p>
+</li>
+		<table border="1" cellspacing="0" cellpadding="8">
+  <thead>
+    <tr>
+      <th>Calidad del Audio</th>
+      <th>Bitrate promedio</th>
+      <th>Velocidad de Internet recomendada</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Baja (96 kbps)</td>
+      <td>~0.1 Mbps</td>
+      <td>128 kbps</td>
+    </tr>
+    <tr>
+      <td>Media (160 kbps)</td>
+      <td>~0.2 Mbps</td>
+      <td>256 kbps</td>
+    </tr>
+    <tr>
+      <td>Alta (320 kbps)</td><img src="strem.jpg " alt="stream" width="380" height="230" style="float: right;margin-right: 10px;">
+      <td>~0.4 Mbps</td>
+      <td>512 kbps</td>
+    </tr>
+    <tr>
+      <td>FLAC / HiFi</td>
+      <td>1 Mbps – 2 Mbps</td>
+      <td>2 Mbps o más</td>
+    </tr>
+  </tbody>
+</table>
+		<p><b>Bitrate:</b> cantidad de datos transmitidos por segundo. A mayor bitrate, mejor calidad de audio.<br>
+Las plataformas usan algoritmos para mantener la calidad sin que la música se detenga, adaptándose dinámicamente.</p>
+		</div>
+	  
+</ul>
+		<div class="container">
+<p>Dispositivos Utilizados para la Transmisión</p><br> 
+<ul>
+<li><b>Servidores y Centros de Datos</b><br>
+La música se almacena en servidores de alto rendimiento, organizados en CDNs (Content Delivery Networks).<br>
+Los CDNs replican la música en múltiples ubicaciones para que el contenido llegue más rápido al usuario según su ubicación geográfica.</li>
+<li><b>Dispositivos del Usuario</b><br>
+Smartphones y tablets (Android, iOS): dispositivos más usados para escuchar música.<br>
+Computadoras: vía navegadores web o apps.<br>
+Smart TVs y consolas: algunas plataformas tienen apps compatibles.<br>
+Altavoces inteligentes (Google Home, Alexa, Apple HomePod).<br>
+Wearables: algunos relojes inteligentes permiten reproducción offline o vía Bluetooth.</li>
+<li><b>Red de Transmisión</b><br>
+Requiere conexión a Internet estable, ya sea por WiFi o red móvil (3G, 4G, 5G).<br>
+Algunas plataformas permiten descarga temporal para escuchar sin conexión.</li></ul>		
+	<center><img src="spo.jpg" width="580" height="300"></center>
+</ul></div>
+	<div class="container">
+<p>Ejemplos:</p><br> 
+<ul>
+<audio controls><source src="Cartoon, Jéja - Why We Lose (feat. Coleman Trapp)  DnB  NCS - Copyright Free Music.mp3" type="audio/mpeg"></audio><br>
+ <audio controls><source src="Música para Podcast  PODSAFE.mp3" type="audio/mpeg"></audio><br>
+<audio controls><source src="Stileto, AViVA - Demon Mode.mp3" type="audio/mpeg"></audio><br>
+	</center>
+</ul></div>
+</div>	
+</body>
+</html>
+

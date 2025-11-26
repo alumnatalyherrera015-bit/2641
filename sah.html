@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El sistema auditivo humano </title>
+<style>
+       @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Montserrat&display=swap');
+
+body {
+    background-image: url("sa.jpg");
+    background-size: cover;
+    background-position: center;
+    font-family: 'Montserrat', sans-serif;
+    color: #222;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    position: relative;
+    overflow-x: hidden;
+}
+
+/* Animación de ondas para el fondo */
+body::before {
+    content: "";
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: radial-gradient(circle, rgba(255,182,193,0.3) 10%, transparent 70%);
+    animation: pulse 6s ease-in-out infinite;
+    pointer-events: none;
+    z-index: -1;
+}
+
+@keyframes pulse {
+    0%, 100% {
+        transform: scale(1);
+        opacity: 0.4;
+    }
+    50% {
+        transform: scale(1.2);
+        opacity: 0.2;
+    }
+}
+
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 3em;
+    color: #663399;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    margin: 40px 0 10px;
+    text-shadow: 3px 3px 8px rgba(102, 51, 153, 0.6);
+}
+
+hr {
+    border: none;
+    height: 6px;
+    background: linear-gradient(90deg, #ffb6c1, #9370db, #ba55d3);
+    width: 60%;
+    margin: 0 auto 40px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #ba55d3;
+}
+
+.container {
+    width: 85%;
+    max-width: 900px;
+    margin: 0 auto 40px;
+    background: rgba(255, 255, 255, 0.95);
+    padding: 35px 40px;
+    border-radius: 30px;
+    border: 3px solid #d8bfd8;
+    box-shadow: 0 8px 20px rgba(107, 63, 169, 0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+}
+
+.container:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 16px 40px rgba(107, 63, 169, 0.5);
+}
+
+h2 {
+    font-family: 'Playfair Display', serif;
+    color: #7B68EE;
+    font-size: 2.2em;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #d8bfd8;
+    padding-bottom: 8px;
+}
+
+p, li {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.15em;
+    line-height: 1.7;
+    text-align: justify;
+    color: #444;
+    margin-bottom: 15px;
+}
+
+/* List style with custom icon */
+ul {
+    list-style: none;
+    padding-left: 1.5em;
+}
+
+ul li {
+    position: relative;
+    padding-left: 35px;
+    margin-bottom: 15px;
+}
+
+ul li::before {
+    content: "🎵";
+    position: absolute;
+    left: 0;
+    top: 2px;
+    font-size: 1.3em;
+    color: #ba55d3;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.15);
+}
+
+/* Images styling */
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 20px;
+    box-shadow: 0 8px 15px rgba(139, 69, 139, 0.3);
+    transition: transform 0.4s ease;
+    margin: 20px 0;
+}
+
+img:hover {
+    transform: scale(1.07) rotate(2deg);
+    box-shadow: 0 15px 30px rgba(139, 69, 139, 0.6);
+}
+
+/* Bold styling */
+b {
+    color: #800080;
+    font-weight: 700;
+    font-family: 'Playfair Display', serif;
+    font-size: 1.15em;
+}
+
+/* Responsive text alignment for smaller screens */
+@media (max-width: 768px) {
+    p, li {
+        text-align: left;
+    }
+    .container {
+        padding: 25px 20px;
+    }
+    h1 {
+        font-size: 2.2em;
+    }
+}
+    </style>
+</head>
+<body>
+
+<h1>El sistema auditivo humano</h1>
+	<hr>
+	<div class="container">
+	<nav><b>¿Que es?</b><br>
+	  El sistema auditivo humano es el conjunto de órganos y estructuras que permiten la percepción del sonido. Se encarga de captar las ondas sonoras, convertirlas en señales eléctricas y enviarlas al cerebro para su interpretación.<br>
+	El oído humano es un órgano complejo del sistema auditivo. Además de la audición, el oído permite la percepción y control de la posición espacial y los movimientos de la cabeza (equilibriocepción). Está situado de manera bilateral en el cráneo, al mismo nivel de la nariz
+<br>
+<br>
+</li></div></ul>
+		<div class="container">
+Compueston por tres partes importantes<br><img src="se.jpg" alt="Sonido" width="250" height="170" style="float: left;margin-right: 10px;">
+<ul>
+	<br><br>
+<li><b>Oído externo:</b>
+Pabellón auricular (o aurícula):
+Su forma ayuda a localizar el origen del sonido en el espacio. Captura las ondas sonoras y las dirige hacia el conducto auditivo.
+Conducto auditivo externo:
+Mide aproximadamente 2.5 cm. Conduce el sonido hasta el tímpano y lo protege con cerumen, que atrapa polvo y microorganismos.
+Tímpano (membrana timpánica):
+Es una delgada membrana que vibra cuando las ondas sonoras la alcanzan. Estas vibraciones son la base para la transmisión del sonido.</li>
+<br><br>
+<li><b>Oido Medio:<img src="sm.jpg" alt="Sonido" width="250" height="170" style="float: left;margin-right: 10px;"></b>Huesecillos del oído (los más pequeños del cuerpo humano):Martillo (malleus): Unido al tímpano, recibe las vibraciones primero.
+Yunque (incus): Transmite las vibraciones del martillo al estribo.
+Estribo (stapes): Envía las vibraciones al oído interno a través de la ventana oval.
+Ventana oval:
+Es una membrana que conecta el oído medio con la cóclea del oído interno. Las vibraciones del estribo la empujan, iniciando el movimiento de los líquidos en la cóclea.
+Trompa de Eustaquio:
+Mantiene la presión del aire en el oído medio igualada con la presión atmosférica. Se abre al tragar o bostezar.</li>
+<br><br>
+<li><b>Oido Interno<img src="si.jpg" alt="Sonido" width="250" height="170" style="float: right;margin-right: 10px;"></b>Cóclea:Contiene el órgano de Corti, que alberga las células ciliadas. Estas células convierten las vibraciones en impulsos eléctricos mediante un proceso de transducción mecanoeléctrica.
+Células ciliadas:
+Son células sensoriales que se doblan con el movimiento del líquido coclear, generando señales eléctricas que se envían al cerebro.
+Nervio auditivo (coclear):
+Transporta la señal al cerebro, específicamente a la corteza auditiva del lóbulo temporal, donde se procesa y se da sentido al sonido (como distinguir voz, música o ruidos).
+</li>
+
+</ul></div>
+</div>	
+</body>
+</html>

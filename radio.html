@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <title>Radio</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap');
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Montserrat', sans-serif;
+    background: linear-gradient(135deg, #0a1f2f, #0f344d, #0a1f2f);
+    color: #e0f7fa;
+    text-align: center;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 10px;
+    overflow-x: hidden;
+}
+
+/* Efecto ondas de radio en el fondo */
+body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background: radial-gradient(circle at 50% 50%, rgba(0, 255, 255, 0.1), transparent 40%);
+    animation: waves 15s linear infinite;
+    z-index: -1;
+}
+
+@keyframes waves {
+    0% {transform: scale(1);}
+    50% {transform: scale(1.15);}
+    100% {transform: scale(1);}
+}
+
+/* Título principal estilo radio */
+h1 {
+    font-size: 3.5rem;
+    font-weight: 800;
+    color: #00e5ff;
+    text-transform: uppercase;
+    letter-spacing: 5px;
+    margin-bottom: 10px;
+    text-shadow: 0 0 15px #00e5ff, 0 0 30px #00b8d4;
+    animation: glowTitle 3s ease-in-out infinite alternate;
+}
+
+@keyframes glowTitle {
+    0% { text-shadow: 0 0 10px #00e5ff, 0 0 20px #00b8d4; }
+    100% { text-shadow: 0 0 25px #00e5ff, 0 0 45px #00b8d4; }
+}
+
+/* Línea decorativa */
+hr {
+    width: 70%;
+    height: 6px;
+    border: none;
+    background: linear-gradient(90deg, #00e5ff, #00b8d4, #00e5ff);
+    border-radius: 10px;
+    box-shadow: 0 0 20px #00e5ff;
+    margin: 0 auto 40px auto;
+}
+
+/* Contenedor tipo emisora de radio */
+.container {
+    background: rgba(0, 30, 50, 0.85);
+    border-radius: 20px;
+    padding: 35px 45px;
+    margin-bottom: 40px;
+    max-width: 900px;
+    box-shadow: 0 8px 32px rgba(0, 229, 255, 0.4);
+    backdrop-filter: blur(10px);
+    text-align: left;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.container:hover {
+    transform: translateY(-6px) scale(1.02);
+    box-shadow: 0 12px 40px rgba(0, 229, 255, 0.6);
+}
+
+/* Subtítulos estilo radio */
+h2 {
+    font-size: 2.4rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: #00ffe0;
+    text-align: center;
+    text-shadow: 0 0 10px #00ffe0;
+    letter-spacing: 1.5px;
+}
+
+/* Texto y listas */
+p {
+    font-size: 1.2rem;
+    line-height: 1.7;
+    margin-bottom: 20px;
+    color: #b2ebf2;
+}
+
+ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+ul li {
+    position: relative;
+    padding-left: 25px;
+    margin-bottom: 15px;
+    font-size: 1.15rem;
+    color: #80deea;
+    cursor: default;
+    transition: color 0.2s ease;
+}
+
+ul li:hover {
+    color: #00e5ff;
+}
+
+ul li::before {
+    content: "🎧";
+    position: absolute;
+    left: 0;
+    top: 3px;
+    font-size: 18px;
+    color: #00e5ff;
+    text-shadow: 0 0 6px #00e5ff;
+}
+
+h4 {
+    margin-bottom: 8px;
+    color: #00bcd4;
+    font-weight: 700;
+    font-size: 1.3rem;
+}
+
+/* Imágenes estilo radio */
+img {
+    display: block;
+    max-width: 100%;
+    border-radius: 15px;
+    margin: 30px auto 0 auto;
+    box-shadow: 0 8px 30px rgba(0, 229, 255, 0.7);
+    transition: transform 0.3s ease;
+}
+
+img:hover {
+    transform: scale(1.05);
+}
+
+/* Tablas estilizadas */
+table {
+    border-collapse: collapse;
+    width: 100%;
+    max-width: 960px;
+    margin: 0 auto 50px;
+    border: none;
+}
+
+td {
+    border: none;
+    padding: 0;
+}
+
+/* Botones tipo emisora */
+a {
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 15px;
+    padding: 14px 32px;
+    background: linear-gradient(90deg, #00e5ff, #00b8d4);
+    color: #001f2f;
+    font-weight: 700;
+    border-radius: 30px;
+    box-shadow: 0 6px 15px rgba(0, 229, 255, 0.5);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+a:hover {
+    transform: scale(1.1) rotate(-1deg);
+    box-shadow: 0 12px 25px rgba(0, 229, 255, 0.7);
+}
+
+/* Footer estilo radio */
+.footer {
+    text-align: center;
+    margin-top: 60px;
+    font-size: 1.3em;
+    color: #00e5ff;
+    font-weight: 700;
+    text-shadow: 0 0 10px rgba(0, 229, 255, 0.7);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    h1 {
+        font-size: 2.5rem;
+    }
+    .container {
+        padding: 20px 25px;
+        margin-bottom: 30px;
+    }
+    h2 {
+        font-size: 1.8rem;
+    }
+    p, ul li {
+        font-size: 1rem;
+    }
+    h4 {
+        font-size: 1.1rem;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+  
+  <center><h1>Radio</h1></center> 
+  <hr />
+
+  <table>
+    <tr>
+      <td>
+        <section class="container">
+          <h2>¿Qué es la radio?</h2>
+        <p>La radio, también conocida como radiocomunicación, es una tecnología de comunicación a distancia a través de la emisión de ondas electromagnéticas que transportan señales de audio, recuperables mediante un aparato receptor, conocido como radiorreceptor o simplemente radio. Las ondas que utiliza se denominan hertzianas. La radio fue la primera tecnología que permitió transmitir sonidos (como música o la voz humana) a lo largo de grandes distancias.</p>
+<p>Cotidianamente, cuando hablamos de la “radio”, nos podemos estar refiriendo a cosas distintas, pero relacionadas:</p>
+<ul>
+<li>Al aparato receptor que nos permite sintonizar y escuchar una emisora, o sea, a un radiorreceptor.</li>
+<li>Al medio de comunicación masiva que consiste en una red de emisoras que transmiten unidireccionalmente diferentes programas en vivo o grabados, o sea, a la radiodifusión.</li>
+<li>Al sistema de telecomunicaciones que permite a dos usuarios emitir y recibir señales sonoras por turnos, a través de las ondas hertzianas, o sea, a las radiocomunicaciones.</li>
+<li>A la tecnología de transmisión de sonido por las ondas hertzianas que permite la existencia de las dos anteriores, o sea, a la radiofonía.</li>
+</ul>
+<p>La aparición de la radio en el siglo XX trajo consigo un gran revuelo e innumerables aplicaciones: como la posibilidad de escuchar música o las noticias mientras se trabaja, o comunicar de manera rápida y eficaz a los soldados con su retaguardia en medio de un conflicto militar. Hasta la masificación de la televisión y de los medios digitales en la segunda mitad del siglo, la radio fue el mayor medio de masas del planeta, y aún sobrevive en la actualidad.</p>
+<center><img src="radio.jpeg"  width="600" height="400" >
+	</div></center>
+        
+        </section>
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        <section class="container">
+          <h2>Origen y Historia de la Radio</h2>
+          <p>La historia de la radio es un fascinante viaje que abarca más de un siglo de innovación y comunicación. Desde sus humildes comienzos a fines del siglo XIX hasta su transformación en la era digital, la radio ha desempeñado un papel fundamental en la forma en que las personas se comunican y se entretienen.</p>
+
+          <h4>1895-1900: Los Orígenes</h4>
+          <p>La radio tuvo sus raíces en los descubrimientos y experimentos de científicos e inventores como Nikola Tesla y Guglielmo Marconi. En 1895, Tesla realizó experimentos pioneros con transmisiones de radio, explorando la comunicación inalámbrica. Poco después, Marconi logró un logro notable al transmitir señales de radio a distancias cada vez mayores. En 1901, logró transmitir un mensaje transatlántico desde Cornwall, Inglaterra, hasta Terranova, Canadá, sentando las bases para el futuro desarrollo de la radio.</p>
+
+          <h4>Décadas de 1910-1920: La Edad de Oro de la Radio</h4>
+          <p>La Primera Guerra Mundial desempeñó un papel crucial en el avance de la radio. Durante el conflicto, la comunicación militar por radio se volvió vital para coordinar operaciones y transmitir información en tiempo real. Después de la guerra, la tecnología estaba lista para ser adoptada a nivel civil. En 1920, la estación de radio KDKA en Pittsburgh transmitió la primera transmisión de radio comercial, marcando el inicio de la edad de oro de la radio. La programación era una mezcla de música, noticias y programas de variedades, convirtiéndose en un punto focal de la vida familiar en las décadas siguientes.</p>
+
+          <h4>Década de 1930: La Gran Depresión y “La Guerra de los Mundos”</h4>
+          <p>La década de 1930 vio a la radio enfrentar desafíos económicos debido a la Gran Depresión. Sin embargo, la radio continuó prosperando como una forma asequible de entretenimiento para las masas. En 1938, el programa “La Guerra de los Mundos”, dirigido por Orson Welles, causó sensación cuando muchos oyentes creyeron erróneamente que estaba ocurriendo una invasión alienígena, demostrando el poder de la radio como medio de comunicación. Este incidente ilustró la influencia que las transmisiones podían tener en el público.</p>
+
+          <h4>Décadas de 1940-1950: La Segunda Guerra Mundial y la Posguerra</h4>
+          <p>Durante la Segunda Guerra Mundial, la radio desempeñó un papel crucial en la difusión de noticias y propaganda, manteniendo a las personas informadas sobre los desarrollos del conflicto. Después de la guerra, la radio experimentó un período dorado de programación. Los programas de variedades, los dramas de radio y las transmisiones deportivas ganaron gran popularidad. La década de 1950 vio el surgimiento del rock ‘n’ roll, que encontró una audiencia leal a través de las ondas de radio, influyendo en la cultura juvenil y consolidando aún más la radio como un poderoso vehículo de promoción musical.</p>
+
+          <h4>Décadas de 1960-1990: Diversificación y la Revolución FM</h4>
+          <p>A partir de la década de 1960, la radio se diversificó aún más. Diferentes géneros musicales, programas de discusión y noticias se convirtieron en parte de la programación. La revolución FM trajo una calidad de sonido superior, permitiendo la transmisión de música estereofónica y brindando una experiencia auditiva más rica. Las décadas de 1970 y 1980 presenciaron el crecimiento de las estaciones de radio FM y la aparición de formatos especializados como el rock clásico y el hip-hop, que atrajeron audiencias específicas y consolidaron aún más la importancia de la radio en la cultura contemporánea.</p>
+
+          <h4>Década de 1990 hasta la Actualidad: La Radio en la Era Digital</h4>
+          <p>La década de 1990 marcó la transición de la radio a la era digital. La introducción de la transmisión por satélite y la disponibilidad de estaciones de radio en línea revolucionaron la forma en que las personas consumían contenido de audio. Esto permitió una audiencia global y una variedad infinita de opciones de programación. Además, los podcasts se convirtieron en una forma popular de contenido de audio, demostrando la adaptabilidad continua de la radio a los cambios tecnológicos y culturales, y manteniéndose relevante en la era digital.</p>
+          <img src="1radio.jpg" alt="Historia de la radio" width="600" height="400" />
+        </section>
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        <section class="container">
+          <h2>Características de la radio</h2>
+         
+
+<ul>
+<li><h4>Transmisión de sonido</h4>La radio transmite información sonora, lo que la define y la distingue del resto de medios. A sus usuarios se los conoce como oyentes. La radio trabaja con el sonido y utiliza todos los recursos sonoros a su alcance. Transmite información periodística, radio-teatro, música, tertulias, recreación de ambientes o espacios, etc.</li>
+
+<li><h4>Funcionamiento en tiempo real</h4>Transmite información al instante, crucial para noticias de última hora y acontecimientos en tiempo real, que llegan al usuario en el mismo momento en que son anunciados. Fue un medio tan rápido y fugaz, pues la información transmitida se perdía al instante, salvo que fuera grabada. La difusión a través de Internet, ha permitido que los contenidos permanezcan en plataformas digitales para ser escuchados por los usuarios en el momento que ellos elijan.</li>
+
+<li><h4>Precio y accesibilidad</h4>Los aparatos de radio no son dispositivos caros. La radio ha sido un medio clave en los países en vías de desarrollado, donde su función superó a la pura información y al entretenimiento para convertirse en un agente social activo. Actualmente, la radio se puede escuchar en una variedad de dispositivos, desde radios tradicionales hasta teléfonos inteligentes y computadoras.</li>
+
+<li><h4>Movilidad de los usuarios</h4>Es inalámbrica y sus aparatos receptores nunca han sido muy voluminosos, permitiendo la movilidad a los oyentes, que pueden escuchar la programación mientras realizan cualquier otra actividad.
+</li>
+
+<li><h4>Instantánea y efectiva</h4>La información que se transmite es inmediata y efectiva. Además, el oyente no necesita ver al emisor.</li>
+
+<li><h4>Estimula la imaginación</h4> La radio ofrece al oyente la posibilidad de imaginar lo que está escuchando; puede crear sus propias imágenes mentales.</li>
+
+<li><h4>Constante</h4>Es un medio de comunicación que retransmite las 24 h del día, los 365 días del año. Gracias a los dispositivos móviles podemos escuchar la radio en cualquier momento y en cualquier lugar.</li>
+
+<li><h4>Segura, dinámica y cómoda</h4>Podemos realizar cualquier actividad y seguir escuchándola.</li>
+
+<li><h4>Global</h4>Gracias a las nuevas tecnologías podemos escuchar cualquier emisora del mundo.</li>
+
+<li><h4>Prestigio y credibilidad</h4>nto la radio como los profesionales que trabajan en ella cuentan con prestigio y credibilidad. Por lo tanto, aporta confianza al oyente a la hora de informarse.</li>
+
+<li><h4>Versátil y flexible</h4> Puede utilizarse como herramienta de comunicación, de denuncia, educativa, de entretenimiento… Los contenidos que podemos disfrutar son muy variados.</li>
+
+<li><h4>Segmentación geográfica</h4> Las emisoras locales permiten la segmentación geográfica y el apego local con mensajes personales y cercanos a la realidad del oyente</li>
+
+
+<li><h4>Acompaña</h4> Es una herramienta que fomenta la participación y es útil para combatir la soledad.</li>
+
+<li><h4>Accesible, inclusiva y económica</h4>
+Se trata de un medio accesible tanto para el oyente como para el que pretende comunicar. Además, es gratuita y cualquiera puede utilizarla.
+Útil para la publicidad. La radio ha demostrado ser una herramienta eficaz para anunciar eventos y publicitar productos o servicios. este hazle lo mismo pero dejale el center pero quiero que tenga la tabla sin borde </li>
+	</div>
+</ul>
+          <img src="radioo.jpeg" alt="Características de la radio" width="700" height="400" />
+        </section>
+      </td>
+    </tr>
+  </table>
+
+</body>
+</html>
+

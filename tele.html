@@ -1,0 +1,266 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Televisión</title>
+</head>
+<style>
+      @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Orbitron:wght@500;700&display=swap');
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Roboto', sans-serif;
+    background: linear-gradient(135deg, #000428, #004e92); /* Fondo azul profundo */
+    color: #e0e7ff;
+    text-align: center;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+/* Títulos estilo pantalla de TV */
+h1 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 3.5rem;
+    color: #00ffff; /* cyan brillante */
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    margin-top: 30px;
+    text-shadow:
+        0 0 8px #00ffff,
+        0 0 15px #00ffff,
+        0 0 25px #00b8d4; /* efecto glow de pantalla */
+    animation: flicker 2s infinite;
+}
+
+@keyframes flicker {
+    0%, 19%, 21%, 23%, 25%, 54%, 56%, 100% { opacity: 1; }
+    20%, 24%, 55% { opacity: 0.7; }
+}
+
+/* Línea decorativa con gradiente de TV */
+hr {
+    border: none;
+    height: 6px;
+    width: 70%;
+    margin: 20px auto;
+    background: linear-gradient(90deg, #00ffff, #ff6f61, #00ffff);
+    border-radius: 3px;
+    box-shadow: 0 0 12px #00ffffaa, 0 0 18px #ff6f61aa;
+}
+
+/* Contenedores tipo estudio */
+.container {
+    width: 75%;
+    margin: 25px auto;
+    background: rgba(20, 20, 35, 0.85);
+    padding: 30px 35px;
+    border-radius: 20px;
+    box-shadow: 0 0 20px #00ffffaa, 0 0 25px #ff6f61aa inset;
+    text-align: left;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.container:hover {
+    transform: translateY(-6px) scale(1.02);
+    box-shadow: 0 0 30px #00ffffdd, 0 0 35px #ff6f61dd inset;
+}
+
+/* Subtítulos estilo neon TV */
+h2 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 2.2rem;
+    margin-bottom: 15px;
+    color: #ff6f61;
+    text-shadow: 0 0 8px #ff6f61aa, 0 0 15px #ff6f61;
+}
+
+/* Párrafos y listas */
+p, li {
+    font-size: 1.25rem;
+    line-height: 1.7;
+    color: #d3d9ff;
+    text-align: justify;
+}
+
+ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+ul li {
+    position: relative;
+    padding-left: 25px;
+    margin-bottom: 15px;
+    transition: color 0.2s ease;
+}
+
+ul li:hover {
+    color: #fff;
+}
+
+ul li::before {
+    content: '\25B6'; /* Triángulo tipo "play" */
+    color: #00ffff;
+    font-weight: bold;
+    display: inline-block;
+    width: 1em;
+    margin-left: -1em;
+    margin-right: 10px;
+}
+
+/* Imágenes tipo pantalla */
+img {
+    display: block;
+    margin: 25px auto;
+    max-width: 100%;
+    border-radius: 15px;
+    box-shadow: 0 0 25px #00ffffaa, 0 0 20px #ff6f61aa;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 35px #00ffffdd, 0 0 30px #ff6f61dd;
+}
+
+/* Tablas sin bordes */
+table {
+    border-collapse: collapse;
+    width: 100%;
+    margin: 0 auto 50px;
+    border: none;
+}
+
+td {
+    border: none;
+    padding: 0;
+}
+
+/* Footer estilo TV */
+.footer {
+    text-align: center;
+    margin-top: 60px;
+    font-size: 1.3rem;
+    color: #00ffff;
+    font-weight: 700;
+    text-shadow: 0 0 12px #00ffffaa;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    h1 {
+        font-size: 2.5rem;
+    }
+    .container {
+        padding: 20px 25px;
+        margin-bottom: 30px;
+    }
+    h2 {
+        font-size: 1.8rem;
+    }
+    p, li {
+        font-size: 1rem;
+    }
+}
+    </style>
+
+<body>
+
+v
+<h1 style="font-size: 2.5em; color:darkmagenta; text-align: center; text-transform: uppercase; letter-spacing: 2px; margin-top: 20px;">Televisión</h1>
+<hr color="#0061ff" size="20px" widht="20px">
+  <hr>
+<table>
+<tr>
+<td>
+	<div class="container">
+<h2> Qué es la Televisión? </h2>
+<p>La televisión es un medio de comunicación audiovisual que transmite imágenes en movimiento y sonido a distancia, utilizando ondas electromagnéticas. Consiste en un sistema complejo que abarca desde la producción de contenidos hasta su recepción en los hogares, y ha evolucionado significativamente desde sus inicios.
+La transmisión de contenido audiovisual se realiza a través de ondas electromagnéticas, que hacen llegar una señal de imagen y sonido sincronizada a distintos receptores. La señal televisiva se propaga a través del aire mediante ondas, que son captadas por las antenas de los televisores.:</p>
+<br>
+<p>Además de la transmisión terrestre, la televisión también se distribuye a través de redes de cable y satélites, lo que permite una mayor variedad de canales y servicios interactivos.
+La televisión es un medio de comunicación de masas y una de las formas más influyentes de entretenimiento e información desde su popularización a partir de la segunda mitad del siglo XX.
+
+El contenido audiovisual transmitido a través de la televisión en muy variado, incluyendo programas, series, películas, noticias, etc.
+
+Es un medio de comunicación dinámico y en constante evolución que ha transformado la forma en que nos informamos y entretenemos.</p>
+<center><img src="tvantigua.jpg"  width="600" height="400" ></center>
+		</div>
+</td></tr>
+<br>
+<tr>
+<td>
+	<div class="container">
+<h2> Historia de la TV </h2>
+
+
+<p>A finales del siglo XIX, el sueño de transmitir imágenes a través de la electricidad comenzó a hacerse realidad. Para eso, fue clave el ingeniero francés Maurice LeBlanc (1857-1923), quien propuso un sistema capaz de percibir la cantidad de luz presente en una imagen y transformar esa información en impulsos eléctricos. Estos luego se podrían transmitir hasta otro aparato similar, que haría la labor inversa: transformarlos de nuevo en una imagen.
+
+LeBlanc nunca logró su aparato, pero inspiró al ingeniero alemán Paul Nipkow (1860-1940) a formular con éxito un “lector” de imágenes, antecesor de la televisión. Su “disco de Nipkow” funcionaba con el mismo principio propuesto por LeBlanc, pero a través de un disco rotativo con pequeños agujeros dispuestos en espiral. Mientras más perforaciones tuviera el disco, mayor calidad de imagen podría transmitir a otro disco similar, conectado a través de un cable en el otro extremo.
+
+Gracias a este invento, en 1926, se produjo la primera experiencia real de transmisión de imágenes a distancia. El responsable fue el escocés John Logie Baird (1888-1946), quien en 1928 repitió la experiencia enviando una señal desde una costa del océano Atlántico a la otra.
+
+Su empresa, la Baird Television Development Company, fue también responsable de introducir la televisión en los hogares occidentales y de que la BBC londinense emitiera en 1936 las primeras señales públicas de televisión de la historia. Además, en 1940, Baird inventó el sistema tricromático secuencial de campos (conocido como STSC), que permitió la televisión a color.
+<br>
+ <center><img src="1ertv.jpg" alt="1ertv" width="600" height="400" class="left-img"></center>
+Sin embargo, la primera televisión totalmente electrónica fue obra del ruso-estadounidense Vladimir Zworykin (1888-1982). A través de la tecnología de los rayos catódicos, en 1929, Zworykin creó un aparato llamado “kinescopio”. Gracias a este nuevo sistema, en 1947, la empresa Kodak presentó el primer sistema de grabación para televisión, llamado “Eastman”.
+
+A lo largo de las décadas de 1950 y 1960, se fundaron numerosas empresas televisivas y de filmación de contenido. Además, se presenció una verdadera revolución tecnológica en los hogares, con la llegada de los primeros y voluminosos receptores de TV..</p></div>
+</td></tr>
+<tr>
+<td>
+	<div class="container">
+<h2>Caracteristicas</h2>
+<p>A grandes rasgos, la televisión se caracteriza por lo siguiente:<p>
+
+<li>Es un medio para transmitir imágenes en movimiento y sonido sincronizado a través de la distancia. Para hacerlo, requiere de una estación emisora y un conjunto de aparatos receptores (televisores).</li>
+<li>El contenido que transmite puede ser en vivo, es decir, puede ocurrir en el instante mismo de su transmisión; o puede ser en diferido, o sea, grabado y reproducido posteriormente.</li>
+<li>Permite sintonizar con un mismo aparato diferentes canales o estaciones de programación por vez. Dicha programación puede ser muy variada: películas y series de ficción, programas informativos y de farándula, programas educativos y documentales, caricaturas, shows de humor y programas de talentos o de concursos, entre otros.</li>
+<li>En sus inicios, las imágenes se veían en blanco, negro y tonos de grises. Posteriormente, pasaron a mostrarse en colores básicos: azul, blanco y rojo. Desde 1950, la televisión se transmite a todo color.</li>
+<li>Antiguamente, su señal podía ser de varios tipos: NTSC, PAL o SECAM, dependiendo de especificaciones técnicas que variaban según la región. Estas señales análogas fueron luego desplazadas por la televisión digital del presente.</li>
+<li>Hay dos modelos de calidad de imagen: la definición estándar (Standard Definition o SD) y la alta definición (High Definition o HD). La primera permite imágenes de 720x576 píxeles de calidad y la segunda, de 720x1280 píxeles.</li>
+	</div>
+<br>
+<tr>
+<td>
+	<div class="container">
+<h2>Tipos de Television</h2> 
+<center><img src="tipos.jpeg"  width="800" height="400" ></center>
+<p>Según el canal por el que se recibe la señal, se puede distinguir entre:</p>
+<li>Televisión terrestre: es la televisión tradicional, que envía la señal con el contenido a través de ondas electromagnéticas, que a su vez son captadas por una antena receptora. Este tipo de televisión suele ser transmitida a nivel nacional y en la mayoría de los países es de acceso gratuito una vez que se adquiere el aparato receptor.</li>
+
+<li>Televisión por satélite: es la que utiliza satélites en órbita para transmitir señales de televisión a los hogares a través de una antena parabólica. Por tanto, es muy estable, no estando expuesta a los cambios climáticos. Ofrece también un contenido muy amplio, lo que la hace especialmente útil en áreas donde la televisión terrestre o por cable no está disponible.</li>
+
+<li>Televisión por cable: utiliza cables coaxiales para transmitir señales de televisión a cada uno de los hogares. Permite mayor estabilidad en la señal, no estando tan expuesta a fenómenos meteorológicos. A través de ella se ofrece una mayor variedad de canales y una calidad de imagen mejorada en comparación con la televisión terrestre.</li>
+
+<li>Televisión IP (por internet): envía la señal televisiva a través de redes de banda ancha, permitiendo a los espectadores acceder a contenido muy variado en todo momento, siempre que mantengan su conexión a Internet. Esa conexión se produce a través de una IP diferente para cada hogar.</li>
+
+<li>Televisión digital: utiliza el código binario para transmitir la señal de televisión, permitiendo también una mayor calidad de imagen que la ofrecida por la televisión analógica tradicional. También permite la transmisión de señales de diferentes canales de forma simultánea.</li>
+
+<p>Según la calidad de la imagen y el sonido transmitido, podemos encontrar actualmente:</p>
+
+<li>Televisión 2D: es la visualización tradicional de imágenes en un televisor, en la que se muestran imágenes planas, y la sensación de profundidad es aportada por la perspectiva. El tipo de resolución suele marcar la calidad de la imagen, que tiene que ver con el número de píxeles que conforman la imagen por pulgada.</li>
+<p>En este sentido existen también la televisión de alta definición, que se puede categorizar a su vez en diferentes niveles.<p>
+
+<li> HD (Alta definición: 720 x 1080 píxeles).</li>
+
+<li> Full HD (1920x1080 píxeles)</li>
+
+<li>4K (3840x2160 píxeles).</li>
+<Cada vez fue mejorando la imagen y el color como las siguientes tv</p>
+<li>Televisión 3D: se trata de una tecnología que permite a los espectadores ver el contenido en tres dimensiones en sus televisores, en lugar de las imágenes bidimensionales tradicionales. El resultado es una experiencia más inmersiva.</li>
+<p>Además, según el tipo de receptor, existen:<p>
+
+<li>Televisión de plasma: utilizan pequeñas celdas llenas de gas ionizado que se iluminan para crear la imagen</li>
+<li>Televisión LCD: utilizan diodos emisores de luz para iluminar la pantalla.</li>
+<li>Televisión OLED y AMOLED: son similares a las pantallas LED, pero cada píxel en una pantalla AMOLED emite su propia luz.</li></div>
+
+ </td>
+            </tr>
+        </table>
+    </div>
+</body>
+</html>
+</body>
+</html>  

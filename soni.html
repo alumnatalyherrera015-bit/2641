@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El sonido</title>
+<style>
+  :root {
+    --main-bg: rgba(255, 255, 255, 0.88);
+    --primary: #1e88e5;
+    --accent: #ff6f91;
+    --text: #333;
+    --shadow: rgba(0, 0, 0, 0.1);
+    --border-radius: 12px;
+    --title-font: 'Trebuchet MS', sans-serif;
+    --text-font: 'Segoe UI', sans-serif;
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+    background: url("sonido.jpg") center/cover no-repeat fixed;
+    font-family: var(--text-font);
+    color: var(--text);
+  }
+
+  h1 {
+    text-align: center;
+    font-size: 3em;
+    color: white;
+    text-shadow: 2px 2px 8px #000;
+    padding-top: 30px;
+    font-family: var(--title-font);
+    letter-spacing: 2px;
+  }
+
+  hr {
+    width: 70%;
+    height: 6px;
+    margin: 15px auto 30px;
+    background: linear-gradient(to right, var(--accent), var(--primary));
+    border: none;
+    border-radius: 3px;
+  }
+
+  .container {
+    background-color: var(--main-bg);
+    margin: 20px auto;
+    padding: 25px;
+    max-width: 1000px;
+    border-radius: var(--border-radius);
+    box-shadow: 0 10px 30px var(--shadow);
+  }
+
+  h2, b {
+    color: var(--primary);
+    font-family: var(--title-font);
+  }
+
+  p, li {
+    font-size: 1.1em;
+    line-height: 1.8;
+    text-align: justify;
+  }
+
+  ul {
+    padding-left: 25px;
+    list-style: none;
+  }
+
+  ul li::before {
+    content: "🎵";
+    margin-right: 10px;
+    color: var(--accent);
+    font-size: 1.2em;
+  }
+
+  img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px var(--shadow);
+    margin: 10px 0;
+  }
+
+  img.float-left {
+    float: left;
+    margin: 10px 20px 10px 0;
+    width: 250px;
+  }
+
+  img.float-right {
+    float: right;
+    margin: 10px 0 10px 20px;
+    width: 300px;
+  }
+
+  .clearfix::after {
+    content: "";
+    display: table;
+    clear: both;
+  }
+
+  @media (max-width: 768px) {
+    img.float-left, img.float-right {
+      float: none;
+      display: block;
+      margin: 20px auto;
+      width: 90%;
+    }
+
+    h1 {
+      font-size: 2.2em;
+    }
+
+    .container {
+      padding: 15px;
+    }
+  }
+
+	<div class="sonar-ring">	@keyframes sonar {
+  0% {
+    transform: scale(1);
+    opacity: 0.8;
+  }
+  100% {
+    transform: scale(2.5);
+    opacity: 0;
+  }
+}
+
+.sonar-ring {
+  position: absolute;
+  top: 80px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 4px solid #ff6f91;
+  opacity: 0.6;
+  animation: sonar 2s infinite ease-out;
+  z-index: 1;
+}</div>
+
+
+</style>
+</head>
+<body>
+
+<h1>El sonido</h1>
+	<hr>
+	<div class="container">
+	<nav><b>¿Que es el sonido?</b><br>
+	  El sonido es la sensación que se produce a través del oído en el cerebro y las causas físicas que lo provocan son las vibraciones de un medio elástico que pueden ser sólido, líquido y gaseoso. Estas vibraciones se producen por desplazamiento de las moléculas del aire debido a la acción de una presión externa. Cada molécula transmite la vibración a las que hay a su lado
+      provocándose un movimiento en cadena.
+<br>
+<br>
+¿Como se propaga?<br><img src="s.jpg" alt="Sonido" width="250" height="170" style="float: left;margin-right: 10px;">El sonido se propaga a través de ondas elásticas en un medio físico, la velocidad del sonido depende del medio por el cuál viaja, por ejemplo, en los sólidos como el hierro, las ondas sonoras viajan a gran velocidad, en los líquidos como el agua van un poco más despacio, y en los gases como el aire es donde viaja de manera más lenta. <br>
+La frecuencia del sonido se describe con la palabra tono, la cual es conocida también con el nombre de altura, por lo que se puede decir que la frecuencia corresponde a la altura, un sonido agudo tiene una frecuencia de vibración alta,
+mientras que un sonido grave tiene una frecuencia de vibración baja<br>
+<b>Las variables que se trabajarán para comprender más a profundidad las ondas son
+las siguientes:</b>
+<ul>
+<li>Amplitud</li>
+<li>Longitud de onda (λ letra griega Lambda)</li>
+<li>Periodo (T)</li>
+<li>Frecuencia (f)</li></ul>
+	<section></div>
+	<ul><div class="container">
+	<li><b>Amplitud</b><br>
+	Es la distancia entre el punto medio o la posición de equilibrio y una cresta o un valle de una onda; se pude concluir que la amplitud es el desplazamiento máximo a partir del punto de equilibrio. Y será el mismo ya sea que se mida hacia un valle o hacia una cresta.</li>
+
+<li><b>Longitud de onda</b><br>Se representará con la letra griega Lambda λ, es la distancia en metros de una cresta hacia otra, o bien de un valle hacia otro, o en otras palabras es la distancia entre dos puntos sucesivamente idénticos de la onda.</li>
+<li><b>Periodo</b><img src="fre.jpg" alt="Tipos" width="300" height="200" style="float: right; 10px;"> Se representará por medio de la letra T, es el tiempo necesario en segundo para completar una vibración, o bien el tiempo necesario que tarda a la vibración en volver a pasar por un punto idéntico al anterior. La fórmula para poder determinar el periodo es la siguiente:  Periodo = 1 / frecuencia
+</li>
+<li><b>Frecuencia</b>Se representará con la letra f, es el número de vibraciones de que realiza en un tiempo determinado, una oscilación completa de ida y vuelta es una vibración. En otras palabras, es el número de veces que se repite una onda en cierto tiempo. La frecuencia se mide en Hertz (Hz), las ondas de radio AM se miden den kilohertz y las ondas de radio FM se miden en megahertz. Para determinar la frecuencia existen dos fórmulas, las cuales se muestran a continuación.
+                                           f = 1 ÷T                                  f = número de vueltas ÷ tiempo
+</li></div></ul>
+		<div class="container">
+<b>Caracteristicas del Sonido</b><br> <ul>
+<li><b>El Tono:</b>El tono es la cualidad que permite distinguir entre un sonido agudo y otro grave. Para un sonido puro el tono está determinado principalmente por la frecuencia, aunque también puede cambiar con la presión. Las frecuencias de los tonos agudos son altas, y las de los tonos graves son bajas.</li>
+<li><b>El Timbre:</b>El timbre de un sonido es la cualidad en virtud de la que se pueden distinguir dos sonidos de igual frecuencia e intensidad emitidos por dos focos sonoros diferentes. El timbre se debe a que generalmente un sonido no es puro y depende principalmente del espectro de frecuencias que lo acompaña. Pero también depende en gran manera de la frecuencia.</li>
+<li><b>Armónicos:</b>Los armónicos de una señal, son frecuencias senoidales que acompañan a laseñal principal modificando sus características acústicas cambiando el color y Sistema Caracterizador de Equipos de audio la tesitura de la música y de los sonidos en general, algunos armónicos son deseados y otros no, pues en general se presentan como distorsión en una
+onda.</li>
+<li><b>Intensidad:</b>los sonidos pueden dividirse en fuertes y débiles. La intensidad depende principalmente de la presión sonora (fuerzas).</li>
+<li><b>Duracion:</b>la duración es cuánto tiempo permanece la oscilación en el medio a una misma intensidad o a una intensidad muy parecida sin que varíe el tono.</li>
+<li><b>El Timbre:</b>El timbre de un sonido es la cualidad en virtud de la que se pueden distinguir dos sonidos de igual frecuencia e intensidad emitidos por dos focos sonoros diferentes. El timbre se debe a que generalmente un sonido no es puro y depende principalmente del espectro de frecuencias que lo acompaña. Pero también depende en gran manera de la frecuencia.</li>
+			
+	<center><img src="pixe.jpg" width="400" height="200"></center>
+</ul></div>
+</div>	
+</body>
+</html>

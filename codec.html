@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Codec</title>
+<style>
+     body {
+    background-image: url("code.jpg");
+    background-size: cover;
+    background-position: center;
+    font-family: Cambria, "Hoefler Text", "Liberation Serif", Times, "Times New Roman", serif;
+    color: #222;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    background-attachment: fixed;
+}
+
+h1 {
+    font-size: 4em;
+    color: #e0f7fa; /* Azure-like but softer */
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    margin-top: 30px;
+    text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.7);
+}
+
+hr {
+    border: none;
+    height: 5px;
+    background-color: #b0e0e6; /* powderblue */
+    width: 80%;
+    margin: 20px auto 40px auto;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #a0d4e6;
+}
+
+.container {
+    width: 85%;
+    max-width: 1000px;
+    margin: 20px auto 40px auto;
+    background: rgba(255, 255, 255, 0.95);
+    padding: 25px 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+    text-align: left;
+}
+
+h2 {
+    color: #004d40; /* dark teal */
+    font-size: 2.2em;
+    margin-bottom: 15px;
+    text-align: center;
+    font-weight: 700;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.15);
+}
+
+p, li {
+    font-size: 1.15em;
+    line-height: 1.65;
+    color: #333;
+}
+
+ul {
+    list-style: none;
+    padding-left: 1.5em;
+    margin-bottom: 20px;
+}
+
+ul li::before {
+    content: '•';
+    color: #b21e63;
+    font-weight: bold;
+    display: inline-block;
+    width: 1em;
+    margin-left: -1.5em;
+    font-size: 1.3em;
+    line-height: 1;
+    vertical-align: middle;
+}
+
+img {
+    border-radius: 10px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+    margin: 15px 0;
+}
+
+img.floated-right {
+    float: right;
+    margin-left: 20px;
+    margin-bottom: 15px;
+    max-width: 350px;
+    height: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-top: 25px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+th, td {
+    border: 1px solid #666;
+    padding: 12px 15px;
+    text-align: center;
+    vertical-align: middle;
+    font-size: 1em;
+}
+
+th {
+    background-color: #004d40;
+    color: #e0f7fa;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+tr:nth-child(even) {
+    background-color: #e0f2f1;
+}
+
+tr:hover {
+    background-color: #b2dfdb;
+    transition: background-color 0.3s ease;
+}
+
+section {
+    clear: both;
+    padding-top: 30px;
+}
+
+@media screen and (max-width: 768px) {
+    body {
+        background-attachment: scroll;
+    }
+    .container {
+        width: 95%;
+        padding: 15px 20px;
+    }
+    h1 {
+        font-size: 3em;
+        letter-spacing: 2px;
+    }
+    h2 {
+        font-size: 1.8em;
+    }
+    img.floated-right {
+        float: none;
+        display: block;
+        margin: 20px auto;
+        max-width: 90%;
+    }
+    table, th, td {
+        font-size: 0.9em;
+    }
+}
+
+    </style>
+</head>
+<body>
+
+<h1>Códec</h1>
+	<hr>
+	<div class="container">
+	<nav>
+		<h2><center>¿Qué es un códec?</center></h2>
+<p>Un códec (acrónimo de codificador-decodificador) es un programa o dispositivo que comprime y descomprime datos digitales, especialmente en formatos de audio y video.  Su función principal es reducir el tamaño de los archivos para facilitar su almacenamiento y transmisión, y luego restaurarlos para su reproducción.  Sin códecs, la transferencia y reproducción de archivos multimedia sería mucho más lenta y requeriría más espacio de almacenamiento.</p>
+<p>Los códecs permiten que archivos multimedia sean mas manejables,especialmente en aplicaciones como:</p><ul>
+		<li>Streaming(Neflix,Spotify,Youtube)</li>
+		<li>Videollamadas(Zoom,WhatsApp)</li>
+		<li>Edición y distribución de medios digitales</li>
+		</ul>
+<br>
+<h2>Clasificación de códecs:</h2><br>
+<p>1. Con perdida(Lossy):</p>
+		<ul><li>Elimina datos consideraados irrelevantes para reduccire el tamaño</li>
+		<li>Ideal para streaming,ya que reduce el uso de ancho de banda</li>
+		<li>Ejemplo:MP3,ACC,H.264.</li></ul>
+		<p>2. Sin perdida(Lossless):</p><img src="cod.jpg" alt="codec" width="350" height="250" style="float: right;margin-right: 10px;">
+<br>
+		<ul><li>Comprimir sin eliminar datos</li>
+		<li>Usanod cuando se requiere fidelidad completa(edicion profesional)</li>
+		<li>Ejemplo:FLAC,ALAC,ProRes</li></ul>
+		<h2><center>Códecs de Audio</h2></center>
+<table border="1">
+  <tr>
+    <th>Códec</th>
+    <th>Tipo</th>
+    <th>Compresión</th>
+    <th>Uso típico</th>
+    <th>Calidad</th>
+    <th>Observaciones</th>
+  </tr>
+  <tr>
+    <td>MP3</td>
+    <td>Con pérdida</td>
+    <td>Alta</td>
+    <td>Música, web</td>
+    <td>Buena</td>
+    <td>Universal, pero antiguo</td>
+  </tr>
+  <tr>
+    <td>AAC</td>
+    <td>Con pérdida</td>
+    <td>Alta</td>
+    <td>YouTube, iTunes</td>
+    <td>Mejor que MP3</td>
+    <td>Compatible con Apple</td>
+  </tr>
+  <tr>
+    <td>FLAC</td>
+    <td>Sin pérdida</td>
+    <td>Media</td>
+    <td>Audio de alta calidad</td>
+    <td>Excelente</td>
+    <td>No pierde nada</td>
+  </tr>
+  <tr>
+    <td>ALAC</td>
+    <td>Sin pérdida</td>
+    <td>Media</td>
+    <td>Apple Music</td>
+    <td>Excelente</td>
+    <td>Alternativa a FLAC para Apple</td>
+  </tr>
+  <tr>
+    <td>Opus</td>
+    <td>Con pérdida</td>
+    <td>Muy alta</td>
+    <td>Voz, videollamadas</td>
+    <td>Muy buena</td>
+    <td>Baja latencia</td>
+  </tr>
+</table>
+	<h2><center>Códecs de Video</h2></center>
+<table border="1">
+  <tr>
+    <th>Códec</th>
+    <th>Tipo</th>
+    <th>Compresión</th>
+    <th>Uso típico</th>
+    <th>Calidad</th>
+    <th>Observaciones</th>
+  </tr>
+  <tr>
+    <td>H.264 (AVC)</td>
+    <td>Con pérdida</td>
+    <td>Alta</td>
+    <td>YouTube, Blu-ray</td>
+    <td>Muy buena</td>
+    <td>Estándar más usado</td>
+  </tr>
+  <tr>
+    <td>H.265 (HEVC)</td>
+    <td>Con pérdida</td>
+    <td>Muy alta</td>
+    <td>4K, streaming</td>
+    <td>Excelente</td>
+    <td>Más pesado de procesar</td>
+  </tr>
+  <tr>
+    <td>VP9</td>
+    <td>Con pérdida</td>
+    <td>Alta</td>
+    <td>YouTube, navegadores</td>
+    <td>Muy buena</td>
+    <td>Libre, desarrollado por Google</td>
+  </tr>
+  <tr>
+    <td>AV1</td>
+    <td>Con pérdida</td>
+    <td>Muy alta</td>
+    <td>Streaming moderno</td>
+    <td>Excelente</td>
+    <td>Gratuito, futuro estándar</td>
+  </tr>
+  <tr>
+    <td>ProRes</td>
+    <td>Sin pérdida (visual)</td>
+    <td>Baja</td>
+    <td>Edición profesional</td>
+    <td>Profesional</td>
+    <td>Muy pesado</td>
+  </tr>
+  <tr>
+    <td>MPEG-2</td>
+    <td>Con pérdida</td>
+    <td>Media</td>
+    <td>DVD</td>
+    <td>Aceptable</td>
+    <td>Antiguo</td>
+  </tr>
+</table>
+	<section></div>
+	<ul><div class="container">
+	<h2><center>Ventajas de usar códecs</h2></center><img src="stre.jpg" alt="modulada" width="280" height="150" style="float: right;margin-right: 10px;">
+<ul><li>Menor tamaño de archivos, ideal para almacenamiento y transmisión.</li>
+<li>Mejor rendimiento en redes (menor uso de datos móviles).</li>
+<li>Reproducción en tiempo real posible gracias a la compresión.</li>
+<li>Versatilidad: algunos son especializados para voz, otros para música, otros para video profesional.</li></ul></div>
+	  <div class="container">
+<h2>Desventajas de usar códecs</h2><br> 
+<ul>
+	<li>Pérdida de calidad en códecs con compresión con pérdida.</li>
+<li>Requieren procesamiento adicional para codificar/decodificar.</li>
+<li>Incompatibilidades: algunos dispositivos no admiten ciertos códecs.</li>
+<li>Licencias y regalías: algunos códecs (como H.265) requieren pagar para usar.</li></ul>		
+</div>
+		<ul><div class="container">
+<h2>Aplicaciones comunes de códecs</h2>
+<ul><li>Streaming de video: Netflix (H.265, AV1), YouTube (VP9, AV1)</li>
+<li>Llamadas VoIP: WhatsApp (Opus), Skype</li>
+<li>Edición de video profesional: Final Cut (ProRes), Adobe Premiere</li>
+<li>Grabación de música: FLAC, WAV (sin comprimir)</li>
+<li>Videojuegos y realidad virtual: códecs de baja latencia como Opus y H.264</li></ul>
+</div>	
+</body>
+</html>
+
